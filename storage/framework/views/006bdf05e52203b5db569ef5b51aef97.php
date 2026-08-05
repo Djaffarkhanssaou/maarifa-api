@@ -107,4 +107,4 @@
 <?php $component = $__componentOriginalbbd4eeea836234825f7514ed20d2d52d; ?>
 <?php unset($__componentOriginalbbd4eeea836234825f7514ed20d2d52d); ?>
 <?php endif; ?>
-<?php /**PATH /home/claude/work/api/vendor/laravel/framework/src/Illuminate/Foundation/Providers/../resources/exceptions/renderer/show.blade.php ENDPATH**/ ?>
+<?php /**PATH C:\projets\jeu\maarifa_api_v10_final\vendor\laravel\framework\src\Illuminate\Foundation\Providers/../resources/exceptions/renderer/show.blade.php ENDPATH**/ ?>

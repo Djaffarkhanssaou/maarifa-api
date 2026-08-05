@@ -191,4 +191,4 @@
         </button>
     </div>
 </div>
-<?php /**PATH /home/claude/work/api/vendor/laravel/framework/src/Illuminate/Foundation/Providers/../resources/exceptions/renderer/components/theme-switcher.blade.php ENDPATH**/ ?>
+<?php /**PATH C:\projets\jeu\maarifa_api_v10_final\vendor\laravel\framework\src\Illuminate\Foundation\Providers/../resources/exceptions/renderer/components/theme-switcher.blade.php ENDPATH**/ ?>
