@@ -1,6 +1,33 @@
-# Maarifa Quiz — Backend Laravel
+# Maarifa Quiz API
 
-## Installation
+REST API and real-time back end for **Maarifa Quiz**, a Flutter mobile quiz app about the history, culture, geography and institutions of the Comoros.
+
+Built with **Laravel 11** (PHP 8.2), **Laravel Sanctum** for token authentication and **Laravel Reverb** for real-time features (live duels and chat).
+
+## Features
+
+- **Authentication**: register, login, guest access and logout with Sanctum bearer tokens
+- **Quiz**: questions by category, daily questions, random questions, saving game results and daily progress
+- **Leaderboards**: global, friends, country and seasonal rankings
+- **Duels**: find or create a duel, submit answers and end a duel, with live updates over Reverb
+- **Social**: friends, user search, conversations and messages (real-time)
+- **Progression**: badges, rewards (daily reward, wheel), shop and inventory, academy courses and lessons, tournaments, notifications
+- **Admin**: statistics, question management (create, update, delete), user roles and suspension, behind an `admin` middleware
+
+## Architecture
+
+| Part | Where |
+|---|---|
+| REST routes (about 75, grouped by feature) | `routes/api.php` |
+| Real-time channels (`duel.{duelId}`, `conversation.{conversationId}`) | `routes/channels.php` |
+| Broadcast events (`DuelAnswerSubmitted`, `DuelFinished`, `MessageSent`) | `app/Events/` |
+| Controllers | `app/Http/Controllers/Api/` |
+| Database schema (7 migrations) | `database/migrations/` |
+| Demo data | `database/seeders/` |
+
+## Getting started
+
+Requirements: PHP 8.2+, Composer, MySQL 8 (or SQLite for local development).
 
 ```bash
 composer install
@@ -8,83 +35,41 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-### Base de données (MySQL en production, SQLite pour dev)
+Set your database in `.env`. For a quick local setup with SQLite:
 
 ```bash
-# SQLite rapide pour développement
 touch database/database.sqlite
-# Dans .env : DB_CONNECTION=sqlite, DB_DATABASE=/chemin/absolu/database/database.sqlite
-
-# MySQL en production
-# Dans .env : renseigne DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD
-php artisan migrate --seed
+# in .env: DB_CONNECTION=sqlite and DB_DATABASE=/absolute/path/to/database/database.sqlite
 ```
 
-### Lancer le serveur API
+Create the tables and demo data, then start the API:
 
 ```bash
+php artisan migrate --seed
 php artisan serve --host=0.0.0.0 --port=8000
 ```
 
----
-
-## Temps réel (duels + messagerie instantanée)
-
-Maarifa Quiz utilise **Laravel Reverb** pour les duels en direct et la messagerie en temps réel.
-
-### Installer Reverb
-
-```bash
-composer require laravel/reverb
-php artisan reverb:install
-```
-
-### Configurer .env
-
-```
-BROADCAST_CONNECTION=reverb
-REVERB_APP_ID=maarifa_app
-REVERB_APP_KEY=maarifa_key
-REVERB_APP_SECRET=maarifa_secret
-REVERB_HOST=0.0.0.0
-REVERB_PORT=8080
-REVERB_SCHEME=http
-```
-
-### Lancer Reverb (dans un terminal séparé)
+Start the WebSocket server for duels and chat in a second terminal:
 
 ```bash
 php artisan reverb:start --host=0.0.0.0 --port=8080
 ```
 
-### Côté Flutter
+The seeders create an admin account and a few player accounts for local testing only (see `database/seeders/`).
 
-Dans `lib/services/api_service.dart`, mettre à jour `ApiConfig` :
+## Authentication
 
-```dart
-static String baseUrl       = 'http://192.168.x.x:8000/api'; // IP du serveur
-static String pusherKey     = 'maarifa_key';   // = REVERB_APP_KEY
-static String pusherHost    = '192.168.x.x';   // = IP du serveur
-static int    pusherPort    = 8080;             // = REVERB_PORT
-static bool   pusherUseTLS  = false;            // true en HTTPS
+Every route except `/api/auth/register`, `/api/auth/login` and `/api/auth/guest` needs the header:
+
+```
+Authorization: Bearer {token}
 ```
 
----
+## Mobile client
 
-## Comptes par défaut (après --seed)
+The Flutter app reads the API address and the Reverb settings from `ApiConfig` in `lib/services/api_service.dart` (`baseUrl`, `pusherKey`, `pusherHost`, `pusherPort`).
 
-| Email | Mot de passe | Rôle |
-|---|---|---|
-| admin@maarifa-quiz.com | Admin@maarifa2025 | admin |
-| madi@maarifa.com | password123 | user |
-| ahmed@maarifa.com | password123 | user |
-| fatima@maarifa.com | password123 | user |
+## Author
 
----
-
-## Architecture
-
-- **API REST** : `routes/api.php` — 77 routes
-- **Temps réel** : `routes/channels.php` — canaux Reverb
-- **Events** : `app/Events/` — DuelAnswerSubmitted, DuelFinished, MessageSent
-- **Migrations** : 7 tables (users, questions, categories, conversations, messages, notifications, tournaments...)
+Djaffar Khanssaou, Full Stack & DevOps developer, Dakar.
+GitHub: [Djaffarkhanssaou](https://github.com/Djaffarkhanssaou)
