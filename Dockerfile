@@ -27,8 +27,7 @@ ENV APP_ENV=production \
 
 EXPOSE 10000
 
-# On start: use a Render-generated APP_KEY as-is, cache the config,
-# run pending migrations, seed demo data on an empty database, then serve the API
-CMD sh -c 'case "$APP_KEY" in base64:*) ;; *) export APP_KEY="base64:$APP_KEY" ;; esac; \
-    php artisan config:cache && php artisan migrate --force && php artisan app:seed-if-empty \
+# On start: cache the config, run pending migrations,
+# seed demo data on an empty database, then serve the API
+CMD sh -c 'php artisan config:cache && php artisan migrate --force && php artisan app:seed-if-empty \
     && exec php artisan serve --host=0.0.0.0 --port=${PORT:-10000}'
