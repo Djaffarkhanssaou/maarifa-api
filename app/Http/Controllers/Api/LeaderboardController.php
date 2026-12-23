@@ -3,50 +3,40 @@
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
+use App\Models\GameResult;
 use App\Models\User;
-use App\Models\Friendship;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
 
 class LeaderboardController extends Controller
 {
-    public function global(Request $request)
+    /** Classement général (XP totale) ou filtré par semaine et par espace. */
+    public function index(Request $request): JsonResponse
     {
-        $userId = $request->user()->id;
-        $users = User::orderByDesc('xp')->take(50)->get();
-        return response()->json(['leaderboard' => $users->map(fn($u, $i) => [
-            'rank' => $i + 1, 'username' => $u->username, 'xp' => $u->xp,
-            'level' => $u->level, 'avatar_index' => $u->avatar_url ?? '0',
-            'country' => $u->country ?? 'KM', 'is_current_user' => $u->id === $userId,
-        ])]);
-    }
+        $data = $request->validate([
+            'period' => ['sometimes', Rule::in(['all', 'week'])],
+            'space' => ['sometimes', Rule::in(config('maarifa.spaces'))],
+        ]);
+        $week = ($data['period'] ?? 'all') === 'week';
+        $space = $data['space'] ?? null;
 
-    public function friends(Request $request)
-    {
-        $userId = $request->user()->id;
-        $friendIds = Friendship::where('user_id', $userId)->where('status', 'accepted')->pluck('friend_id');
-        $ids = $friendIds->push($userId);
-        $users = User::whereIn('id', $ids)->orderByDesc('xp')->get();
-        return response()->json(['leaderboard' => $users->values()->map(fn($u, $i) => [
-            'rank' => $i + 1, 'username' => $u->username, 'xp' => $u->xp,
-            'level' => $u->level, 'avatar_index' => $u->avatar_url ?? '0',
-            'country' => $u->country ?? 'KM', 'is_current_user' => $u->id === $userId,
-        ])]);
-    }
+        if (! $week && ! $space) {
+            $rows = User::where('suspended', false)->orderByDesc('xp')->orderBy('id')->take(50)->get()
+                ->map(fn (User $u) => ['user' => $u, 'xp' => $u->xp]);
+        } else {
+            $rows = GameResult::query()
+                ->selectRaw('user_id, SUM(xp_gained) as total_xp')
+                ->whereHas('user', fn ($q) => $q->where('suspended', false))
+                ->when($week, fn ($q) => $q->where('created_at', '>=', now()->startOfWeek()))
+                ->when($space, fn ($q) => $q->where('space', $space))
+                ->groupBy('user_id')->orderByDesc('total_xp')->orderBy('user_id')->take(50)->with('user')->get()
+                ->map(fn ($r) => ['user' => $r->user, 'xp' => (int) $r->total_xp]);
+        }
 
-    public function country(Request $request)
-    {
-        $userId = $request->user()->id;
-        $myCountry = $request->user()->country ?? 'KM';
-        $users = User::where('country', $myCountry)->orderByDesc('xp')->take(50)->get();
-        return response()->json(['leaderboard' => $users->values()->map(fn($u, $i) => [
-            'rank' => $i + 1, 'username' => $u->username, 'xp' => $u->xp,
-            'level' => $u->level, 'avatar_index' => $u->avatar_url ?? '0',
-            'country' => $u->country ?? 'KM', 'is_current_user' => $u->id === $userId,
+        return response()->json(['leaderboard' => $rows->values()->map(fn (array $r, int $i) => [
+            'rank' => $i + 1, 'username' => $r['user']->username, 'avatar' => $r['user']->avatar_url ?? 'paw',
+            'level' => $r['user']->level, 'xp' => $r['xp'], 'me' => $r['user']->id === $request->user()->id,
         ])]);
-    }
-
-    public function seasonal(Request $request)
-    {
-        return $this->global($request);
     }
 }

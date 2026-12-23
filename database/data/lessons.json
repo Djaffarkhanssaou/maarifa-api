@@ -1,0 +1,134 @@
+[
+ {
+  "id": "lesson-01",
+  "theme": "comores",
+  "title": "Un archipel de l'océan Indien",
+  "body": "Les Comores sont des îles volcaniques situées entre la côte est de l'Afrique et Madagascar. L'Union des Comores comprend Ngazidja (Grande Comore), Ndzuani (Anjouan) et Mwali (Mohéli). Mayotte appartient au même archipel, mais elle est administrée par la France, et les Comores la revendiquent.",
+  "points": [
+   "Origine volcanique",
+   "Trois îles dans l'Union des Comores",
+   "Capitale : Moroni"
+  ]
+ },
+ {
+  "id": "lesson-02",
+  "theme": "comores",
+  "title": "Ngazidja, l'île du volcan",
+  "body": "La Grande Comore est la plus grande île de l'Union. Elle est dominée par le Karthala, un volcan actif de 2 361 mètres. La roche volcanique absorbe la pluie : l'île n'a presque pas de rivières permanentes.",
+  "points": [
+   "Environ 1 150 km²",
+   "Karthala : 2 361 m",
+   "Peu d'eau en surface"
+  ]
+ },
+ {
+  "id": "lesson-03",
+  "theme": "comores",
+  "title": "Ndzuani et Mwali",
+  "body": "Anjouan est une île montagneuse connue pour ses plantes à parfum et pour la médina de Mutsamudu. Mohéli, la plus petite, abrite un parc national où les tortues vertes viennent pondre.",
+  "points": [
+   "Capitale d'Anjouan : Mutsamudu",
+   "Capitale de Mohéli : Fomboni",
+   "Tortues vertes à Itsamia"
+  ]
+ },
+ {
+  "id": "lesson-04",
+  "theme": "histoire",
+  "title": "Les sultanats comoriens",
+  "body": "Pendant des siècles, les îles ont été partagées entre plusieurs sultanats, liés au monde swahili et arabe par le commerce maritime. L'islam, arrivé avec ces échanges, est devenu la religion de la grande majorité des habitants.",
+  "points": [
+   "Plusieurs sultanats par île",
+   "Commerce dans l'océan Indien",
+   "Influence swahilie et arabe"
+  ]
+ },
+ {
+  "id": "lesson-05",
+  "theme": "histoire",
+  "title": "De la colonisation à l'indépendance",
+  "body": "Mayotte est cédée à la France en 1841. Les autres îles passent sous protectorat en 1886. Lors de la consultation de décembre 1974, une large majorité vote pour l'indépendance, sauf à Mayotte. Le 6 juillet 1975, Ahmed Abdallah proclame l'indépendance.",
+  "points": [
+   "1841 : cession de Mayotte",
+   "1886 : protectorat",
+   "6 juillet 1975 : indépendance"
+  ]
+ },
+ {
+  "id": "lesson-06",
+  "theme": "histoire",
+  "title": "Depuis 1975",
+  "body": "Le pays a connu plusieurs coups d'État, puis la sécession d'Anjouan en 1997. L'accord de Fomboni, en 2001, ouvre la voie à une nouvelle Constitution et à l'Union des Comores.",
+  "points": [
+   "1997 : crise séparatiste",
+   "2001 : accord de Fomboni",
+   "Naissance de l'Union des Comores"
+  ]
+ },
+ {
+  "id": "lesson-07",
+  "theme": "culture",
+  "title": "Le grand mariage",
+  "body": "Le Anda est une institution sociale majeure de la Grande Comore. Ses cérémonies se préparent pendant des années. Celui qui l'accomplit devient un notable écouté dans son village.",
+  "points": [
+   "Cérémonies sur plusieurs jours",
+   "Statut de notable",
+   "Solidarité familiale"
+  ]
+ },
+ {
+  "id": "lesson-08",
+  "theme": "culture",
+  "title": "Twarab et traditions",
+  "body": "Le twarab mêle poésie chantée et influences arabes, africaines et indiennes. Le comorien, proche du swahili, varie d'une île à l'autre : shingazidja, shindzuani, shimwali et shimaore.",
+  "points": [
+   "Musique de fête",
+   "Langue bantoue",
+   "Quatre variantes principales"
+  ]
+ },
+ {
+  "id": "lesson-09",
+  "theme": "sciences",
+  "title": "Le cœlacanthe",
+  "body": "On croyait ce poisson disparu depuis environ 66 millions d'années, jusqu'à la capture d'un spécimen en Afrique du Sud en 1938. Il vit aussi dans les eaux profondes des Comores.",
+  "points": [
+   "Redécouvert en 1938",
+   "Vit en profondeur",
+   "Emblème du football comorien"
+  ]
+ },
+ {
+  "id": "lesson-10",
+  "theme": "sciences",
+  "title": "Comment naît un volcan ?",
+  "body": "Sous la croûte terrestre, des roches fondent et forment du magma. Quand il remonte et sort en surface, on l'appelle la lave. En refroidissant, elle durcit et peut construire une montagne ou une île.",
+  "points": [
+   "Magma sous terre",
+   "Lave en surface",
+   "Des îles entières en sont nées"
+  ]
+ },
+ {
+  "id": "lesson-11",
+  "theme": "sciences",
+  "title": "La photosynthèse",
+  "body": "Les plantes captent la lumière du Soleil grâce à la chlorophylle. Avec l'eau et le dioxyde de carbone, elles fabriquent des sucres et rejettent de l'oxygène.",
+  "points": [
+   "Lumière + eau + CO₂",
+   "Production de sucres",
+   "Rejet d'oxygène"
+  ]
+ },
+ {
+  "id": "lesson-12",
+  "theme": "economie",
+  "title": "Vanille, girofle et ylang-ylang",
+  "body": "Ces trois cultures comptent beaucoup dans les exportations comoriennes. L'huile d'ylang-ylang est recherchée par les parfumeurs. Les envois d'argent de la diaspora soutiennent aussi de nombreuses familles.",
+  "points": [
+   "Trois cultures d'exportation",
+   "Usage en parfumerie",
+   "Rôle de la diaspora"
+  ]
+ }
+]

@@ -1,0 +1,6658 @@
+[
+ {
+  "id": "kids-quiz-001",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal dit « miaou » ?",
+  "options": [
+   "Le chat",
+   "Le chien",
+   "La vache",
+   "Le mouton"
+  ],
+  "explanation": "Le chat miaule, le chien aboie et la vache meugle."
+ },
+ {
+  "id": "kids-quiz-002",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal a une très longue trompe ?",
+  "options": [
+   "L'éléphant",
+   "La girafe",
+   "Le lion",
+   "Le zèbre"
+  ],
+  "explanation": "L'éléphant utilise sa trompe pour boire, sentir et attraper des objets."
+ },
+ {
+  "id": "kids-quiz-003",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Combien de pattes a un chien ?",
+  "options": [
+   "4",
+   "2",
+   "6",
+   "8"
+  ],
+  "explanation": "Le chien est un quadrupède : il a quatre pattes."
+ },
+ {
+  "id": "kids-quiz-004",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal fabrique le miel ?",
+  "options": [
+   "L'abeille",
+   "La fourmi",
+   "Le papillon",
+   "La mouche"
+  ],
+  "explanation": "Les abeilles fabriquent le miel avec le nectar des fleurs."
+ },
+ {
+  "id": "kids-quiz-005",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "Combien de côtés a un triangle ?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "explanation": "« Tri » veut dire trois : trois côtés et trois angles."
+ },
+ {
+  "id": "kids-quiz-006",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "De quelle couleur est une banane bien mûre ?",
+  "options": [
+   "Jaune",
+   "Bleue",
+   "Violette",
+   "Rouge"
+  ],
+  "explanation": "La banane passe du vert au jaune en mûrissant."
+ },
+ {
+  "id": "kids-quiz-007",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "Quelle forme a un ballon de football ?",
+  "options": [
+   "Une sphère",
+   "Un cube",
+   "Un triangle",
+   "Un carré"
+  ],
+  "explanation": "Une sphère est ronde dans tous les sens."
+ },
+ {
+  "id": "kids-quiz-008",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "Combien font 2 + 3 ?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "explanation": "2, puis 3, 4, 5 : on arrive à 5."
+ },
+ {
+  "id": "kids-quiz-009",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "Tu as 5 mangues et tu en manges 1. Combien en reste-t-il ?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "explanation": "5 − 1 = 4."
+ },
+ {
+  "id": "kids-quiz-010",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "Qu'est-ce qui nous éclaire pendant la journée ?",
+  "options": [
+   "Le Soleil",
+   "La Lune",
+   "Une lampe",
+   "Les nuages"
+  ],
+  "explanation": "Le Soleil est l'étoile la plus proche de la Terre."
+ },
+ {
+  "id": "kids-quiz-011",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "Avec quoi sent-on les odeurs ?",
+  "options": [
+   "Le nez",
+   "Les oreilles",
+   "Les yeux",
+   "Les mains"
+  ],
+  "explanation": "Le nez est l'organe de l'odorat."
+ },
+ {
+  "id": "kids-quiz-012",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "comores",
+  "level": 1,
+  "text": "Dans quel océan se trouvent les Comores ?",
+  "options": [
+   "L'océan Indien",
+   "L'océan Atlantique",
+   "L'océan Arctique",
+   "L'océan Pacifique"
+  ],
+  "explanation": "Les Comores sont dans l'océan Indien, entre l'Afrique et Madagascar."
+ },
+ {
+  "id": "kids-quiz-013",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "musique",
+  "level": 1,
+  "text": "Sur quel instrument tape-t-on avec les mains ?",
+  "options": [
+   "Le tambour",
+   "La flûte",
+   "Le violon",
+   "La trompette"
+  ],
+  "explanation": "Le tambour est un instrument à percussion."
+ },
+ {
+  "id": "kids-quiz-014",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sport",
+  "level": 1,
+  "text": "Avec quelle partie du corps joue-t-on surtout au football ?",
+  "options": [
+   "Les pieds",
+   "Les mains",
+   "Les coudes",
+   "Le dos"
+  ],
+  "explanation": "Seul le gardien peut attraper le ballon avec les mains, dans sa surface."
+ },
+ {
+  "id": "kids-quiz-015",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Comment s'appelle le petit de la vache ?",
+  "options": [
+   "Le veau",
+   "Le poulain",
+   "L'agneau",
+   "Le chevreau"
+  ],
+  "explanation": "Le poulain est le petit du cheval et l'agneau celui du mouton."
+ },
+ {
+  "id": "kids-quiz-016",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Combien de pattes a une araignée ?",
+  "options": [
+   "8",
+   "6",
+   "10",
+   "4"
+  ],
+  "explanation": "Les araignées ont 8 pattes, les insectes en ont 6."
+ },
+ {
+  "id": "kids-quiz-017",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Quel est l'animal terrestre le plus rapide ?",
+  "options": [
+   "Le guépard",
+   "Le lion",
+   "Le cheval",
+   "L'autruche"
+  ],
+  "explanation": "Le guépard peut dépasser 100 km/h sur une courte distance."
+ },
+ {
+  "id": "kids-quiz-018",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Que devient la chenille ?",
+  "options": [
+   "Un papillon",
+   "Une abeille",
+   "Un oiseau",
+   "Une araignée"
+  ],
+  "explanation": "La chenille se transforme en papillon dans sa chrysalide."
+ },
+ {
+  "id": "kids-quiz-019",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 2,
+  "text": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+  "options": [
+   "Du vert",
+   "De l'orange",
+   "Du violet",
+   "Du rose"
+  ],
+  "explanation": "Bleu + jaune = vert en peinture."
+ },
+ {
+  "id": "kids-quiz-020",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 2,
+  "text": "Combien de côtés a un hexagone ?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "8"
+  ],
+  "explanation": "Les alvéoles des abeilles sont des hexagones."
+ },
+ {
+  "id": "kids-quiz-021",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 2,
+  "text": "Combien font 7 + 8 ?",
+  "options": [
+   "15",
+   "14",
+   "16",
+   "13"
+  ],
+  "explanation": "7 + 7 = 14, plus 1 = 15."
+ },
+ {
+  "id": "kids-quiz-022",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 2,
+  "text": "Combien font 3 × 4 ?",
+  "options": [
+   "12",
+   "7",
+   "9",
+   "16"
+  ],
+  "explanation": "3 × 4, c'est 4 + 4 + 4 = 12."
+ },
+ {
+  "id": "kids-quiz-023",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quelle planète habitons-nous ?",
+  "options": [
+   "La Terre",
+   "Mars",
+   "Vénus",
+   "Jupiter"
+  ],
+  "explanation": "La Terre est la troisième planète en partant du Soleil."
+ },
+ {
+  "id": "kids-quiz-024",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 2,
+  "text": "De quoi une plante a-t-elle besoin pour grandir ?",
+  "options": [
+   "D'eau et de lumière",
+   "De chocolat",
+   "De musique",
+   "De sable seulement"
+  ],
+  "explanation": "Les plantes utilisent la lumière, l'eau et l'air pour se nourrir."
+ },
+ {
+  "id": "kids-quiz-025",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "geographie",
+  "level": 2,
+  "text": "Sur quel continent se trouve l'Égypte ?",
+  "options": [
+   "L'Afrique",
+   "L'Europe",
+   "L'Asie",
+   "L'Amérique"
+  ],
+  "explanation": "L'essentiel de l'Égypte est en Afrique, au nord-est du continent."
+ },
+ {
+  "id": "kids-quiz-026",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "comores",
+  "level": 2,
+  "text": "Quelle est la capitale des Comores ?",
+  "options": [
+   "Moroni",
+   "Mutsamudu",
+   "Fomboni",
+   "Domoni"
+  ],
+  "explanation": "Moroni se trouve sur l'île de la Grande Comore."
+ },
+ {
+  "id": "kids-quiz-027",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "comores",
+  "level": 2,
+  "text": "Combien y a-t-il d'étoiles sur le drapeau des Comores ?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "1"
+  ],
+  "explanation": "Quatre étoiles accompagnent le croissant blanc."
+ },
+ {
+  "id": "kids-quiz-028",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sport",
+  "level": 2,
+  "text": "Combien de joueurs une équipe de football a-t-elle sur le terrain ?",
+  "options": [
+   "11",
+   "9",
+   "10",
+   "12"
+  ],
+  "explanation": "Onze joueurs par équipe, gardien compris."
+ },
+ {
+  "id": "kids-quiz-029",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 3,
+  "text": "Lequel de ces animaux est un mammifère ?",
+  "options": [
+   "Le dauphin",
+   "Le requin",
+   "Le thon",
+   "La pieuvre"
+  ],
+  "explanation": "Le dauphin respire de l'air et allaite ses petits."
+ },
+ {
+  "id": "kids-quiz-030",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 3,
+  "text": "Comment appelle-t-on un animal qui mange uniquement des plantes ?",
+  "options": [
+   "Un herbivore",
+   "Un carnivore",
+   "Un omnivore",
+   "Un insectivore"
+  ],
+  "explanation": "La vache et la girafe sont des herbivores."
+ },
+ {
+  "id": "kids-quiz-031",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 3,
+  "text": "Quel animal marin vient pondre ses œufs sur les plages de Mohéli ?",
+  "options": [
+   "La tortue verte",
+   "Le dauphin",
+   "La baleine",
+   "Le poulpe"
+  ],
+  "explanation": "La plage d'Itsamia, à Mohéli, est connue pour ses tortues vertes."
+ },
+ {
+  "id": "kids-quiz-032",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 3,
+  "text": "Combien de faces a un cube ?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "12"
+  ],
+  "explanation": "Un cube a 6 faces carrées, 8 sommets et 12 arêtes."
+ },
+ {
+  "id": "kids-quiz-033",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 3,
+  "text": "Combien font 9 × 6 ?",
+  "options": [
+   "54",
+   "56",
+   "45",
+   "63"
+  ],
+  "explanation": "10 × 6 = 60, moins 6 = 54."
+ },
+ {
+  "id": "kids-quiz-034",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 3,
+  "text": "Quelle est la moitié de 50 ?",
+  "options": [
+   "25",
+   "20",
+   "30",
+   "15"
+  ],
+  "explanation": "25 + 25 = 50."
+ },
+ {
+  "id": "kids-quiz-035",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 3,
+  "text": "Combien y a-t-il de minutes dans une heure et demie ?",
+  "options": [
+   "90",
+   "60",
+   "80",
+   "120"
+  ],
+  "explanation": "60 + 30 = 90 minutes."
+ },
+ {
+  "id": "kids-quiz-036",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quelle est la plus grande planète du système solaire ?",
+  "options": [
+   "Jupiter",
+   "Saturne",
+   "La Terre",
+   "Neptune"
+  ],
+  "explanation": "On pourrait ranger plus de 1 000 Terres dans Jupiter."
+ },
+ {
+  "id": "kids-quiz-037",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 3,
+  "text": "À quelle température l'eau gèle-t-elle ?",
+  "options": [
+   "0 °C",
+   "10 °C",
+   "50 °C",
+   "100 °C"
+  ],
+  "explanation": "L'eau gèle à 0 °C et bout à 100 °C au niveau de la mer."
+ },
+ {
+  "id": "kids-quiz-038",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quel est le plus grand océan du monde ?",
+  "options": [
+   "L'océan Pacifique",
+   "L'océan Indien",
+   "L'océan Atlantique",
+   "L'océan Arctique"
+  ],
+  "explanation": "Le Pacifique couvre environ un tiers de la planète."
+ },
+ {
+  "id": "kids-quiz-039",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "geographie",
+  "level": 3,
+  "text": "Dans quel pays se trouve la tour Eiffel ?",
+  "options": [
+   "La France",
+   "L'Italie",
+   "L'Espagne",
+   "L'Angleterre"
+  ],
+  "explanation": "Elle a été construite à Paris pour l'Exposition universelle de 1889."
+ },
+ {
+  "id": "kids-quiz-040",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "comores",
+  "level": 3,
+  "text": "Quel est le nom du grand volcan de la Grande Comore ?",
+  "options": [
+   "Le Karthala",
+   "Le Vésuve",
+   "Le Kilimandjaro",
+   "L'Etna"
+  ],
+  "explanation": "Le Karthala est un volcan actif de 2 361 mètres."
+ },
+ {
+  "id": "kids-quiz-041",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "musique",
+  "level": 3,
+  "text": "Combien de cordes a une guitare classique ?",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "8"
+  ],
+  "explanation": "La guitare classique a 6 cordes, le violon en a 4."
+ },
+ {
+  "id": "junior-quiz-001",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 1,
+  "text": "En quelle année les Comores ont-elles proclamé leur indépendance ?",
+  "options": [
+   "1975",
+   "1960",
+   "1974",
+   "1978"
+  ],
+  "explanation": "L'indépendance a été proclamée le 6 juillet 1975."
+ },
+ {
+  "id": "junior-quiz-002",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 1,
+  "text": "Quel peuple a construit les pyramides de Gizeh ?",
+  "options": [
+   "Les Égyptiens",
+   "Les Romains",
+   "Les Grecs",
+   "Les Vikings"
+  ],
+  "explanation": "Elles servaient de tombeaux aux pharaons."
+ },
+ {
+  "id": "junior-quiz-003",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quelle est la capitale de Madagascar ?",
+  "options": [
+   "Antananarivo",
+   "Toamasina",
+   "Maputo",
+   "Port-Louis"
+  ],
+  "explanation": "Antananarivo se situe sur les hauts plateaux du centre de l'île."
+ },
+ {
+  "id": "junior-quiz-004",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quel est le plus grand désert chaud du monde ?",
+  "options": [
+   "Le Sahara",
+   "Le Kalahari",
+   "Le Gobi",
+   "L'Atacama"
+  ],
+  "explanation": "Le Sahara couvre environ 9 millions de km²."
+ },
+ {
+  "id": "junior-quiz-005",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quel gaz respirons-nous pour vivre ?",
+  "options": [
+   "L'oxygène",
+   "L'hélium",
+   "Le méthane",
+   "Le néon"
+  ],
+  "explanation": "L'air contient environ 21 % d'oxygène."
+ },
+ {
+  "id": "junior-quiz-006",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quelle est la formule chimique de l'eau ?",
+  "options": [
+   "H₂O",
+   "CO₂",
+   "O₂",
+   "NaCl"
+  ],
+  "explanation": "Deux atomes d'hydrogène et un d'oxygène."
+ },
+ {
+  "id": "junior-quiz-007",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 1,
+  "text": "À quoi sert un moteur de recherche ?",
+  "options": [
+   "À trouver des pages sur Internet",
+   "À recharger un téléphone",
+   "À imprimer des photos",
+   "À refroidir un ordinateur"
+  ],
+  "explanation": "Il classe les pages web qui correspondent aux mots recherchés."
+ },
+ {
+  "id": "junior-quiz-008",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 1,
+  "text": "Tous les combien d'années a lieu la Coupe du monde de football ?",
+  "options": [
+   "4 ans",
+   "2 ans",
+   "3 ans",
+   "5 ans"
+  ],
+  "explanation": "La première a eu lieu en Uruguay en 1930."
+ },
+ {
+  "id": "junior-quiz-009",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 1,
+  "text": "Quel est le surnom de l'équipe de football des Comores ?",
+  "options": [
+   "Les Cœlacanthes",
+   "Les Lions",
+   "Les Éléphants",
+   "Les Aigles"
+  ],
+  "explanation": "Le cœlacanthe est un poisson très ancien qui vit dans les eaux comoriennes."
+ },
+ {
+  "id": "junior-quiz-010",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "musique",
+  "level": 1,
+  "text": "Combien de touches a un piano classique ?",
+  "options": [
+   "88",
+   "66",
+   "76",
+   "100"
+  ],
+  "explanation": "52 touches blanches et 36 touches noires."
+ },
+ {
+  "id": "junior-quiz-011",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 1,
+  "text": "Quelles sont les langues officielles des Comores ?",
+  "options": [
+   "Comorien, français et arabe",
+   "Français et anglais",
+   "Arabe et swahili",
+   "Comorien et portugais"
+  ],
+  "explanation": "La Constitution reconnaît ces trois langues."
+ },
+ {
+  "id": "junior-quiz-012",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "afrique",
+  "level": 1,
+  "text": "Quel est le plus long fleuve d'Afrique ?",
+  "options": [
+   "Le Nil",
+   "Le Congo",
+   "Le Niger",
+   "Le Zambèze"
+  ],
+  "explanation": "Le Nil mesure environ 6 650 km."
+ },
+ {
+  "id": "junior-quiz-013",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Qui a été le premier président noir d'Afrique du Sud ?",
+  "options": [
+   "Nelson Mandela",
+   "Desmond Tutu",
+   "Thabo Mbeki",
+   "Steve Biko"
+  ],
+  "explanation": "Il a été élu en 1994, après 27 ans de prison."
+ },
+ {
+  "id": "junior-quiz-014",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "En quelle année l'être humain a-t-il marché sur la Lune pour la première fois ?",
+  "options": [
+   "1969",
+   "1959",
+   "1975",
+   "1981"
+  ],
+  "explanation": "Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure universelle)."
+ },
+ {
+  "id": "junior-quiz-015",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Quelle île a choisi de rester française lors de la consultation de 1974 ?",
+  "options": [
+   "Mayotte",
+   "Mohéli",
+   "Anjouan",
+   "Grande Comore"
+  ],
+  "explanation": "Mayotte est devenue un département français en 2011."
+ },
+ {
+  "id": "junior-quiz-016",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quel canal sépare les Comores de la côte africaine ?",
+  "options": [
+   "Le canal du Mozambique",
+   "Le canal de Suez",
+   "Le canal de Panama",
+   "La Manche"
+  ],
+  "explanation": "Il s'étend entre l'Afrique de l'Est et Madagascar."
+ },
+ {
+  "id": "junior-quiz-017",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quel est le plus haut sommet d'Afrique ?",
+  "options": [
+   "Le Kilimandjaro",
+   "Le mont Kenya",
+   "Le Karthala",
+   "Le mont Cameroun"
+  ],
+  "explanation": "Le Kilimandjaro, en Tanzanie, culmine à 5 895 m."
+ },
+ {
+  "id": "junior-quiz-018",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quel organe pompe le sang dans le corps ?",
+  "options": [
+   "Le cœur",
+   "Le foie",
+   "Les poumons",
+   "Le rein"
+  ],
+  "explanation": "Au repos, il bat environ 60 à 100 fois par minute chez l'adulte."
+ },
+ {
+  "id": "junior-quiz-019",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quelle planète est surnommée la planète rouge ?",
+  "options": [
+   "Mars",
+   "Vénus",
+   "Mercure",
+   "Saturne"
+  ],
+  "explanation": "Sa couleur vient de l'oxyde de fer présent à sa surface."
+ },
+ {
+  "id": "junior-quiz-020",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 2,
+  "text": "Que signifie « www » dans une adresse Internet ?",
+  "options": [
+   "World Wide Web",
+   "World Web Window",
+   "Wide Web World",
+   "Web World Wide"
+  ],
+  "explanation": "Le Web a été inventé par Tim Berners-Lee en 1989."
+ },
+ {
+  "id": "junior-quiz-021",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 2,
+  "text": "Dans quel pays est né le sprinteur Usain Bolt ?",
+  "options": [
+   "La Jamaïque",
+   "Les États-Unis",
+   "Le Kenya",
+   "Trinité-et-Tobago"
+  ],
+  "explanation": "Il détient le record du monde du 100 m en 9,58 secondes."
+ },
+ {
+  "id": "junior-quiz-022",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "musique",
+  "level": 2,
+  "text": "Quel genre musical est associé à Bob Marley ?",
+  "options": [
+   "Le reggae",
+   "Le jazz",
+   "Le rock",
+   "La salsa"
+  ],
+  "explanation": "Le reggae est né en Jamaïque à la fin des années 1960."
+ },
+ {
+  "id": "junior-quiz-023",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 2,
+  "text": "Quelle fleur à parfum fait la réputation des Comores ?",
+  "options": [
+   "L'ylang-ylang",
+   "La tulipe",
+   "La lavande",
+   "Le lotus"
+  ],
+  "explanation": "Son huile essentielle est utilisée en parfumerie."
+ },
+ {
+  "id": "junior-quiz-024",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "afrique",
+  "level": 2,
+  "text": "Quel pays africain n'a pas de façade maritime ?",
+  "options": [
+   "Le Mali",
+   "Le Sénégal",
+   "Le Ghana",
+   "La Tanzanie"
+  ],
+  "explanation": "Le Mali est enclavé, sans accès à la mer."
+ },
+ {
+  "id": "junior-quiz-025",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quelle reine a dirigé l'Égypte et s'est alliée à Jules César ?",
+  "options": [
+   "Cléopâtre",
+   "Néfertiti",
+   "Hatchepsout",
+   "Néfertari"
+  ],
+  "explanation": "Cléopâtre VII fut la dernière souveraine de la dynastie des Ptolémées."
+ },
+ {
+  "id": "junior-quiz-026",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 3,
+  "text": "En quelle année a commencé la Première Guerre mondiale ?",
+  "options": [
+   "1914",
+   "1905",
+   "1918",
+   "1939"
+  ],
+  "explanation": "Elle s'est terminée en 1918."
+ },
+ {
+  "id": "junior-quiz-027",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quel empire avait pour capitale Constantinople ?",
+  "options": [
+   "L'Empire byzantin",
+   "L'Empire inca",
+   "L'Empire du Mali",
+   "L'Empire mongol"
+  ],
+  "explanation": "La ville est aujourd'hui Istanbul, en Turquie."
+ },
+ {
+  "id": "junior-quiz-028",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quelle est la capitale de l'Australie ?",
+  "options": [
+   "Canberra",
+   "Sydney",
+   "Melbourne",
+   "Perth"
+  ],
+  "explanation": "Canberra a été choisie comme compromis entre Sydney et Melbourne."
+ },
+ {
+  "id": "junior-quiz-029",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quel détroit sépare l'Afrique de l'Europe ?",
+  "options": [
+   "Gibraltar",
+   "Ormuz",
+   "Béring",
+   "Malacca"
+  ],
+  "explanation": "Il ne mesure qu'environ 14 km à son point le plus étroit."
+ },
+ {
+  "id": "junior-quiz-030",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quel est le symbole chimique du fer ?",
+  "options": [
+   "Fe",
+   "Fr",
+   "Fi",
+   "Ir"
+  ],
+  "explanation": "Fe vient du latin « ferrum »."
+ },
+ {
+  "id": "junior-quiz-031",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Comment les plantes fabriquent-elles leur nourriture avec la lumière ?",
+  "options": [
+   "Par la photosynthèse",
+   "Par la digestion",
+   "Par la fermentation",
+   "Par l'évaporation"
+  ],
+  "explanation": "Elles transforment eau et CO₂ en sucres grâce à la lumière."
+ },
+ {
+  "id": "junior-quiz-032",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 3,
+  "text": "Combien de bits y a-t-il dans un octet ?",
+  "options": [
+   "8",
+   "4",
+   "10",
+   "16"
+  ],
+  "explanation": "Un octet permet de représenter 256 valeurs."
+ },
+ {
+  "id": "junior-quiz-033",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 3,
+  "text": "Contre quel pays les Comores ont-elles joué leur 8e de finale de la CAN 2021 ?",
+  "options": [
+   "Le Cameroun",
+   "Le Ghana",
+   "Le Maroc",
+   "Le Gabon"
+  ],
+  "explanation": "Les Comores ont perdu 2-1 avec un joueur de champ, Chaker Alhadhur, dans les buts."
+ },
+ {
+  "id": "junior-quiz-034",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "musique",
+  "level": 3,
+  "text": "Quel compositeur devenu sourd a écrit l'« Ode à la joie » ?",
+  "options": [
+   "Beethoven",
+   "Mozart",
+   "Bach",
+   "Chopin"
+  ],
+  "explanation": "Elle se trouve dans sa 9e symphonie, créée en 1824."
+ },
+ {
+  "id": "junior-quiz-035",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 3,
+  "text": "Quelle est la capitale de l'île d'Anjouan ?",
+  "options": [
+   "Mutsamudu",
+   "Fomboni",
+   "Domoni",
+   "Mitsamiouli"
+  ],
+  "explanation": "Mutsamudu possède une médina et une citadelle anciennes."
+ },
+ {
+  "id": "junior-quiz-036",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "afrique",
+  "level": 3,
+  "text": "Quel empereur du Mali est célèbre pour son pèlerinage à La Mecque chargé d'or ?",
+  "options": [
+   "Mansa Moussa",
+   "Soundiata Keïta",
+   "Samory Touré",
+   "Askia Mohammed"
+  ],
+  "explanation": "Son voyage de 1324 a marqué les mémoires jusqu'en Europe."
+ },
+ {
+  "id": "expert-quiz-001",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 1,
+  "text": "Qui a proclamé l'indépendance des Comores ?",
+  "options": [
+   "Ahmed Abdallah",
+   "Ali Soilihi",
+   "Saïd Mohamed Djohar",
+   "Azali Assoumani"
+  ],
+  "explanation": "Ahmed Abdallah l'a proclamée le 6 juillet 1975."
+ },
+ {
+  "id": "expert-quiz-002",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 1,
+  "text": "En quelle année est tombé le mur de Berlin ?",
+  "options": [
+   "1989",
+   "1985",
+   "1991",
+   "1993"
+  ],
+  "explanation": "Le mur est tombé dans la nuit du 9 novembre 1989."
+ },
+ {
+  "id": "expert-quiz-003",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quel pays a la plus grande superficie du monde ?",
+  "options": [
+   "La Russie",
+   "Le Canada",
+   "La Chine",
+   "Les États-Unis"
+  ],
+  "explanation": "La Russie couvre environ 17 millions de km²."
+ },
+ {
+  "id": "expert-quiz-004",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 1,
+  "text": "Dans quelle ville se trouve le siège de l'Union africaine ?",
+  "options": [
+   "Addis-Abeba",
+   "Nairobi",
+   "Le Caire",
+   "Abuja"
+  ],
+  "explanation": "L'Union africaine siège dans la capitale éthiopienne."
+ },
+ {
+  "id": "expert-quiz-005",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quelle particule porte une charge électrique négative ?",
+  "options": [
+   "L'électron",
+   "Le proton",
+   "Le neutron",
+   "Le photon"
+  ],
+  "explanation": "Le proton est positif et le neutron est neutre."
+ },
+ {
+  "id": "expert-quiz-006",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 1,
+  "text": "Qui a formulé la théorie de la relativité générale ?",
+  "options": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Niels Bohr",
+   "Galilée"
+  ],
+  "explanation": "Einstein l'a publiée en 1915."
+ },
+ {
+  "id": "expert-quiz-007",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 1,
+  "text": "Quelle est la monnaie des Comores ?",
+  "options": [
+   "Le franc comorien",
+   "L'euro",
+   "Le franc CFA",
+   "L'ariary"
+  ],
+  "explanation": "Le franc comorien est arrimé à l'euro."
+ },
+ {
+  "id": "expert-quiz-008",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 1,
+  "text": "Que mesure le PIB ?",
+  "options": [
+   "La richesse produite dans un pays",
+   "La dette d'un pays",
+   "Le nombre d'emplois",
+   "Le prix du pétrole"
+  ],
+  "explanation": "Le produit intérieur brut mesure la production sur une période donnée."
+ },
+ {
+  "id": "expert-quiz-009",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "politique",
+  "level": 1,
+  "text": "Combien de membres permanents compte le Conseil de sécurité de l'ONU ?",
+  "options": [
+   "5",
+   "7",
+   "10",
+   "15"
+  ],
+  "explanation": "Chine, États-Unis, France, Royaume-Uni et Russie."
+ },
+ {
+  "id": "expert-quiz-010",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 1,
+  "text": "Quel nombre complète la suite 2, 4, 8, 16, … ?",
+  "options": [
+   "32",
+   "24",
+   "20",
+   "30"
+  ],
+  "explanation": "Chaque nombre est le double du précédent."
+ },
+ {
+  "id": "expert-quiz-011",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sport",
+  "level": 1,
+  "text": "Quel pays a remporté la Coupe du monde de football 2022 ?",
+  "options": [
+   "L'Argentine",
+   "La France",
+   "Le Brésil",
+   "Le Maroc"
+  ],
+  "explanation": "L'Argentine a battu la France aux tirs au but, au Qatar."
+ },
+ {
+  "id": "expert-quiz-012",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "comores",
+  "level": 1,
+  "text": "Comment appelle-t-on le grand mariage coutumier de la Grande Comore ?",
+  "options": [
+   "Le Anda",
+   "Le Maoulida",
+   "Le Twarab",
+   "Le Shigoma"
+  ],
+  "explanation": "Le Anda donne à celui qui l'accomplit le statut de notable."
+ },
+ {
+  "id": "expert-quiz-013",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "Quel événement déclenche la Révolution française le 14 juillet 1789 ?",
+  "options": [
+   "La prise de la Bastille",
+   "L'exécution de Louis XVI",
+   "Le sacre de Napoléon",
+   "La fuite à Varennes"
+  ],
+  "explanation": "La Bastille était une forteresse et une prison royale."
+ },
+ {
+  "id": "expert-quiz-014",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "En quelle année les îles des Comores autres que Mayotte passent-elles sous protectorat français ?",
+  "options": [
+   "1886",
+   "1841",
+   "1912",
+   "1946"
+  ],
+  "explanation": "Mayotte avait été cédée à la France dès 1841."
+ },
+ {
+  "id": "expert-quiz-015",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "Qui a mené une politique révolutionnaire aux Comores entre 1976 et 1978 ?",
+  "options": [
+   "Ali Soilihi",
+   "Ahmed Abdallah",
+   "Taki Abdoulkarim",
+   "Saïd Ibrahim"
+  ],
+  "explanation": "Ali Soilihi a été renversé en mai 1978."
+ },
+ {
+  "id": "expert-quiz-016",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quel lac est le plus profond du monde ?",
+  "options": [
+   "Le lac Baïkal",
+   "Le lac Tanganyika",
+   "Le lac Victoria",
+   "Le lac Supérieur"
+  ],
+  "explanation": "Le Baïkal, en Sibérie, atteint environ 1 640 m de profondeur."
+ },
+ {
+  "id": "expert-quiz-017",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 2,
+  "text": "Que signifie le sigle ADN ?",
+  "options": [
+   "Acide désoxyribonucléique",
+   "Acide dinucléaire",
+   "Agent de division nucléaire",
+   "Acide diazoté naturel"
+  ],
+  "explanation": "L'ADN porte l'information génétique."
+ },
+ {
+  "id": "expert-quiz-018",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quelle scientifique a reçu deux prix Nobel dans deux disciplines ?",
+  "options": [
+   "Marie Curie",
+   "Rosalind Franklin",
+   "Ada Lovelace",
+   "Lise Meitner"
+  ],
+  "explanation": "Physique en 1903 et chimie en 1911."
+ },
+ {
+  "id": "expert-quiz-019",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 2,
+  "text": "Comment appelle-t-on une hausse générale et durable des prix ?",
+  "options": [
+   "L'inflation",
+   "La déflation",
+   "La récession",
+   "La dévaluation"
+  ],
+  "explanation": "L'inflation réduit le pouvoir d'achat de la monnaie."
+ },
+ {
+  "id": "expert-quiz-020",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 2,
+  "text": "Quelle organisation encadre les règles du commerce international ?",
+  "options": [
+   "L'OMC",
+   "L'OMS",
+   "L'UNESCO",
+   "L'OTAN"
+  ],
+  "explanation": "L'Organisation mondiale du commerce siège à Genève. Les Comores l'ont rejointe en 2024."
+ },
+ {
+  "id": "expert-quiz-021",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "politique",
+  "level": 2,
+  "text": "Quelle est la durée du mandat du président de l'Union des Comores ?",
+  "options": [
+   "5 ans",
+   "4 ans",
+   "6 ans",
+   "7 ans"
+  ],
+  "explanation": "La Constitution révisée en 2018 prévoit cinq ans, renouvelables une fois."
+ },
+ {
+  "id": "expert-quiz-022",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Si 5 machines font 5 objets en 5 minutes, combien de temps faut-il à 100 machines pour 100 objets ?",
+  "options": [
+   "5 minutes",
+   "100 minutes",
+   "20 minutes",
+   "1 minute"
+  ],
+  "explanation": "Chaque machine fabrique un objet en 5 minutes."
+ },
+ {
+  "id": "expert-quiz-023",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "musique",
+  "level": 2,
+  "text": "Quelle chanteuse béninoise a reçu plusieurs Grammy Awards ?",
+  "options": [
+   "Angélique Kidjo",
+   "Miriam Makeba",
+   "Cesária Évora",
+   "Oumou Sangaré"
+  ],
+  "explanation": "Miriam Makeba était sud-africaine et Cesária Évora cap-verdienne."
+ },
+ {
+  "id": "expert-quiz-024",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "afrique",
+  "level": 2,
+  "text": "Quel pays africain s'appelait autrefois la Haute-Volta ?",
+  "options": [
+   "Le Burkina Faso",
+   "Le Bénin",
+   "Le Ghana",
+   "Le Niger"
+  ],
+  "explanation": "Thomas Sankara a changé son nom en 1984."
+ },
+ {
+  "id": "expert-quiz-025",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quel traité a mis fin à la guerre de Trente Ans en 1648 ?",
+  "options": [
+   "Les traités de Westphalie",
+   "Le traité de Versailles",
+   "Le traité d'Utrecht",
+   "Le traité de Tordesillas"
+  ],
+  "explanation": "Ils ont aussi marqué le droit international moderne."
+ },
+ {
+  "id": "expert-quiz-026",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "En quelle année a eu lieu la conférence de Berlin sur le partage de l'Afrique ?",
+  "options": [
+   "1884-1885",
+   "1870-1871",
+   "1899-1900",
+   "1914-1915"
+  ],
+  "explanation": "Elle s'est tenue de novembre 1884 à février 1885."
+ },
+ {
+  "id": "expert-quiz-027",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quel accord de 2001 a préparé la réconciliation entre les îles comoriennes ?",
+  "options": [
+   "L'accord de Fomboni",
+   "L'accord d'Arusha",
+   "L'accord de Nairobi",
+   "L'accord de Lomé"
+  ],
+  "explanation": "Il a ouvert la voie à la Constitution de l'Union des Comores."
+ },
+ {
+  "id": "expert-quiz-028",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quelle est la capitale du Bhoutan ?",
+  "options": [
+   "Thimphou",
+   "Katmandou",
+   "Paro",
+   "Dacca"
+  ],
+  "explanation": "Le Bhoutan est un royaume de l'Himalaya."
+ },
+ {
+  "id": "expert-quiz-029",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quel est le numéro atomique du carbone ?",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "14"
+  ],
+  "explanation": "Un atome de carbone possède 6 protons."
+ },
+ {
+  "id": "expert-quiz-030",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "En quelle année un cœlacanthe vivant a-t-il été identifié par les scientifiques, alors qu'on le croyait éteint ?",
+  "options": [
+   "1938",
+   "1895",
+   "1952",
+   "1975"
+  ],
+  "explanation": "Il a été pêché au large de l'Afrique du Sud. Un second a été étudié aux Comores en 1952."
+ },
+ {
+  "id": "expert-quiz-031",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 3,
+  "text": "Quel économiste a écrit « La Richesse des nations » (1776) ?",
+  "options": [
+   "Adam Smith",
+   "Karl Marx",
+   "John Maynard Keynes",
+   "David Ricardo"
+  ],
+  "explanation": "L'ouvrage est un texte fondateur de l'économie classique."
+ },
+ {
+  "id": "expert-quiz-032",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Quel penseur a théorisé la séparation des pouvoirs dans « De l'esprit des lois » ?",
+  "options": [
+   "Montesquieu",
+   "Rousseau",
+   "Voltaire",
+   "Hobbes"
+  ],
+  "explanation": "L'ouvrage a été publié en 1748."
+ },
+ {
+  "id": "expert-quiz-033",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Quel nombre complète la suite 1, 1, 2, 3, 5, 8, … ?",
+  "options": [
+   "13",
+   "11",
+   "12",
+   "15"
+  ],
+  "explanation": "C'est la suite de Fibonacci : chaque terme est la somme des deux précédents."
+ },
+ {
+  "id": "expert-quiz-034",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Une batte et une balle coûtent 110 francs. La batte coûte 100 francs de plus que la balle. Combien coûte la balle ?",
+  "options": [
+   "5 francs",
+   "10 francs",
+   "15 francs",
+   "1 franc"
+  ],
+  "explanation": "Balle 5 et batte 105 : total 110, écart 100."
+ },
+ {
+  "id": "expert-quiz-035",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "musique",
+  "level": 3,
+  "text": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+  "options": [
+   "Vivaldi",
+   "Haendel",
+   "Verdi",
+   "Haydn"
+  ],
+  "explanation": "Ces quatre concertos pour violon ont été publiés en 1725."
+ },
+ {
+  "id": "expert-quiz-036",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "afrique",
+  "level": 3,
+  "text": "Quelle bataille de 1896 a vu l'Éthiopie vaincre l'armée italienne ?",
+  "options": [
+   "Adoua",
+   "Isandhlwana",
+   "Omdurman",
+   "El-Alamein"
+  ],
+  "explanation": "La victoire de Ménélik II a préservé l'indépendance éthiopienne."
+ },
+ {
+  "id": "kids-riddle-001",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "J'ai des aiguilles mais je ne couds pas. Qui suis-je ?",
+  "options": [
+   "Une horloge",
+   "Un cactus",
+   "Une couturière",
+   "Un hérisson"
+  ],
+  "explanation": "Les aiguilles de l'horloge indiquent l'heure."
+ },
+ {
+  "id": "kids-riddle-002",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "Plus je sèche, plus je suis mouillée. Qui suis-je ?",
+  "options": [
+   "Une serviette",
+   "Une éponge de mer",
+   "La pluie",
+   "Une fleur"
+  ],
+  "explanation": "La serviette se mouille en séchant quelqu'un."
+ },
+ {
+  "id": "kids-riddle-003",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "J'ai des dents mais je ne mords pas. Qui suis-je ?",
+  "options": [
+   "Un peigne",
+   "Un chien",
+   "Un requin",
+   "Une fourchette"
+  ],
+  "explanation": "Les « dents » du peigne servent à coiffer."
+ },
+ {
+  "id": "kids-riddle-004",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "Je tombe sans me faire mal. Qui suis-je ?",
+  "options": [
+   "La pluie",
+   "Un enfant",
+   "Un vélo",
+   "Un oiseau"
+  ],
+  "explanation": "La pluie tombe des nuages."
+ },
+ {
+  "id": "kids-riddle-005",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "Je te suis partout au soleil, mais je disparais dans le noir. Qui suis-je ?",
+  "options": [
+   "Ton ombre",
+   "Ton chat",
+   "Ton cahier",
+   "Ton ami"
+  ],
+  "explanation": "Sans lumière, il n'y a pas d'ombre."
+ },
+ {
+  "id": "kids-riddle-006",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "Il y a 3 oiseaux sur une branche, 1 s'envole. Combien en reste-t-il ?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "explanation": "3 − 1 = 2."
+ },
+ {
+  "id": "kids-riddle-007",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "Je suis pleine de trous, mais je retiens l'eau. Qui suis-je ?",
+  "options": [
+   "Une éponge",
+   "Une assiette",
+   "Une bouteille",
+   "Une chaussure"
+  ],
+  "explanation": "L'éponge retient l'eau dans ses petits trous."
+ },
+ {
+  "id": "kids-riddle-008",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "Quel mois a 28 jours ?",
+  "options": [
+   "Tous les mois",
+   "Février seulement",
+   "Janvier",
+   "Aucun"
+  ],
+  "explanation": "Tous les mois ont au moins 28 jours !"
+ },
+ {
+  "id": "junior-riddle-001",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Le père de Léa a trois filles : Lala, Lélé et… ?",
+  "options": [
+   "Léa",
+   "Lili",
+   "Lola",
+   "Lulu"
+  ],
+  "explanation": "La réponse est dans la question : le père de Léa !"
+ },
+ {
+  "id": "junior-riddle-002",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Je grandis sans être vivant et j'ai besoin d'air, mais l'eau me tue. Qui suis-je ?",
+  "options": [
+   "Le feu",
+   "Un nuage",
+   "Un arbre",
+   "Le vent"
+  ],
+  "explanation": "Le feu a besoin d'oxygène pour brûler."
+ },
+ {
+  "id": "junior-riddle-003",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Quel nombre complète la suite 3, 6, 9, 12, … ?",
+  "options": [
+   "15",
+   "14",
+   "16",
+   "18"
+  ],
+  "explanation": "On ajoute 3 à chaque fois."
+ },
+ {
+  "id": "junior-riddle-004",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Qu'est-ce qui pèse le plus lourd : 1 kg de plumes ou 1 kg de fer ?",
+  "options": [
+   "Ils pèsent pareil",
+   "Les plumes",
+   "Le fer",
+   "Cela dépend de la météo"
+  ],
+  "explanation": "Un kilogramme reste un kilogramme."
+ },
+ {
+  "id": "junior-riddle-005",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "J'ai des villes sans maisons et des rivières sans eau. Qui suis-je ?",
+  "options": [
+   "Une carte",
+   "Un désert",
+   "Un rêve",
+   "Un miroir"
+  ],
+  "explanation": "Une carte représente les villes et les rivières."
+ },
+ {
+  "id": "junior-riddle-006",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Dans une course, tu dépasses le deuxième. À quelle place es-tu ?",
+  "options": [
+   "Deuxième",
+   "Premier",
+   "Troisième",
+   "Dernier"
+  ],
+  "explanation": "Tu prends sa place : la deuxième."
+ },
+ {
+  "id": "junior-riddle-007",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Combien de fois peut-on soustraire 5 de 25 ?",
+  "options": [
+   "Une seule fois",
+   "5 fois",
+   "4 fois",
+   "25 fois"
+  ],
+  "explanation": "Après la première fois, on soustrait 5 de 20, plus de 25 !"
+ },
+ {
+  "id": "junior-riddle-008",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Un fermier a 17 moutons. Tous meurent sauf 9. Combien en reste-t-il ?",
+  "options": [
+   "9",
+   "8",
+   "17",
+   "0"
+  ],
+  "explanation": "« Tous sauf 9 » : il en reste 9."
+ },
+ {
+  "id": "expert-riddle-001",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Un nénuphar double de surface chaque jour et couvre le lac en 48 jours. Quand en couvrait-il la moitié ?",
+  "options": [
+   "Au 47e jour",
+   "Au 24e jour",
+   "Au 36e jour",
+   "Au 12e jour"
+  ],
+  "explanation": "La veille du dernier jour, il couvrait la moitié."
+ },
+ {
+  "id": "expert-riddle-002",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Quel nombre complète la suite 1, 4, 9, 16, 25, … ?",
+  "options": [
+   "36",
+   "30",
+   "35",
+   "49"
+  ],
+  "explanation": "Ce sont les carrés : 6 × 6 = 36."
+ },
+ {
+  "id": "expert-riddle-003",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Un père et son fils ont 36 ans à eux deux. Le père a 30 ans de plus. Quel âge a le fils ?",
+  "options": [
+   "3 ans",
+   "6 ans",
+   "5 ans",
+   "4 ans"
+  ],
+  "explanation": "3 + 33 = 36, et 33 − 3 = 30."
+ },
+ {
+  "id": "expert-riddle-004",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Combien de poignées de main échangent 5 personnes si chacune salue toutes les autres une fois ?",
+  "options": [
+   "10",
+   "20",
+   "15",
+   "25"
+  ],
+  "explanation": "5 × 4 ÷ 2 = 10."
+ },
+ {
+  "id": "expert-riddle-005",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Tous les Bloups sont des Razzis et tous les Razzis sont des Lazzis. Que peut-on affirmer ?",
+  "options": [
+   "Tous les Bloups sont des Lazzis",
+   "Tous les Lazzis sont des Bloups",
+   "Aucun Bloup n'est un Lazzi",
+   "Tous les Razzis sont des Bloups"
+  ],
+  "explanation": "C'est un syllogisme : A ⊂ B et B ⊂ C, donc A ⊂ C."
+ },
+ {
+  "id": "expert-riddle-006",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Il est 3 h 00. Quel est l'angle entre les aiguilles de l'horloge ?",
+  "options": [
+   "90°",
+   "60°",
+   "45°",
+   "120°"
+  ],
+  "explanation": "Trois heures sur douze font un quart de tour."
+ },
+ {
+  "id": "expert-riddle-007",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Quelle est la prochaine lettre : U, D, T, Q, C, … ?",
+  "options": [
+   "S",
+   "P",
+   "X",
+   "O"
+  ],
+  "explanation": "Initiales de Un, Deux, Trois, Quatre, Cinq, Six."
+ },
+ {
+  "id": "expert-riddle-008",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Un prix augmente de 10 % puis baisse de 10 %. Par rapport au départ, il est…",
+  "options": [
+   "Plus bas de 1 %",
+   "Identique",
+   "Plus haut de 1 %",
+   "Plus bas de 10 %"
+  ],
+  "explanation": "1,10 × 0,90 = 0,99."
+ },
+ {
+  "id": "kids-truefalse-001",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Les poissons respirent grâce à leurs branchies.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Les branchies captent l'oxygène dissous dans l'eau."
+ },
+ {
+  "id": "kids-truefalse-002",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "La girafe a un cou très court.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Son cou peut mesurer environ 2 mètres."
+ },
+ {
+  "id": "kids-truefalse-003",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "Un carré a quatre côtés égaux.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Ses quatre angles sont aussi égaux."
+ },
+ {
+  "id": "kids-truefalse-004",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "La Lune est plus grosse que la Terre.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "La Terre est presque quatre fois plus large que la Lune."
+ },
+ {
+  "id": "kids-truefalse-005",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "10 est plus grand que 8.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "10 vient deux nombres après 8."
+ },
+ {
+  "id": "kids-truefalse-006",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Les serpents ont quatre pattes.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Les serpents rampent, ils n'ont pas de pattes."
+ },
+ {
+  "id": "kids-truefalse-007",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "La glace est de l'eau gelée.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "L'eau devient de la glace à 0 °C."
+ },
+ {
+  "id": "kids-truefalse-008",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "comores",
+  "level": 1,
+  "text": "Les Comores sont des îles.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "C'est un archipel de l'océan Indien."
+ },
+ {
+  "id": "kids-truefalse-009",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "La chauve-souris est un oiseau.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est un mammifère capable de voler."
+ },
+ {
+  "id": "kids-truefalse-010",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "Une semaine compte sept jours.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "De lundi à dimanche."
+ },
+ {
+  "id": "kids-truefalse-011",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "En mélangeant du rouge et du jaune, on obtient du vert.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "On obtient de l'orange."
+ },
+ {
+  "id": "kids-truefalse-012",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "geographie",
+  "level": 1,
+  "text": "L'Afrique est un pays.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est un continent qui compte plus de cinquante pays."
+ },
+ {
+  "id": "junior-truefalse-001",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Le Soleil est une étoile.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "C'est l'étoile au centre de notre système solaire."
+ },
+ {
+  "id": "junior-truefalse-002",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "La capitale du Brésil est Rio de Janeiro.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est Brasília, depuis 1960."
+ },
+ {
+  "id": "junior-truefalse-003",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Les Comores sont devenues indépendantes en 1975.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Le 6 juillet 1975."
+ },
+ {
+  "id": "junior-truefalse-004",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Le corps d'un adulte compte environ 206 os.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Un nouveau-né en a davantage, car certains se soudent ensuite."
+ },
+ {
+  "id": "junior-truefalse-005",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sport",
+  "level": 2,
+  "text": "Un match de basket NBA se joue en deux mi-temps de 45 minutes.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Il se joue en quatre quarts-temps de 12 minutes."
+ },
+ {
+  "id": "junior-truefalse-006",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "comores",
+  "level": 2,
+  "text": "Le Karthala est un volcan éteint.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Il est actif. Ses éruptions de 2005 ont touché de nombreux villages."
+ },
+ {
+  "id": "junior-truefalse-007",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Le Nil se jette dans la mer Méditerranée.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Son delta se trouve au nord de l'Égypte."
+ },
+ {
+  "id": "junior-truefalse-008",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Le son se déplace plus vite que la lumière.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est l'inverse : on voit l'éclair avant d'entendre le tonnerre."
+ },
+ {
+  "id": "junior-truefalse-009",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "musique",
+  "level": 2,
+  "text": "Le violon a quatre cordes.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Sol, ré, la et mi."
+ },
+ {
+  "id": "junior-truefalse-010",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "technologie",
+  "level": 2,
+  "text": "Le Wi-Fi utilise des ondes radio.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Le plus souvent sur 2,4 ou 5 GHz."
+ },
+ {
+  "id": "junior-truefalse-011",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "afrique",
+  "level": 2,
+  "text": "Madagascar est la plus grande île d'Afrique.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "C'est aussi l'une des plus grandes îles du monde."
+ },
+ {
+  "id": "junior-truefalse-012",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Christophe Colomb a atteint l'Amérique en 1592.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'était en 1492."
+ },
+ {
+  "id": "expert-truefalse-001",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "La vitesse de la lumière dans le vide est d'environ 300 000 km/s.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Exactement 299 792,458 km/s."
+ },
+ {
+  "id": "expert-truefalse-002",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "geographie",
+  "level": 3,
+  "text": "Istanbul est la capitale de la Turquie.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "La capitale est Ankara."
+ },
+ {
+  "id": "expert-truefalse-003",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Les Comores ont adhéré à l'ONU en 1975.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "L'adhésion date du 12 novembre 1975."
+ },
+ {
+  "id": "expert-truefalse-004",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "economie",
+  "level": 3,
+  "text": "Une récession correspond à une forte croissance économique.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est au contraire un recul de l'activité."
+ },
+ {
+  "id": "expert-truefalse-005",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Napoléon Bonaparte est mort à Sainte-Hélène.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Il y est mort en exil le 5 mai 1821."
+ },
+ {
+  "id": "expert-truefalse-006",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Les antibiotiques sont efficaces contre les virus.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Ils agissent sur les bactéries, pas sur les virus."
+ },
+ {
+  "id": "expert-truefalse-007",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "afrique",
+  "level": 3,
+  "text": "L'Éthiopie possède son propre calendrier.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Il a environ sept à huit ans de décalage avec le calendrier grégorien."
+ },
+ {
+  "id": "expert-truefalse-008",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Tout nombre divisible par 9 est aussi divisible par 3.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Car 9 = 3 × 3."
+ },
+ {
+  "id": "expert-truefalse-009",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "geographie",
+  "level": 3,
+  "text": "Le Vatican est le plus petit État du monde.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Sa superficie est d'environ 0,44 km²."
+ },
+ {
+  "id": "expert-truefalse-010",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "La Seconde Guerre mondiale a commencé en 1941 en Europe.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Elle a commencé en septembre 1939, avec l'invasion de la Pologne."
+ },
+ {
+  "id": "expert-truefalse-011",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Le diamant est composé de carbone.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Comme le graphite, mais avec une autre structure cristalline."
+ },
+ {
+  "id": "expert-truefalse-012",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "economie",
+  "level": 3,
+  "text": "Le siège de la Banque mondiale se trouve à Genève.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Il se trouve à Washington."
+ },
+ {
+  "id": "kids-whoami-001",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je vis en Afrique.",
+   "J'ai une crinière.",
+   "On m'appelle le roi des animaux."
+  ],
+  "options": [
+   "Le lion",
+   "Le zèbre",
+   "Le singe",
+   "L'hippopotame"
+  ],
+  "explanation": "Seul le lion mâle porte une grande crinière."
+ },
+ {
+  "id": "kids-whoami-002",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis noir et blanc.",
+   "Je ressemble à un cheval.",
+   "J'ai des rayures."
+  ],
+  "options": [
+   "Le zèbre",
+   "Le panda",
+   "La vache",
+   "Le pingouin"
+  ],
+  "explanation": "Chaque zèbre a des rayures uniques."
+ },
+ {
+  "id": "kids-whoami-003",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je porte ma maison sur mon dos.",
+   "Je marche lentement.",
+   "Je peux vivre très longtemps."
+  ],
+  "options": [
+   "La tortue",
+   "L'escargot de mer",
+   "Le crabe",
+   "Le lapin"
+  ],
+  "explanation": "Certaines tortues vivent plus de 100 ans."
+ },
+ {
+  "id": "kids-whoami-004",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'ai des pages.",
+   "On me trouve à l'école.",
+   "On me lit."
+  ],
+  "options": [
+   "Un livre",
+   "Un stylo",
+   "Une règle",
+   "Un cartable"
+  ],
+  "explanation": "Les livres se trouvent aussi à la bibliothèque."
+ },
+ {
+  "id": "kids-whoami-005",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis dans la salle de bain.",
+   "Je mousse avec l'eau.",
+   "Je sers à me laver les mains."
+  ],
+  "options": [
+   "Le savon",
+   "La serviette",
+   "Le miroir",
+   "Le seau"
+  ],
+  "explanation": "Se laver les mains avec du savon élimine les microbes."
+ },
+ {
+  "id": "kids-whoami-006",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je vis dans la mer.",
+   "J'ai huit bras.",
+   "Je crache de l'encre."
+  ],
+  "options": [
+   "La pieuvre",
+   "Le requin",
+   "La méduse",
+   "Le crabe"
+  ],
+  "explanation": "La pieuvre se cache grâce à son nuage d'encre."
+ },
+ {
+  "id": "kids-whoami-007",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis petite et je travaille en groupe.",
+   "Je peux porter plus lourd que moi.",
+   "Je vis dans une colonie."
+  ],
+  "options": [
+   "La fourmi",
+   "La souris",
+   "La mouche",
+   "L'araignée"
+  ],
+  "explanation": "Une fourmi porte plusieurs fois son propre poids."
+ },
+ {
+  "id": "kids-whoami-008",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'ai deux roues.",
+   "J'ai des pédales.",
+   "On me conduit avec un casque."
+  ],
+  "options": [
+   "Le vélo",
+   "La voiture",
+   "Le bateau",
+   "L'avion"
+  ],
+  "explanation": "Le casque protège la tête en cas de chute."
+ },
+ {
+  "id": "junior-whoami-001",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis née en Pologne.",
+   "J'ai étudié la radioactivité.",
+   "J'ai reçu deux prix Nobel."
+  ],
+  "options": [
+   "Marie Curie",
+   "Ada Lovelace",
+   "Rosa Parks",
+   "Frida Kahlo"
+  ],
+  "explanation": "Elle a découvert le polonium et le radium."
+ },
+ {
+  "id": "junior-whoami-002",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'ai passé 27 ans en prison.",
+   "J'ai lutté contre l'apartheid.",
+   "J'ai présidé l'Afrique du Sud."
+  ],
+  "options": [
+   "Nelson Mandela",
+   "Martin Luther King",
+   "Kwame Nkrumah",
+   "Gandhi"
+  ],
+  "explanation": "Il a reçu le prix Nobel de la paix en 1993."
+ },
+ {
+  "id": "junior-whoami-003",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis né en Italie en 1452.",
+   "J'ai dessiné des machines volantes.",
+   "J'ai peint la Joconde."
+  ],
+  "options": [
+   "Léonard de Vinci",
+   "Michel-Ange",
+   "Galilée",
+   "Raphaël"
+  ],
+  "explanation": "La Joconde est exposée au musée du Louvre."
+ },
+ {
+  "id": "junior-whoami-004",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis kenyane.",
+   "J'ai fait planter des millions d'arbres.",
+   "J'ai reçu le Nobel de la paix en 2004."
+  ],
+  "options": [
+   "Wangari Maathai",
+   "Miriam Makeba",
+   "Ellen Johnson Sirleaf",
+   "Chimamanda Ngozi Adichie"
+  ],
+  "explanation": "Elle a fondé le mouvement de la ceinture verte."
+ },
+ {
+  "id": "junior-whoami-005",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "animaux",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "On me croyait disparu depuis des millions d'années.",
+   "Je vis dans les profondeurs de l'océan Indien.",
+   "Je suis l'emblème du football comorien."
+  ],
+  "options": [
+   "Le cœlacanthe",
+   "Le requin-baleine",
+   "Le thon",
+   "La raie manta"
+  ],
+  "explanation": "Le cœlacanthe est surnommé « fossile vivant »."
+ },
+ {
+  "id": "junior-whoami-006",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis né en Jamaïque.",
+   "Mon geste de victoire imite un éclair.",
+   "Je suis l'homme le plus rapide du monde."
+  ],
+  "options": [
+   "Usain Bolt",
+   "Bob Marley",
+   "Carl Lewis",
+   "Eliud Kipchoge"
+  ],
+  "explanation": "Il a couru le 100 m en 9,58 s en 2009."
+ },
+ {
+  "id": "junior-whoami-007",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'ai prononcé un discours célèbre en 1963.",
+   "J'étais pasteur.",
+   "J'ai dit « I have a dream »."
+  ],
+  "options": [
+   "Martin Luther King",
+   "Malcolm X",
+   "Barack Obama",
+   "Mohamed Ali"
+  ],
+  "explanation": "Le discours a eu lieu à Washington."
+ },
+ {
+  "id": "junior-whoami-008",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "objets",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je n'ai pas besoin de pile.",
+   "Mon aiguille indique le nord.",
+   "Les marins m'utilisent depuis des siècles."
+  ],
+  "options": [
+   "La boussole",
+   "Le télescope",
+   "Le sextant",
+   "La montre"
+  ],
+  "explanation": "L'aiguille aimantée s'aligne sur le champ magnétique terrestre."
+ },
+ {
+  "id": "kids-word-001",
+  "kind": "word",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "Étoile qui éclaire et réchauffe la Terre.",
+  "hints": [
+   "Il brille dans le ciel le jour."
+  ],
+  "options": [
+   "SOLEIL"
+  ],
+  "explanation": "Étoile qui éclaire et réchauffe la Terre."
+ },
+ {
+  "id": "kids-word-002",
+  "kind": "word",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Reptile protégé par une carapace.",
+  "hints": [
+   "Elle porte sa maison."
+  ],
+  "options": [
+   "TORTUE"
+  ],
+  "explanation": "Reptile protégé par une carapace."
+ },
+ {
+  "id": "kids-word-003",
+  "kind": "word",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Fruit allongé que les singes adorent.",
+  "hints": [
+   "Un fruit jaune."
+  ],
+  "options": [
+   "BANANE"
+  ],
+  "explanation": "Fruit allongé que les singes adorent."
+ },
+ {
+  "id": "kids-word-004",
+  "kind": "word",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Lieu où les enfants suivent des cours.",
+  "hints": [
+   "On y apprend à lire."
+  ],
+  "options": [
+   "ECOLE"
+  ],
+  "explanation": "Lieu où les enfants suivent des cours."
+ },
+ {
+  "id": "kids-word-005",
+  "kind": "word",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Animal de la ferme qui bêle.",
+  "hints": [
+   "Il donne de la laine."
+  ],
+  "options": [
+   "MOUTON"
+  ],
+  "explanation": "Animal de la ferme qui bêle."
+ },
+ {
+  "id": "kids-word-006",
+  "kind": "word",
+  "space": "kids",
+  "category": "sport",
+  "level": 1,
+  "text": "Objet rond rempli d'air utilisé pour jouer.",
+  "hints": [
+   "On tape dedans au football."
+  ],
+  "options": [
+   "BALLON"
+  ],
+  "explanation": "Objet rond rempli d'air utilisé pour jouer."
+ },
+ {
+  "id": "kids-word-007",
+  "kind": "word",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Fruit à gros noyau et à chair orange.",
+  "hints": [
+   "Un fruit tropical sucré."
+  ],
+  "options": [
+   "MANGUE"
+  ],
+  "explanation": "Fruit à gros noyau et à chair orange."
+ },
+ {
+  "id": "kids-word-008",
+  "kind": "word",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Petit animal qui aime les carottes et fait des bonds.",
+  "hints": [
+   "Il a de longues oreilles."
+  ],
+  "options": [
+   "LAPIN"
+  ],
+  "explanation": "Petit animal qui aime les carottes et fait des bonds."
+ },
+ {
+  "id": "kids-word-009",
+  "kind": "word",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Moyen de transport pour aller d'une île à l'autre.",
+  "hints": [
+   "Il flotte sur la mer."
+  ],
+  "options": [
+   "BATEAU"
+  ],
+  "explanation": "Moyen de transport pour aller d'une île à l'autre."
+ },
+ {
+  "id": "kids-word-010",
+  "kind": "word",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Bâtiment où vit une famille.",
+  "hints": [
+   "On y habite."
+  ],
+  "options": [
+   "MAISON"
+  ],
+  "explanation": "Bâtiment où vit une famille."
+ },
+ {
+  "id": "junior-word-001",
+  "kind": "word",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Montagne d'où peut jaillir de la lave.",
+  "hints": [
+   "Le Karthala en est un."
+  ],
+  "options": [
+   "VOLCAN"
+  ],
+  "explanation": "Montagne d'où peut jaillir de la lave."
+ },
+ {
+  "id": "junior-word-002",
+  "kind": "word",
+  "space": "junior",
+  "category": "comores",
+  "level": 2,
+  "text": "Gousse parfumée issue d'une orchidée.",
+  "hints": [
+   "Une épice des Comores."
+  ],
+  "options": [
+   "VANILLE"
+  ],
+  "explanation": "Gousse parfumée issue d'une orchidée."
+ },
+ {
+  "id": "junior-word-003",
+  "kind": "word",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Ensemble d'îles proches les unes des autres.",
+  "hints": [
+   "Les Comores en forment un."
+  ],
+  "options": [
+   "ARCHIPEL"
+  ],
+  "explanation": "Ensemble d'îles proches les unes des autres."
+ },
+ {
+  "id": "junior-word-004",
+  "kind": "word",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Grand astre qui tourne autour d'une étoile.",
+  "hints": [
+   "Il y en a huit autour du Soleil."
+  ],
+  "options": [
+   "PLANETE"
+  ],
+  "explanation": "Grand astre qui tourne autour d'une étoile."
+ },
+ {
+  "id": "junior-word-005",
+  "kind": "word",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Assemblage d'atomes liés entre eux.",
+  "hints": [
+   "H₂O en est une."
+  ],
+  "options": [
+   "MOLECULE"
+  ],
+  "explanation": "Assemblage d'atomes liés entre eux."
+ },
+ {
+  "id": "junior-word-006",
+  "kind": "word",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Souverain de l'Égypte ancienne.",
+  "hints": [
+   "Il régnait près du Nil."
+  ],
+  "options": [
+   "PHARAON"
+  ],
+  "explanation": "Souverain de l'Égypte ancienne."
+ },
+ {
+  "id": "junior-word-007",
+  "kind": "word",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Ligne imaginaire à égale distance des pôles.",
+  "hints": [
+   "Il coupe la Terre en deux."
+  ],
+  "options": [
+   "EQUATEUR"
+  ],
+  "explanation": "Ligne imaginaire à égale distance des pôles."
+ },
+ {
+  "id": "junior-word-008",
+  "kind": "word",
+  "space": "junior",
+  "category": "musique",
+  "level": 2,
+  "text": "Instrument à cordes pincées, avec un manche et une caisse.",
+  "hints": [
+   "Six cordes, le plus souvent."
+  ],
+  "options": [
+   "GUITARE"
+  ],
+  "explanation": "Instrument à cordes pincées, avec un manche et une caisse."
+ },
+ {
+  "id": "junior-word-009",
+  "kind": "word",
+  "space": "junior",
+  "category": "sport",
+  "level": 2,
+  "text": "Longue course à pied, épreuve olympique.",
+  "hints": [
+   "42,195 kilomètres."
+  ],
+  "options": [
+   "MARATHON"
+  ],
+  "explanation": "Longue course à pied, épreuve olympique."
+ },
+ {
+  "id": "junior-word-010",
+  "kind": "word",
+  "space": "junior",
+  "category": "technologie",
+  "level": 2,
+  "text": "Réseau informatique mondial.",
+  "hints": [
+   "Il relie les ordinateurs du monde."
+  ],
+  "options": [
+   "INTERNET"
+  ],
+  "explanation": "Réseau informatique mondial."
+ },
+ {
+  "id": "expert-word-001",
+  "kind": "word",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Régime où les citoyens participent au choix de leurs dirigeants.",
+  "hints": [
+   "Le pouvoir du peuple."
+  ],
+  "options": [
+   "DEMOCRATIE"
+  ],
+  "explanation": "Régime où les citoyens participent au choix de leurs dirigeants."
+ },
+ {
+  "id": "expert-word-002",
+  "kind": "word",
+  "space": "expert",
+  "category": "economie",
+  "level": 3,
+  "text": "Hausse générale et durable des prix.",
+  "hints": [
+   "Les prix montent."
+  ],
+  "options": [
+   "INFLATION"
+  ],
+  "explanation": "Hausse générale et durable des prix."
+ },
+ {
+  "id": "expert-word-003",
+  "kind": "word",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "État ou territoire gouverné par un sultan.",
+  "hints": [
+   "Les Comores en comptaient plusieurs."
+  ],
+  "options": [
+   "SULTANAT"
+  ],
+  "explanation": "État ou territoire gouverné par un sultan."
+ },
+ {
+  "id": "expert-word-004",
+  "kind": "word",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Production de matière organique grâce à la lumière.",
+  "hints": [
+   "Les feuilles la réalisent."
+  ],
+  "options": [
+   "PHOTOSYNTHESE"
+  ],
+  "explanation": "Production de matière organique grâce à la lumière."
+ },
+ {
+  "id": "expert-word-005",
+  "kind": "word",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Texte fondamental qui organise un État.",
+  "hints": [
+   "Elle est au sommet des lois."
+  ],
+  "options": [
+   "CONSTITUTION"
+  ],
+  "explanation": "Texte fondamental qui organise un État."
+ },
+ {
+  "id": "expert-word-006",
+  "kind": "word",
+  "space": "expert",
+  "category": "technologie",
+  "level": 3,
+  "text": "Suite d'instructions permettant de résoudre un problème.",
+  "hints": [
+   "Une recette pour ordinateur."
+  ],
+  "options": [
+   "ALGORITHME"
+  ],
+  "explanation": "Suite d'instructions permettant de résoudre un problème."
+ },
+ {
+  "id": "expert-word-007",
+  "kind": "word",
+  "space": "expert",
+  "category": "comores",
+  "level": 3,
+  "text": "Population dispersée hors de son pays d'origine.",
+  "hints": [
+   "Beaucoup de Comoriens de Marseille en font partie."
+  ],
+  "options": [
+   "DIASPORA"
+  ],
+  "explanation": "Population dispersée hors de son pays d'origine."
+ },
+ {
+  "id": "expert-word-008",
+  "kind": "word",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Affirmation qui heurte la logique ou l'intuition.",
+  "hints": [
+   "Il semble se contredire."
+  ],
+  "options": [
+   "PARADOXE"
+  ],
+  "explanation": "Affirmation qui heurte la logique ou l'intuition."
+ },
+ {
+  "id": "expert-word-009",
+  "kind": "word",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Mouvement culturel né en Italie à la fin du Moyen Âge.",
+  "hints": [
+   "L'époque de Léonard de Vinci."
+  ],
+  "options": [
+   "RENAISSANCE"
+  ],
+  "explanation": "Mouvement culturel né en Italie à la fin du Moyen Âge."
+ },
+ {
+  "id": "expert-word-010",
+  "kind": "word",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Variété des espèces et des milieux naturels.",
+  "hints": [
+   "La richesse du vivant."
+  ],
+  "options": [
+   "BIODIVERSITE"
+  ],
+  "explanation": "Variété des espèces et des milieux naturels."
+ },
+ {
+  "id": "kids-quiz-042",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal dit « meuh » ?",
+  "options": [
+   "La vache",
+   "Le canard",
+   "Le chat",
+   "Le cheval"
+  ],
+  "explanation": "La vache meugle."
+ },
+ {
+  "id": "kids-quiz-043",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal vit dans l'eau et respire avec des branchies ?",
+  "options": [
+   "Le poisson",
+   "Le lapin",
+   "La poule",
+   "Le singe"
+  ],
+  "explanation": "Les branchies prennent l'oxygène dissous dans l'eau."
+ },
+ {
+  "id": "kids-quiz-044",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal pond les œufs que l'on mange souvent au petit déjeuner ?",
+  "options": [
+   "La poule",
+   "La chèvre",
+   "Le chien",
+   "La souris"
+  ],
+  "explanation": "La poule est élevée pour ses œufs."
+ },
+ {
+  "id": "kids-quiz-045",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Quel animal a des rayures noires et blanches ?",
+  "options": [
+   "Le zèbre",
+   "L'éléphant",
+   "Le lion",
+   "Le crocodile"
+  ],
+  "explanation": "Chaque zèbre a des rayures différentes."
+ },
+ {
+  "id": "kids-quiz-046",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Que tombe-t-il des nuages quand il pleut ?",
+  "options": [
+   "De l'eau",
+   "Du sable",
+   "Des feuilles",
+   "Du sel"
+  ],
+  "explanation": "La pluie est faite de gouttes d'eau."
+ },
+ {
+  "id": "kids-quiz-047",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Où poussent les noix de coco ?",
+  "options": [
+   "Sur un cocotier",
+   "Sous la terre",
+   "Dans la mer",
+   "Sur un rosier"
+  ],
+  "explanation": "Le cocotier est un palmier des régions chaudes."
+ },
+ {
+  "id": "kids-quiz-048",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "De quelle couleur sont le plus souvent les feuilles des arbres ?",
+  "options": [
+   "Vertes",
+   "Bleues",
+   "Noires",
+   "Violettes"
+  ],
+  "explanation": "Elles sont vertes grâce à la chlorophylle."
+ },
+ {
+  "id": "kids-quiz-049",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "Combien de côtés a un carré ?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "explanation": "Les quatre côtés d'un carré sont égaux."
+ },
+ {
+  "id": "kids-quiz-050",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "De quelle couleur est une tomate mûre ?",
+  "options": [
+   "Rouge",
+   "Bleue",
+   "Violette",
+   "Grise"
+  ],
+  "explanation": "La tomate rougit en mûrissant."
+ },
+ {
+  "id": "kids-quiz-051",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "Combien font 4 + 4 ?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "explanation": "4 + 4 = 8, c'est le double de 4."
+ },
+ {
+  "id": "kids-quiz-052",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "Quel nombre vient juste après 9 ?",
+  "options": [
+   "10",
+   "8",
+   "11",
+   "12"
+  ],
+  "explanation": "On compte 8, 9, 10."
+ },
+ {
+  "id": "kids-quiz-053",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "Combien de doigts as-tu sur une main ?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "10"
+  ],
+  "explanation": "Une main a cinq doigts, deux mains en ont dix."
+ },
+ {
+  "id": "kids-quiz-054",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "Avec quoi écoute-t-on ?",
+  "options": [
+   "Les oreilles",
+   "Les yeux",
+   "Le nez",
+   "Les genoux"
+  ],
+  "explanation": "L'ouïe est l'un des cinq sens."
+ },
+ {
+  "id": "kids-quiz-055",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Que prend-on pour se protéger de la pluie ?",
+  "options": [
+   "Un parapluie",
+   "Une fourchette",
+   "Un cahier",
+   "Une lampe"
+  ],
+  "explanation": "Le parapluie s'ouvre au-dessus de la tête."
+ },
+ {
+  "id": "kids-quiz-056",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Avec quoi se brosse-t-on les dents ?",
+  "options": [
+   "Une brosse à dents",
+   "Un peigne",
+   "Une cuillère",
+   "Un crayon"
+  ],
+  "explanation": "On se brosse les dents après les repas."
+ },
+ {
+  "id": "kids-quiz-057",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Comment s'appelle le petit de la chèvre ?",
+  "options": [
+   "Le chevreau",
+   "Le poulain",
+   "Le veau",
+   "Le chiot"
+  ],
+  "explanation": "Le chevreau est le petit de la chèvre et du bouc."
+ },
+ {
+  "id": "kids-quiz-058",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Comment s'appelle le petit du cheval ?",
+  "options": [
+   "Le poulain",
+   "L'agneau",
+   "Le caneton",
+   "Le lionceau"
+  ],
+  "explanation": "Une jeune femelle s'appelle une pouliche."
+ },
+ {
+  "id": "kids-quiz-059",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Quel est le plus grand animal du monde ?",
+  "options": [
+   "La baleine bleue",
+   "L'éléphant",
+   "La girafe",
+   "Le requin blanc"
+  ],
+  "explanation": "Elle peut dépasser 25 mètres de long."
+ },
+ {
+  "id": "kids-quiz-060",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Combien de pattes a un insecte ?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "10"
+  ],
+  "explanation": "Les insectes ont six pattes, les araignées en ont huit."
+ },
+ {
+  "id": "kids-quiz-061",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Quel oiseau ne vole pas mais nage très bien ?",
+  "options": [
+   "Le manchot",
+   "Le perroquet",
+   "L'aigle",
+   "Le corbeau"
+  ],
+  "explanation": "Ses ailes lui servent de nageoires."
+ },
+ {
+  "id": "kids-quiz-062",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "nature",
+  "level": 2,
+  "text": "Quelle partie de la plante est sous la terre ?",
+  "options": [
+   "Les racines",
+   "Les fleurs",
+   "Les feuilles",
+   "Les fruits"
+  ],
+  "explanation": "Les racines puisent l'eau et tiennent la plante."
+ },
+ {
+  "id": "kids-quiz-063",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 2,
+  "text": "Quelle couleur obtient-on en mélangeant du rouge et du bleu ?",
+  "options": [
+   "Violet",
+   "Vert",
+   "Orange",
+   "Jaune"
+  ],
+  "explanation": "Rouge et bleu donnent du violet."
+ },
+ {
+  "id": "kids-quiz-064",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 2,
+  "text": "Combien de côtés a un pentagone ?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "8"
+  ],
+  "explanation": "« Penta » veut dire cinq en grec."
+ },
+ {
+  "id": "kids-quiz-065",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 2,
+  "text": "Combien font 15 − 6 ?",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "11"
+  ],
+  "explanation": "9 + 6 = 15."
+ },
+ {
+  "id": "kids-quiz-066",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 2,
+  "text": "Combien font 5 × 5 ?",
+  "options": [
+   "25",
+   "10",
+   "20",
+   "30"
+  ],
+  "explanation": "Cinq fois cinq égale vingt-cinq."
+ },
+ {
+  "id": "kids-quiz-067",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 2,
+  "text": "Combien y a-t-il d'œufs dans une douzaine ?",
+  "options": [
+   "12",
+   "10",
+   "6",
+   "20"
+  ],
+  "explanation": "Une douzaine, c'est douze."
+ },
+ {
+  "id": "kids-quiz-068",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quelle est la capitale de la France ?",
+  "options": [
+   "Paris",
+   "Lyon",
+   "Marseille",
+   "Nice"
+  ],
+  "explanation": "Paris est traversée par la Seine."
+ },
+ {
+  "id": "kids-quiz-069",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "comores",
+  "level": 2,
+  "text": "Quelle est la plus grande île des Comores ?",
+  "options": [
+   "Grande Comore",
+   "Mohéli",
+   "Anjouan",
+   "Mayotte"
+  ],
+  "explanation": "On l'appelle aussi Ngazidja."
+ },
+ {
+  "id": "kids-quiz-070",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 2,
+  "text": "Combien de mois y a-t-il dans une année ?",
+  "options": [
+   "12",
+   "10",
+   "11",
+   "24"
+  ],
+  "explanation": "De janvier à décembre, il y a douze mois."
+ },
+ {
+  "id": "kids-quiz-071",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sport",
+  "level": 2,
+  "text": "Dans quel sport marque-t-on des paniers ?",
+  "options": [
+   "Le basket",
+   "Le judo",
+   "La natation",
+   "Le tennis"
+  ],
+  "explanation": "On lance le ballon dans un panier placé à 3,05 mètres."
+ },
+ {
+  "id": "kids-quiz-072",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 3,
+  "text": "Quel mammifère sait vraiment voler ?",
+  "options": [
+   "La chauve-souris",
+   "L'autruche",
+   "Le dauphin",
+   "L'écureuil"
+  ],
+  "explanation": "Ses ailes sont des mains recouvertes de peau."
+ },
+ {
+  "id": "kids-quiz-073",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 3,
+  "text": "Comment appelle-t-on un animal qui mange surtout de la viande ?",
+  "options": [
+   "Un carnivore",
+   "Un herbivore",
+   "Un insecte",
+   "Un fruitier"
+  ],
+  "explanation": "Le lion et le requin sont carnivores."
+ },
+ {
+  "id": "kids-quiz-074",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "animaux",
+  "level": 3,
+  "text": "Que porte la femelle kangourou dans sa poche ?",
+  "options": [
+   "Son petit",
+   "De l'eau",
+   "De l'herbe",
+   "Des œufs"
+  ],
+  "explanation": "Le petit y grandit pendant plusieurs mois."
+ },
+ {
+  "id": "kids-quiz-075",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "nature",
+  "level": 3,
+  "text": "Comment s'appelle le transport du pollen de fleur en fleur ?",
+  "options": [
+   "La pollinisation",
+   "La digestion",
+   "La respiration",
+   "L'évaporation"
+  ],
+  "explanation": "Les abeilles y participent beaucoup."
+ },
+ {
+  "id": "kids-quiz-076",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 3,
+  "text": "Combien de planètes compte le système solaire ?",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "12"
+  ],
+  "explanation": "Pluton est classée planète naine depuis 2006."
+ },
+ {
+  "id": "kids-quiz-077",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 3,
+  "text": "À quelle température l'eau bout-elle au niveau de la mer ?",
+  "options": [
+   "100 °C",
+   "50 °C",
+   "80 °C",
+   "200 °C"
+  ],
+  "explanation": "En altitude, elle bout à une température plus basse."
+ },
+ {
+  "id": "kids-quiz-078",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "sciences",
+  "level": 3,
+  "text": "Que devient l'eau quand elle s'évapore ?",
+  "options": [
+   "De la vapeur",
+   "De la glace",
+   "Du sable",
+   "De l'huile"
+  ],
+  "explanation": "L'eau liquide se transforme en gaz."
+ },
+ {
+  "id": "kids-quiz-079",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 3,
+  "text": "Combien font 7 × 8 ?",
+  "options": [
+   "56",
+   "54",
+   "48",
+   "64"
+  ],
+  "explanation": "7 × 8 = 56."
+ },
+ {
+  "id": "kids-quiz-080",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 3,
+  "text": "Combien font 100 ÷ 4 ?",
+  "options": [
+   "25",
+   "20",
+   "40",
+   "50"
+  ],
+  "explanation": "4 × 25 = 100."
+ },
+ {
+  "id": "kids-quiz-081",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "calcul",
+  "level": 3,
+  "text": "Combien y a-t-il de secondes dans deux minutes ?",
+  "options": [
+   "120",
+   "60",
+   "100",
+   "200"
+  ],
+  "explanation": "Une minute compte 60 secondes."
+ },
+ {
+  "id": "kids-quiz-082",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "formes",
+  "level": 3,
+  "text": "Combien de sommets a un cube ?",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "12"
+  ],
+  "explanation": "Un cube a 8 sommets, 6 faces et 12 arêtes."
+ },
+ {
+  "id": "kids-quiz-083",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "geographie",
+  "level": 3,
+  "text": "Lequel de ces noms est celui d'un océan ?",
+  "options": [
+   "Atlantique",
+   "Méditerranée",
+   "Sahara",
+   "Amazone"
+  ],
+  "explanation": "Les cinq océans sont : Pacifique, Atlantique, Indien, Arctique et Austral."
+ },
+ {
+  "id": "kids-quiz-084",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "geographie",
+  "level": 3,
+  "text": "Dans quel pays se trouvent les grandes pyramides de Gizeh ?",
+  "options": [
+   "L'Égypte",
+   "Le Kenya",
+   "Le Maroc",
+   "L'Inde"
+  ],
+  "explanation": "Elles se dressent près du Caire."
+ },
+ {
+  "id": "kids-quiz-085",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "comores",
+  "level": 3,
+  "text": "Quelle est la ville principale de Mohéli ?",
+  "options": [
+   "Fomboni",
+   "Moroni",
+   "Mutsamudu",
+   "Domoni"
+  ],
+  "explanation": "Fomboni est sur la côte nord de l'île."
+ },
+ {
+  "id": "kids-quiz-086",
+  "kind": "quiz",
+  "space": "kids",
+  "category": "musique",
+  "level": 3,
+  "text": "Combien de cordes a un violon ?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "8"
+  ],
+  "explanation": "On les frotte avec un archet."
+ },
+ {
+  "id": "junior-quiz-037",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quelle est l'étoile la plus proche de la Terre ?",
+  "options": [
+   "Le Soleil",
+   "Sirius",
+   "L'étoile Polaire",
+   "Vega"
+  ],
+  "explanation": "Le Soleil est à environ 150 millions de kilomètres."
+ },
+ {
+  "id": "junior-quiz-038",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quel organe permet de respirer ?",
+  "options": [
+   "Les poumons",
+   "Le foie",
+   "L'estomac",
+   "Les reins"
+  ],
+  "explanation": "Ils font passer l'oxygène dans le sang."
+ },
+ {
+  "id": "junior-quiz-039",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quelle est la capitale de l'Italie ?",
+  "options": [
+   "Rome",
+   "Milan",
+   "Venise",
+   "Naples"
+  ],
+  "explanation": "Rome entoure aussi le Vatican."
+ },
+ {
+  "id": "junior-quiz-040",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 1,
+  "text": "Sur quel continent se trouve le Brésil ?",
+  "options": [
+   "L'Amérique du Sud",
+   "L'Afrique",
+   "L'Europe",
+   "L'Asie"
+  ],
+  "explanation": "C'est le plus grand pays d'Amérique du Sud."
+ },
+ {
+  "id": "junior-quiz-041",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quel océan sépare l'Afrique de l'Amérique ?",
+  "options": [
+   "L'océan Atlantique",
+   "L'océan Indien",
+   "L'océan Pacifique",
+   "L'océan Arctique"
+  ],
+  "explanation": "L'océan Indien borde l'est de l'Afrique."
+ },
+ {
+  "id": "junior-quiz-042",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 1,
+  "text": "Quel jour les Comores fêtent-elles leur indépendance ?",
+  "options": [
+   "Le 6 juillet",
+   "Le 14 juillet",
+   "Le 1er janvier",
+   "Le 25 mai"
+  ],
+  "explanation": "L'indépendance a été proclamée le 6 juillet 1975."
+ },
+ {
+  "id": "junior-quiz-043",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 1,
+  "text": "Quelle forme de couleur verte trouve-t-on sur le drapeau des Comores ?",
+  "options": [
+   "Un triangle",
+   "Un cercle",
+   "Un losange",
+   "Une croix"
+  ],
+  "explanation": "Il porte un croissant et quatre étoiles."
+ },
+ {
+  "id": "junior-quiz-044",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 1,
+  "text": "Comment appelle-t-on les rois de l'Égypte ancienne ?",
+  "options": [
+   "Les pharaons",
+   "Les empereurs",
+   "Les tsars",
+   "Les consuls"
+  ],
+  "explanation": "Toutânkhamon et Ramsès II étaient des pharaons."
+ },
+ {
+  "id": "junior-quiz-045",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 1,
+  "text": "Qu'est-ce que la préhistoire ?",
+  "options": [
+   "La période avant l'écriture",
+   "L'époque des rois",
+   "Le temps des machines",
+   "Le siècle dernier"
+  ],
+  "explanation": "L'histoire commence avec les premiers écrits."
+ },
+ {
+  "id": "junior-quiz-046",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 1,
+  "text": "À quoi sert un antivirus ?",
+  "options": [
+   "À protéger un ordinateur",
+   "À charger la batterie",
+   "À imprimer",
+   "À prendre des photos"
+  ],
+  "explanation": "Il repère et bloque les programmes malveillants."
+ },
+ {
+  "id": "junior-quiz-047",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 1,
+  "text": "Quel appareil sert à déplacer le pointeur sur l'écran ?",
+  "options": [
+   "La souris",
+   "L'imprimante",
+   "Le haut-parleur",
+   "Le micro"
+  ],
+  "explanation": "Sur un portable, le pavé tactile joue ce rôle."
+ },
+ {
+  "id": "junior-quiz-048",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 1,
+  "text": "Combien y a-t-il d'anneaux sur le drapeau olympique ?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "explanation": "Ils représentent les cinq continents unis par le sport."
+ },
+ {
+  "id": "junior-quiz-049",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 1,
+  "text": "Quel objet frappe-t-on au tennis ?",
+  "options": [
+   "Une balle",
+   "Un volant",
+   "Un palet",
+   "Un disque"
+  ],
+  "explanation": "Le volant se joue au badminton."
+ },
+ {
+  "id": "junior-quiz-050",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "musique",
+  "level": 1,
+  "text": "Quel instrument a des touches noires et blanches ?",
+  "options": [
+   "Le piano",
+   "La flûte",
+   "Le tambour",
+   "La trompette"
+  ],
+  "explanation": "Les touches actionnent des marteaux qui frappent des cordes."
+ },
+ {
+  "id": "junior-quiz-051",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "afrique",
+  "level": 1,
+  "text": "Dans quel pays se trouve la ville de Dakar ?",
+  "options": [
+   "Le Sénégal",
+   "Le Mali",
+   "Le Ghana",
+   "Le Kenya"
+  ],
+  "explanation": "Dakar est la capitale du Sénégal."
+ },
+ {
+  "id": "junior-quiz-052",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quelle planète est célèbre pour ses grands anneaux ?",
+  "options": [
+   "Saturne",
+   "Mars",
+   "Vénus",
+   "Mercure"
+  ],
+  "explanation": "Ils sont faits surtout de glace et de roches."
+ },
+ {
+  "id": "junior-quiz-053",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quel est le symbole chimique de l'or ?",
+  "options": [
+   "Au",
+   "Or",
+   "Ag",
+   "Go"
+  ],
+  "explanation": "Il vient du latin « aurum ». Ag désigne l'argent."
+ },
+ {
+  "id": "junior-quiz-054",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+  "options": [
+   "Le dioxyde de carbone",
+   "L'hélium",
+   "L'azote",
+   "Le néon"
+  ],
+  "explanation": "Elles rejettent ensuite de l'oxygène."
+ },
+ {
+  "id": "junior-quiz-055",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quel instrument mesure la température ?",
+  "options": [
+   "Le thermomètre",
+   "Le baromètre",
+   "La balance",
+   "Le chronomètre"
+  ],
+  "explanation": "Le baromètre mesure la pression de l'air."
+ },
+ {
+  "id": "junior-quiz-056",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quelle est la capitale du Canada ?",
+  "options": [
+   "Ottawa",
+   "Toronto",
+   "Montréal",
+   "Vancouver"
+  ],
+  "explanation": "Toronto est plus peuplée, mais la capitale est Ottawa."
+ },
+ {
+  "id": "junior-quiz-057",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quelle est la capitale de la Tanzanie ?",
+  "options": [
+   "Dodoma",
+   "Dar es Salam",
+   "Arusha",
+   "Zanzibar"
+  ],
+  "explanation": "Dar es Salam reste la plus grande ville."
+ },
+ {
+  "id": "junior-quiz-058",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quelle chaîne de montagnes abrite l'Everest ?",
+  "options": [
+   "L'Himalaya",
+   "Les Andes",
+   "Les Alpes",
+   "L'Atlas"
+  ],
+  "explanation": "Le sommet est à la frontière du Népal et de la Chine."
+ },
+ {
+  "id": "junior-quiz-059",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "En quelle année la Seconde Guerre mondiale s'est-elle terminée ?",
+  "options": [
+   "1945",
+   "1918",
+   "1939",
+   "1950"
+  ],
+  "explanation": "Elle s'achève en mai en Europe et en septembre en Asie."
+ },
+ {
+  "id": "junior-quiz-060",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Qui a perfectionné l'imprimerie à caractères mobiles en Europe vers 1450 ?",
+  "options": [
+   "Gutenberg",
+   "Galilée",
+   "Newton",
+   "Copernic"
+  ],
+  "explanation": "Son livre le plus célèbre est la Bible à 42 lignes."
+ },
+ {
+  "id": "junior-quiz-061",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Quelle civilisation a construit le Colisée ?",
+  "options": [
+   "Les Romains",
+   "Les Grecs",
+   "Les Vikings",
+   "Les Mayas"
+  ],
+  "explanation": "On y organisait des combats de gladiateurs."
+ },
+ {
+  "id": "junior-quiz-062",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "afrique",
+  "level": 2,
+  "text": "Quel pays africain a pour capitale Nairobi ?",
+  "options": [
+   "Le Kenya",
+   "L'Ouganda",
+   "La Zambie",
+   "Le Soudan"
+  ],
+  "explanation": "Nairobi est l'une des grandes villes d'Afrique de l'Est."
+ },
+ {
+  "id": "junior-quiz-063",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 2,
+  "text": "Quel est le nom comorien de l'île d'Anjouan ?",
+  "options": [
+   "Ndzuani",
+   "Ngazidja",
+   "Mwali",
+   "Maore"
+  ],
+  "explanation": "Ngazidja est la Grande Comore, Mwali est Mohéli."
+ },
+ {
+  "id": "junior-quiz-064",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 2,
+  "text": "Que signifie le sigle USB ?",
+  "options": [
+   "Universal Serial Bus",
+   "United System Board",
+   "Ultra Speed Byte",
+   "User Safe Backup"
+  ],
+  "explanation": "C'est une norme de connexion entre appareils."
+ },
+ {
+  "id": "junior-quiz-065",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 2,
+  "text": "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "11"
+  ],
+  "explanation": "Le volley en compte 6 et le handball 7."
+ },
+ {
+  "id": "junior-quiz-066",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "musique",
+  "level": 2,
+  "text": "À quelle famille appartient la trompette ?",
+  "options": [
+   "Les cuivres",
+   "Les cordes",
+   "Les percussions",
+   "Les claviers"
+  ],
+  "explanation": "Le son vient de la vibration des lèvres."
+ },
+ {
+  "id": "junior-quiz-067",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quelle force nous retient au sol ?",
+  "options": [
+   "La gravité",
+   "Le magnétisme",
+   "L'électricité",
+   "La pression"
+  ],
+  "explanation": "Elle fait aussi tourner la Lune autour de la Terre."
+ },
+ {
+  "id": "junior-quiz-068",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quelle est la plus petite unité vivante du corps ?",
+  "options": [
+   "La cellule",
+   "L'organe",
+   "Le muscle",
+   "Le tissu"
+  ],
+  "explanation": "Les tissus et les organes sont formés de cellules."
+ },
+ {
+  "id": "junior-quiz-069",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Combien de chromosomes possède en général une cellule humaine ?",
+  "options": [
+   "46",
+   "23",
+   "44",
+   "64"
+  ],
+  "explanation": "Ils forment 23 paires."
+ },
+ {
+  "id": "junior-quiz-070",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quelle couche de l'atmosphère contient l'essentiel de l'ozone ?",
+  "options": [
+   "La stratosphère",
+   "La troposphère",
+   "La mésosphère",
+   "L'exosphère"
+  ],
+  "explanation": "Cet ozone filtre une grande partie des ultraviolets."
+ },
+ {
+  "id": "junior-quiz-071",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quelle est la capitale de la Nouvelle-Zélande ?",
+  "options": [
+   "Wellington",
+   "Auckland",
+   "Sydney",
+   "Christchurch"
+  ],
+  "explanation": "Auckland est la plus grande ville du pays."
+ },
+ {
+  "id": "junior-quiz-072",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quel est le plus petit continent ?",
+  "options": [
+   "L'Océanie",
+   "L'Europe",
+   "L'Antarctique",
+   "L'Afrique"
+  ],
+  "explanation": "L'Asie est le plus grand."
+ },
+ {
+  "id": "junior-quiz-073",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quel fleuve traverse Le Caire ?",
+  "options": [
+   "Le Nil",
+   "Le Congo",
+   "Le Niger",
+   "Le Zambèze"
+  ],
+  "explanation": "Le Nil rejoint ensuite la Méditerranée."
+ },
+ {
+  "id": "junior-quiz-074",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 3,
+  "text": "En quelle année l'esclavage a-t-il été définitivement aboli dans les colonies françaises ?",
+  "options": [
+   "1848",
+   "1789",
+   "1815",
+   "1905"
+  ],
+  "explanation": "Le décret est porté par Victor Schœlcher."
+ },
+ {
+  "id": "junior-quiz-075",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quel navigateur dirigeait au départ la première expédition à faire le tour du monde ?",
+  "options": [
+   "Magellan",
+   "Vasco de Gama",
+   "Marco Polo",
+   "Jacques Cartier"
+  ],
+  "explanation": "Il meurt en 1521. Elcano achève le voyage en 1522."
+ },
+ {
+  "id": "junior-quiz-076",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "histoire",
+  "level": 3,
+  "text": "Dans quel pays actuel se trouve l'ancienne cité d'Aksoum ?",
+  "options": [
+   "L'Éthiopie",
+   "Le Mali",
+   "L'Égypte",
+   "Le Ghana"
+  ],
+  "explanation": "Le royaume d'Aksoum commerçait par la mer Rouge."
+ },
+ {
+  "id": "junior-quiz-077",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 3,
+  "text": "Quelle équipe les Comores ont-elles battue 3 à 2 à la CAN 2021 ?",
+  "options": [
+   "Le Ghana",
+   "Le Maroc",
+   "Le Gabon",
+   "Le Sénégal"
+  ],
+  "explanation": "Cette victoire leur a ouvert les 8es de finale."
+ },
+ {
+  "id": "junior-quiz-078",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "comores",
+  "level": 3,
+  "text": "Quelle île des Comores est la plus petite ?",
+  "options": [
+   "Mohéli",
+   "Anjouan",
+   "Grande Comore",
+   "Mayotte"
+  ],
+  "explanation": "Mohéli couvre un peu plus de 200 km²."
+ },
+ {
+  "id": "junior-quiz-079",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "technologie",
+  "level": 3,
+  "text": "Quel système de numération les ordinateurs utilisent-ils ?",
+  "options": [
+   "Le binaire",
+   "Le décimal",
+   "Le romain",
+   "Le sexagésimal"
+  ],
+  "explanation": "Il utilise seulement les chiffres 0 et 1."
+ },
+ {
+  "id": "junior-quiz-080",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "musique",
+  "level": 3,
+  "text": "Combien de lignes compte une portée musicale ?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "explanation": "Les notes se placent sur les lignes et entre elles."
+ },
+ {
+  "id": "junior-quiz-081",
+  "kind": "quiz",
+  "space": "junior",
+  "category": "sport",
+  "level": 3,
+  "text": "Quelle distance officielle court-on lors d'un marathon ?",
+  "options": [
+   "42,195 km",
+   "40 km",
+   "21,1 km",
+   "50 km"
+  ],
+  "explanation": "La moitié, 21,1 km, est le semi-marathon."
+ },
+ {
+  "id": "expert-quiz-037",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quelle est la capitale de l'Espagne ?",
+  "options": [
+   "Madrid",
+   "Barcelone",
+   "Séville",
+   "Valence"
+  ],
+  "explanation": "Madrid est située au centre du pays."
+ },
+ {
+  "id": "expert-quiz-038",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quel pays a pour capitale Canberra ?",
+  "options": [
+   "L'Australie",
+   "La Nouvelle-Zélande",
+   "Le Canada",
+   "L'Irlande"
+  ],
+  "explanation": "Canberra a été choisie comme compromis entre Sydney et Melbourne."
+ },
+ {
+  "id": "expert-quiz-039",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 1,
+  "text": "Quel est le plus petit océan du monde ?",
+  "options": [
+   "L'océan Arctique",
+   "L'océan Indien",
+   "L'océan Atlantique",
+   "L'océan Austral"
+  ],
+  "explanation": "Il entoure le pôle Nord."
+ },
+ {
+  "id": "expert-quiz-040",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 1,
+  "text": "Quel navigateur atteint l'Amérique en 1492 ?",
+  "options": [
+   "Christophe Colomb",
+   "Magellan",
+   "James Cook",
+   "Vasco de Gama"
+  ],
+  "explanation": "Il pensait atteindre les Indes par l'ouest."
+ },
+ {
+  "id": "expert-quiz-041",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 1,
+  "text": "Dans quel pays l'apartheid a-t-il été appliqué jusqu'au début des années 1990 ?",
+  "options": [
+   "L'Afrique du Sud",
+   "Le Kenya",
+   "L'Angola",
+   "L'Éthiopie"
+  ],
+  "explanation": "Les premières élections multiraciales ont lieu en 1994."
+ },
+ {
+  "id": "expert-quiz-042",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quel est l'élément chimique le plus abondant de l'Univers ?",
+  "options": [
+   "L'hydrogène",
+   "L'oxygène",
+   "Le fer",
+   "Le carbone"
+  ],
+  "explanation": "C'est aussi l'élément le plus léger."
+ },
+ {
+  "id": "expert-quiz-043",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 1,
+  "text": "Quel organe produit l'insuline ?",
+  "options": [
+   "Le pancréas",
+   "Le foie",
+   "Le rein",
+   "La rate"
+  ],
+  "explanation": "L'insuline fait baisser le taux de sucre dans le sang."
+ },
+ {
+  "id": "expert-quiz-044",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 1,
+  "text": "Que signifie le sigle TVA ?",
+  "options": [
+   "Taxe sur la valeur ajoutée",
+   "Titre de valeur assurée",
+   "Taux variable annuel",
+   "Taxe de vente automobile"
+  ],
+  "explanation": "C'est un impôt sur la consommation."
+ },
+ {
+  "id": "expert-quiz-045",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 1,
+  "text": "Quelle est la monnaie du Japon ?",
+  "options": [
+   "Le yen",
+   "Le yuan",
+   "Le won",
+   "Le baht"
+  ],
+  "explanation": "Le yuan est chinois et le won coréen."
+ },
+ {
+  "id": "expert-quiz-046",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "politique",
+  "level": 1,
+  "text": "Quel organe vote les lois dans une démocratie parlementaire ?",
+  "options": [
+   "Le parlement",
+   "La police",
+   "La banque centrale",
+   "Le tribunal"
+  ],
+  "explanation": "Le parlement exerce le pouvoir législatif."
+ },
+ {
+  "id": "expert-quiz-047",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "politique",
+  "level": 1,
+  "text": "Dans quelle ville se trouve le siège principal de l'ONU ?",
+  "options": [
+   "New York",
+   "Genève",
+   "Paris",
+   "Londres"
+  ],
+  "explanation": "Genève accueille aussi des bureaux de l'ONU."
+ },
+ {
+  "id": "expert-quiz-048",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "comores",
+  "level": 1,
+  "text": "Combien d'îles principales compte l'archipel des Comores ?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "7"
+  ],
+  "explanation": "Grande Comore, Anjouan, Mohéli et Mayotte."
+ },
+ {
+  "id": "expert-quiz-049",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "technologie",
+  "level": 1,
+  "text": "Que signifie le sigle « IA » en informatique ?",
+  "options": [
+   "Intelligence artificielle",
+   "Interface automatique",
+   "Internet avancé",
+   "Information analogique"
+  ],
+  "explanation": "Elle regroupe des méthodes imitant certaines capacités humaines."
+ },
+ {
+  "id": "expert-quiz-050",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sport",
+  "level": 1,
+  "text": "Dans quelle ville se sont tenus les Jeux olympiques d'été de 2024 ?",
+  "options": [
+   "Paris",
+   "Tokyo",
+   "Londres",
+   "Los Angeles"
+  ],
+  "explanation": "Paris les avait déjà accueillis en 1900 et en 1924."
+ },
+ {
+  "id": "expert-quiz-051",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "afrique",
+  "level": 1,
+  "text": "Quel est le pays le plus peuplé d'Afrique ?",
+  "options": [
+   "Le Nigeria",
+   "L'Égypte",
+   "L'Éthiopie",
+   "L'Algérie"
+  ],
+  "explanation": "Il compte plus de 200 millions d'habitants."
+ },
+ {
+  "id": "expert-quiz-052",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quelle est la capitale du Kazakhstan ?",
+  "options": [
+   "Astana",
+   "Almaty",
+   "Tachkent",
+   "Bakou"
+  ],
+  "explanation": "Elle s'est appelée Noursoultan de 2019 à 2022."
+ },
+ {
+  "id": "expert-quiz-053",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quel détroit sépare l'Asie de l'Amérique ?",
+  "options": [
+   "Le détroit de Béring",
+   "Le détroit de Malacca",
+   "Le détroit d'Ormuz",
+   "Le Bosphore"
+  ],
+  "explanation": "Il est situé entre la Russie et l'Alaska."
+ },
+ {
+  "id": "expert-quiz-054",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 2,
+  "text": "Quel est le plus grand pays d'Afrique par sa superficie ?",
+  "options": [
+   "L'Algérie",
+   "Le Soudan",
+   "La RD Congo",
+   "La Libye"
+  ],
+  "explanation": "Elle occupe ce rang depuis la partition du Soudan en 2011."
+ },
+ {
+  "id": "expert-quiz-055",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "Quel pays, autrefois appelé Côte-de-l'Or, devient indépendant en 1957 ?",
+  "options": [
+   "Le Ghana",
+   "Le Nigeria",
+   "Le Kenya",
+   "La Zambie"
+  ],
+  "explanation": "Kwame Nkrumah dirige alors le pays."
+ },
+ {
+  "id": "expert-quiz-056",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "Quel texte l'ONU adopte-t-elle le 10 décembre 1948 ?",
+  "options": [
+   "La Déclaration universelle des droits de l'homme",
+   "Le traité de Rome",
+   "La Charte de l'Atlantique",
+   "Le protocole de Kyoto"
+  ],
+  "explanation": "Le 10 décembre est depuis la Journée des droits de l'homme."
+ },
+ {
+  "id": "expert-quiz-057",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "En quelle année l'URSS a-t-elle été dissoute ?",
+  "options": [
+   "1991",
+   "1985",
+   "1989",
+   "1993"
+  ],
+  "explanation": "Sa dissolution est officielle fin décembre 1991."
+ },
+ {
+  "id": "expert-quiz-058",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "Quel peuple précolombien a bâti le Machu Picchu ?",
+  "options": [
+   "Les Incas",
+   "Les Mayas",
+   "Les Aztèques",
+   "Les Olmèques"
+  ],
+  "explanation": "La cité, au Pérou, date du XVe siècle."
+ },
+ {
+  "id": "expert-quiz-059",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quelle est l'unité de la résistance électrique ?",
+  "options": [
+   "L'ohm",
+   "Le volt",
+   "L'ampère",
+   "Le watt"
+  ],
+  "explanation": "La loi d'Ohm s'écrit U = R × I."
+ },
+ {
+  "id": "expert-quiz-060",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 2,
+  "text": "Quel savant a proposé la théorie de l'évolution par sélection naturelle en 1859 ?",
+  "options": [
+   "Charles Darwin",
+   "Louis Pasteur",
+   "Isaac Newton",
+   "Gregor Mendel"
+  ],
+  "explanation": "Il l'expose dans « L'Origine des espèces »."
+ },
+ {
+  "id": "expert-quiz-061",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 2,
+  "text": "Qui a découvert la pénicilline en 1928 ?",
+  "options": [
+   "Alexander Fleming",
+   "Louis Pasteur",
+   "Robert Koch",
+   "Marie Curie"
+  ],
+  "explanation": "Il remarque une moisissure qui tue des bactéries."
+ },
+ {
+  "id": "expert-quiz-062",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 2,
+  "text": "Que désigne le chômage ?",
+  "options": [
+   "Des personnes sans emploi qui en cherchent un",
+   "L'ensemble des retraités",
+   "Le travail à temps partiel",
+   "Les jours fériés"
+  ],
+  "explanation": "Une personne qui ne cherche pas d'emploi n'est pas comptée au chômage."
+ },
+ {
+  "id": "expert-quiz-063",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 2,
+  "text": "Quel est le rôle principal d'une banque centrale ?",
+  "options": [
+   "Conduire la politique monétaire",
+   "Vendre des assurances",
+   "Voter le budget",
+   "Fixer les salaires"
+  ],
+  "explanation": "Elle agit notamment sur les taux d'intérêt."
+ },
+ {
+  "id": "expert-quiz-064",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "comores",
+  "level": 2,
+  "text": "Quel est l'autre nom de l'île de la Grande Comore ?",
+  "options": [
+   "Ngazidja",
+   "Ndzuani",
+   "Mwali",
+   "Maore"
+  ],
+  "explanation": "C'est son nom en comorien."
+ },
+ {
+  "id": "expert-quiz-065",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "technologie",
+  "level": 2,
+  "text": "Qui a proposé le World Wide Web en 1989 au CERN ?",
+  "options": [
+   "Tim Berners-Lee",
+   "Bill Gates",
+   "Steve Jobs",
+   "Alan Turing"
+  ],
+  "explanation": "Il voulait faciliter le partage d'informations entre scientifiques."
+ },
+ {
+  "id": "expert-quiz-066",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "musique",
+  "level": 2,
+  "text": "De quel pays le tango est-il originaire, avec l'Uruguay ?",
+  "options": [
+   "L'Argentine",
+   "L'Espagne",
+   "Le Mexique",
+   "Cuba"
+  ],
+  "explanation": "Il est né autour du Río de la Plata."
+ },
+ {
+  "id": "expert-quiz-067",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quelle est la capitale du Burkina Faso ?",
+  "options": [
+   "Ouagadougou",
+   "Bobo-Dioulasso",
+   "Niamey",
+   "Bamako"
+  ],
+  "explanation": "Niamey est au Niger et Bamako au Mali."
+ },
+ {
+  "id": "expert-quiz-068",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quel pays possède le plus grand nombre de fuseaux horaires, territoires compris ?",
+  "options": [
+   "La France",
+   "La Russie",
+   "Les États-Unis",
+   "La Chine"
+  ],
+  "explanation": "Ses territoires d'outre-mer lui en donnent douze."
+ },
+ {
+  "id": "expert-quiz-069",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "geographie",
+  "level": 3,
+  "text": "Quelle est la fosse océanique la plus profonde du monde ?",
+  "options": [
+   "La fosse des Mariannes",
+   "La fosse de Porto Rico",
+   "La fosse de Java",
+   "La fosse du Pérou"
+  ],
+  "explanation": "Elle descend à près de 11 000 mètres."
+ },
+ {
+  "id": "expert-quiz-070",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quelle ville a été la capitale de l'Empire byzantin ?",
+  "options": [
+   "Constantinople",
+   "Athènes",
+   "Antioche",
+   "Alexandrie"
+  ],
+  "explanation": "Prise par les Ottomans en 1453, elle est aujourd'hui Istanbul."
+ },
+ {
+  "id": "expert-quiz-071",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "En quelle année Haïti proclame-t-elle son indépendance ?",
+  "options": [
+   "1804",
+   "1776",
+   "1791",
+   "1848"
+  ],
+  "explanation": "Elle suit une révolte d'esclaves victorieuse."
+ },
+ {
+  "id": "expert-quiz-072",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Quel roi d'Angleterre accepte la Grande Charte en 1215 ?",
+  "options": [
+   "Jean sans Terre",
+   "Richard Cœur de Lion",
+   "Henri VIII",
+   "Guillaume le Conquérant"
+  ],
+  "explanation": "La Magna Carta limite le pouvoir royal."
+ },
+ {
+  "id": "expert-quiz-073",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quel métal est liquide à 20 °C ?",
+  "options": [
+   "Le mercure",
+   "Le plomb",
+   "L'étain",
+   "Le zinc"
+  ],
+  "explanation": "Il fond à environ −39 °C."
+ },
+ {
+  "id": "expert-quiz-074",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quel physicien a énoncé le principe d'incertitude en 1927 ?",
+  "options": [
+   "Werner Heisenberg",
+   "Niels Bohr",
+   "Max Planck",
+   "Erwin Schrödinger"
+  ],
+  "explanation": "On ne peut pas connaître avec précision à la fois la position et la vitesse d'une particule."
+ },
+ {
+  "id": "expert-quiz-075",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Quel est approximativement le nombre d'Avogadro ?",
+  "options": [
+   "6,02 × 10²³",
+   "3,14 × 10⁸",
+   "9,81 × 10²",
+   "1,6 × 10¹⁹"
+  ],
+  "explanation": "C'est le nombre d'entités contenues dans une mole."
+ },
+ {
+  "id": "expert-quiz-076",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "economie",
+  "level": 3,
+  "text": "Quel économiste publie « Théorie générale de l'emploi, de l'intérêt et de la monnaie » en 1936 ?",
+  "options": [
+   "John Maynard Keynes",
+   "Karl Marx",
+   "Milton Friedman",
+   "David Ricardo"
+  ],
+  "explanation": "Il y défend le rôle de l'État face aux crises."
+ },
+ {
+  "id": "expert-quiz-077",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Quel philosophe a écrit « Du contrat social » en 1762 ?",
+  "options": [
+   "Jean-Jacques Rousseau",
+   "Voltaire",
+   "Denis Diderot",
+   "John Locke"
+  ],
+  "explanation": "Il y développe l'idée de souveraineté du peuple."
+ },
+ {
+  "id": "expert-quiz-078",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "comores",
+  "level": 3,
+  "text": "En quelle année les Comores ont-elles rejoint la Ligue arabe ?",
+  "options": [
+   "1993",
+   "1975",
+   "1984",
+   "2001"
+  ],
+  "explanation": "Elles en sont l'un des membres les plus récents."
+ },
+ {
+  "id": "expert-quiz-079",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "afrique",
+  "level": 3,
+  "text": "Quel pays d'Afrique a pour langue officielle l'espagnol ?",
+  "options": [
+   "La Guinée équatoriale",
+   "L'Angola",
+   "Le Cap-Vert",
+   "Le Mozambique"
+  ],
+  "explanation": "Les trois autres sont des pays lusophones."
+ },
+ {
+  "id": "expert-quiz-080",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "musique",
+  "level": 3,
+  "text": "Quel compositeur a écrit l'opéra « La Flûte enchantée » ?",
+  "options": [
+   "Mozart",
+   "Verdi",
+   "Wagner",
+   "Bizet"
+  ],
+  "explanation": "L'opéra est créé à Vienne en 1791."
+ },
+ {
+  "id": "expert-quiz-081",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Quel nombre complète la suite 1, 8, 27, 64, … ?",
+  "options": [
+   "125",
+   "100",
+   "81",
+   "216"
+  ],
+  "explanation": "Ce sont les cubes : 5 × 5 × 5 = 125."
+ },
+ {
+  "id": "kids-riddle-009",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "J'ai un cou mais pas de tête. Qui suis-je ?",
+  "options": [
+   "Une bouteille",
+   "Une girafe",
+   "Un ballon",
+   "Une chaise"
+  ],
+  "explanation": "Le haut étroit d'une bouteille s'appelle aussi le goulot."
+ },
+ {
+  "id": "kids-riddle-010",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "J'ai quatre pieds mais je ne marche pas. Qui suis-je ?",
+  "options": [
+   "Une table",
+   "Un chien",
+   "Un oiseau",
+   "Un poisson"
+  ],
+  "explanation": "La table tient debout sur ses pieds."
+ },
+ {
+  "id": "kids-riddle-011",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 1,
+  "text": "On m'ouvre pour lire et je suis plein de pages. Qui suis-je ?",
+  "options": [
+   "Un livre",
+   "Une porte",
+   "Un parapluie",
+   "Un frigo"
+  ],
+  "explanation": "Les pages racontent des histoires."
+ },
+ {
+  "id": "kids-riddle-012",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Plus j'en enlève, plus je deviens grand. Qui suis-je ?",
+  "options": [
+   "Un trou",
+   "Un gâteau",
+   "Un arbre",
+   "Un verre"
+  ],
+  "explanation": "Enlever de la terre agrandit le trou."
+ },
+ {
+  "id": "kids-riddle-013",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Je monte et je descends sans jamais bouger. Qui suis-je ?",
+  "options": [
+   "Un escalier",
+   "Un avion",
+   "Un oiseau",
+   "Une balle"
+  ],
+  "explanation": "L'escalier reste en place, c'est toi qui bouges."
+ },
+ {
+  "id": "kids-riddle-014",
+  "kind": "riddle",
+  "space": "kids",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Tu as 10 bonbons et tu en donnes la moitié. Combien t'en reste-t-il ?",
+  "options": [
+   "5",
+   "2",
+   "8",
+   "10"
+  ],
+  "explanation": "La moitié de 10 est 5."
+ },
+ {
+  "id": "junior-riddle-009",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 1,
+  "text": "J'ai un chapeau mais pas de tête, et un pied mais pas de chaussure. Qui suis-je ?",
+  "options": [
+   "Le champignon",
+   "Le clou",
+   "L'arbre",
+   "Le parapluie"
+  ],
+  "explanation": "Le champignon a un pied et un chapeau."
+ },
+ {
+  "id": "junior-riddle-010",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Je peux remplir une pièce sans prendre de place. Qui suis-je ?",
+  "options": [
+   "La lumière",
+   "Un meuble",
+   "L'eau",
+   "Le sable"
+  ],
+  "explanation": "La lumière éclaire toute la pièce."
+ },
+ {
+  "id": "junior-riddle-011",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Quel nombre complète la suite 1, 3, 5, 7, … ?",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "11"
+  ],
+  "explanation": "Ce sont les nombres impairs."
+ },
+ {
+  "id": "junior-riddle-012",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Il m'appartient, mais les autres l'utilisent plus que moi. Qu'est-ce ?",
+  "options": [
+   "Mon nom",
+   "Mon lit",
+   "Mon assiette",
+   "Mon ombre"
+  ],
+  "explanation": "Ce sont surtout les autres qui t'appellent."
+ },
+ {
+  "id": "junior-riddle-013",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Hier, c'était deux jours après lundi. Quel jour sommes-nous ?",
+  "options": [
+   "Jeudi",
+   "Mercredi",
+   "Vendredi",
+   "Mardi"
+  ],
+  "explanation": "Hier était mercredi, donc aujourd'hui est jeudi."
+ },
+ {
+  "id": "junior-riddle-014",
+  "kind": "riddle",
+  "space": "junior",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Trois chats attrapent trois souris en trois minutes. Combien de chats pour 100 souris en 100 minutes ?",
+  "options": [
+   "3",
+   "100",
+   "33",
+   "9"
+  ],
+  "explanation": "Trois chats attrapent une souris par minute en moyenne."
+ },
+ {
+  "id": "expert-riddle-009",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Quel nombre complète la suite 2, 3, 5, 7, 11, … ?",
+  "options": [
+   "13",
+   "12",
+   "15",
+   "17"
+  ],
+  "explanation": "Ce sont les nombres premiers."
+ },
+ {
+  "id": "expert-riddle-010",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 2,
+  "text": "J'ai deux pièces qui totalisent 15 francs. L'une n'est pas une pièce de 10. Quelles sont-elles ?",
+  "options": [
+   "Une de 10 et une de 5",
+   "Deux de 5",
+   "Deux de 10",
+   "Une de 15 et une de 0"
+  ],
+  "explanation": "L'une est de 5 francs, mais l'autre est bien de 10."
+ },
+ {
+  "id": "expert-riddle-011",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 2,
+  "text": "Une horloge sonne 6 coups en 5 secondes. En combien de secondes sonne-t-elle 12 coups ?",
+  "options": [
+   "11",
+   "10",
+   "12",
+   "9"
+  ],
+  "explanation": "Entre 12 coups, il y a 11 intervalles d'une seconde."
+ },
+ {
+  "id": "expert-riddle-012",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Un escargot monte 3 m le jour et glisse de 2 m la nuit. Quel jour atteint-il le haut d'un mur de 10 m ?",
+  "options": [
+   "Le 8e jour",
+   "Le 10e jour",
+   "Le 7e jour",
+   "Le 9e jour"
+  ],
+  "explanation": "Après 7 nuits il est à 7 m, puis il monte 3 m le 8e jour."
+ },
+ {
+  "id": "expert-riddle-013",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Quel nombre complète la suite 1, 2, 6, 24, 120, … ?",
+  "options": [
+   "720",
+   "240",
+   "600",
+   "480"
+  ],
+  "explanation": "On multiplie par 2, 3, 4, 5 puis 6."
+ },
+ {
+  "id": "expert-riddle-014",
+  "kind": "riddle",
+  "space": "expert",
+  "category": "enigmes",
+  "level": 3,
+  "text": "Combien de carrés, de toutes tailles, y a-t-il dans une grille de 3 × 3 ?",
+  "options": [
+   "14",
+   "9",
+   "10",
+   "13"
+  ],
+  "explanation": "9 petits, 4 moyens et 1 grand."
+ },
+ {
+  "id": "kids-truefalse-013",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "La vache donne du lait.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Le lait sert à nourrir le veau."
+ },
+ {
+  "id": "kids-truefalse-014",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Les oiseaux ont des plumes.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Tous les oiseaux ont des plumes."
+ },
+ {
+  "id": "kids-truefalse-015",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Le crocodile est un mammifère.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est un reptile."
+ },
+ {
+  "id": "kids-truefalse-016",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "sciences",
+  "level": 1,
+  "text": "Le Soleil se lève à l'ouest.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Il se lève à l'est et se couche à l'ouest."
+ },
+ {
+  "id": "kids-truefalse-017",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "formes",
+  "level": 1,
+  "text": "Un cercle a trois côtés.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Un cercle n'a ni côté ni coin."
+ },
+ {
+  "id": "kids-truefalse-018",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "calcul",
+  "level": 1,
+  "text": "La moitié de 8 est 4.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "4 + 4 = 8."
+ },
+ {
+  "id": "kids-truefalse-019",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Les arbres ont besoin d'eau.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Ils la puisent avec leurs racines."
+ },
+ {
+  "id": "kids-truefalse-020",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "calcul",
+  "level": 2,
+  "text": "3 × 3 est égal à 6.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "3 × 3 = 9, et 3 + 3 = 6."
+ },
+ {
+  "id": "kids-truefalse-021",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "L'éléphant est le plus grand animal terrestre.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Un mâle d'Afrique peut peser plus de 5 tonnes."
+ },
+ {
+  "id": "kids-truefalse-022",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "sciences",
+  "level": 2,
+  "text": "La Terre tourne autour du Soleil.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Elle met environ une année pour faire le tour."
+ },
+ {
+  "id": "kids-truefalse-023",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Le dauphin est un poisson.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est un mammifère qui respire à la surface."
+ },
+ {
+  "id": "kids-truefalse-024",
+  "kind": "truefalse",
+  "space": "kids",
+  "category": "geographie",
+  "level": 2,
+  "text": "Paris est la capitale de l'Espagne.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Paris est en France. La capitale de l'Espagne est Madrid."
+ },
+ {
+  "id": "junior-truefalse-013",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 1,
+  "text": "La Lune produit sa propre lumière.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Elle réfléchit la lumière du Soleil."
+ },
+ {
+  "id": "junior-truefalse-014",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "geographie",
+  "level": 1,
+  "text": "Le Japon est un pays d'Asie.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "C'est un archipel à l'est du continent."
+ },
+ {
+  "id": "junior-truefalse-015",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sport",
+  "level": 1,
+  "text": "Le marathon est une épreuve de natation.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est une course à pied de 42,195 km."
+ },
+ {
+  "id": "junior-truefalse-016",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "L'eau de mer est salée.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Elle contient en moyenne 35 g de sel par litre."
+ },
+ {
+  "id": "junior-truefalse-017",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "La tour Eiffel a été inaugurée en 1889.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Elle a été bâtie pour l'Exposition universelle."
+ },
+ {
+  "id": "junior-truefalse-018",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "L'Antarctique est situé au pôle Nord.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "L'Antarctique est au pôle Sud."
+ },
+ {
+  "id": "junior-truefalse-019",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "technologie",
+  "level": 2,
+  "text": "Un gigaoctet est plus grand qu'un mégaoctet.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Il vaut mille mégaoctets."
+ },
+ {
+  "id": "junior-truefalse-020",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "musique",
+  "level": 2,
+  "text": "La flûte traversière est un instrument à cordes.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "C'est un instrument à vent."
+ },
+ {
+  "id": "junior-truefalse-021",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "comores",
+  "level": 2,
+  "text": "Le Karthala se trouve sur l'île d'Anjouan.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Il est sur la Grande Comore."
+ },
+ {
+  "id": "junior-truefalse-022",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "afrique",
+  "level": 2,
+  "text": "Le Mali a un accès à la mer.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Le Mali est un pays enclavé."
+ },
+ {
+  "id": "junior-truefalse-023",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Vénus est la planète la plus chaude du système solaire.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Son atmosphère épaisse retient la chaleur."
+ },
+ {
+  "id": "junior-truefalse-024",
+  "kind": "truefalse",
+  "space": "junior",
+  "category": "sciences",
+  "level": 3,
+  "text": "Le verre est fabriqué principalement à partir de sable.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "On fait fondre un sable riche en silice."
+ },
+ {
+  "id": "expert-truefalse-013",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "geographie",
+  "level": 1,
+  "text": "Le Brésil est un pays hispanophone.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "La langue officielle du Brésil est le portugais."
+ },
+ {
+  "id": "expert-truefalse-014",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 1,
+  "text": "Le foie est un organe du corps humain.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "C'est le plus gros organe interne."
+ },
+ {
+  "id": "expert-truefalse-015",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "economie",
+  "level": 1,
+  "text": "L'euro est utilisé par tous les pays de l'Union européenne.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Le Danemark et la Suède, entre autres, ont leur propre monnaie."
+ },
+ {
+  "id": "expert-truefalse-016",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "histoire",
+  "level": 2,
+  "text": "La Révolution russe a eu lieu en 1917.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Elle met fin au pouvoir du tsar Nicolas II."
+ },
+ {
+  "id": "expert-truefalse-017",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 2,
+  "text": "Le son peut se propager dans le vide.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Il a besoin d'un milieu matériel, comme l'air ou l'eau."
+ },
+ {
+  "id": "expert-truefalse-018",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "geographie",
+  "level": 2,
+  "text": "La Turquie s'étend sur deux continents.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Une petite partie se trouve en Europe."
+ },
+ {
+  "id": "expert-truefalse-019",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "politique",
+  "level": 2,
+  "text": "La Suisse est membre de l'Union européenne.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Elle est liée à l'UE par des accords bilatéraux."
+ },
+ {
+  "id": "expert-truefalse-020",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "afrique",
+  "level": 2,
+  "text": "L'Union africaine a succédé à l'Organisation de l'unité africaine.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Le changement est effectif en 2002."
+ },
+ {
+  "id": "expert-truefalse-021",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Un nombre premier possède exactement deux diviseurs.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Ce sont 1 et lui-même."
+ },
+ {
+  "id": "expert-truefalse-022",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "La guerre de Cent Ans a duré exactement cent ans.",
+  "options": [
+   "Faux",
+   "Vrai"
+  ],
+  "explanation": "Elle s'étend de 1337 à 1453."
+ },
+ {
+  "id": "expert-truefalse-023",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "comores",
+  "level": 3,
+  "text": "Le cœlacanthe vit dans les eaux comoriennes.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Il y vit en profondeur, le long des pentes volcaniques."
+ },
+ {
+  "id": "expert-truefalse-024",
+  "kind": "truefalse",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Mercure est la planète la plus proche du Soleil.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "explanation": "Malgré cela, Vénus est plus chaude."
+ },
+ {
+  "id": "kids-whoami-009",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je vis dans la savane.",
+   "J'ai un très long cou.",
+   "Je mange les feuilles en haut des arbres."
+  ],
+  "options": [
+   "La girafe",
+   "L'autruche",
+   "Le buffle",
+   "Le chameau"
+  ],
+  "explanation": "C'est le plus haut des animaux."
+ },
+ {
+  "id": "kids-whoami-010",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'ai quatre pattes.",
+   "Je garde souvent la maison.",
+   "Je fais « ouaf »."
+  ],
+  "options": [
+   "Le chien",
+   "Le chat",
+   "Le mouton",
+   "Le coq"
+  ],
+  "explanation": "On dit qu'il est le meilleur ami de l'homme."
+ },
+ {
+  "id": "kids-whoami-011",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "animaux",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis verte ou brune.",
+   "Je saute très bien.",
+   "Je dis « coâ »."
+  ],
+  "options": [
+   "La grenouille",
+   "La sauterelle",
+   "Le lézard",
+   "La tortue"
+  ],
+  "explanation": "Petite, elle était un têtard."
+ },
+ {
+  "id": "kids-whoami-012",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'apparais après la pluie.",
+   "Il me faut aussi du soleil.",
+   "J'ai plusieurs couleurs."
+  ],
+  "options": [
+   "L'arc-en-ciel",
+   "Le nuage",
+   "L'éclair",
+   "La neige"
+  ],
+  "explanation": "Les gouttes d'eau séparent les couleurs de la lumière."
+ },
+ {
+  "id": "kids-whoami-013",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "objets",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "On me porte au poignet.",
+   "J'ai des aiguilles.",
+   "Je donne l'heure."
+  ],
+  "options": [
+   "La montre",
+   "La lampe",
+   "Le miroir",
+   "La clé"
+  ],
+  "explanation": "Certaines montres affichent l'heure avec des chiffres."
+ },
+ {
+  "id": "kids-whoami-014",
+  "kind": "whoami",
+  "space": "kids",
+  "category": "sciences",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je brille dans la nuit.",
+   "Je change de forme pendant le mois.",
+   "Je tourne autour de la Terre."
+  ],
+  "options": [
+   "La Lune",
+   "Le Soleil",
+   "Mars",
+   "Un avion"
+  ],
+  "explanation": "Elle fait le tour de la Terre en 27 jours environ."
+ },
+ {
+  "id": "junior-whoami-009",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis un savant né en Allemagne.",
+   "J'ai reçu le prix Nobel de physique en 1921.",
+   "On me doit la formule E = mc²."
+  ],
+  "options": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Galilée",
+   "Louis Pasteur"
+  ],
+  "explanation": "Il a révolutionné notre vision du temps et de l'espace."
+ },
+ {
+  "id": "junior-whoami-010",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "J'ai mené mon combat sans violence.",
+   "J'ai organisé la marche du sel en 1930.",
+   "J'ai lutté pour l'indépendance de l'Inde."
+  ],
+  "options": [
+   "Gandhi",
+   "Nehru",
+   "Nelson Mandela",
+   "Kwame Nkrumah"
+  ],
+  "explanation": "On l'appelait le Mahatma, la « grande âme »."
+ },
+ {
+  "id": "junior-whoami-011",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 3,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis née en Angleterre en 1815.",
+   "J'aimais les mathématiques et les machines à calculer.",
+   "J'ai travaillé avec Charles Babbage."
+  ],
+  "options": [
+   "Ada Lovelace",
+   "Marie Curie",
+   "Rosa Parks",
+   "Jane Goodall"
+  ],
+  "explanation": "Elle est considérée comme une pionnière de la programmation."
+ },
+ {
+  "id": "junior-whoami-012",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis un pays d'Afrique.",
+   "Je suis une grande île.",
+   "Mes lémuriens sont célèbres."
+  ],
+  "options": [
+   "Madagascar",
+   "Maurice",
+   "Les Seychelles",
+   "Le Mozambique"
+  ],
+  "explanation": "Les lémuriens y vivent à l'état sauvage."
+ },
+ {
+  "id": "junior-whoami-013",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je suis une planète.",
+   "Je suis la plus grosse du système solaire.",
+   "Une grande tache rouge me décore."
+  ],
+  "options": [
+   "Jupiter",
+   "Saturne",
+   "Neptune",
+   "Mars"
+  ],
+  "explanation": "La tache est une immense tempête."
+ },
+ {
+  "id": "junior-whoami-014",
+  "kind": "whoami",
+  "space": "junior",
+  "category": "personnalites",
+  "level": 3,
+  "text": "Qui suis-je ?",
+  "hints": [
+   "Je vivais à Montgomery, aux États-Unis.",
+   "En 1955, j'ai refusé de céder ma place dans un bus.",
+   "Mon geste a lancé un grand boycott."
+  ],
+  "options": [
+   "Rosa Parks",
+   "Angela Davis",
+   "Ella Fitzgerald",
+   "Michelle Obama"
+  ],
+  "explanation": "Le boycott des bus a duré plus d'un an."
+ },
+ {
+  "id": "kids-word-011",
+  "kind": "word",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Animal qui vit dans l'eau et possède des nageoires.",
+  "hints": [
+   "Il nage."
+  ],
+  "options": [
+   "POISSON"
+  ],
+  "explanation": "Animal qui vit dans l'eau et possède des nageoires."
+ },
+ {
+  "id": "kids-word-012",
+  "kind": "word",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Partie colorée d'une plante, que les abeilles visitent.",
+  "hints": [
+   "Elle sent souvent bon."
+  ],
+  "options": [
+   "FLEUR"
+  ],
+  "explanation": "Partie colorée d'une plante, que les abeilles visitent."
+ },
+ {
+  "id": "kids-word-013",
+  "kind": "word",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Objet qui sert à écrire et à dessiner.",
+  "hints": [
+   "Dans ta trousse."
+  ],
+  "options": [
+   "CRAYON"
+  ],
+  "explanation": "Objet qui sert à écrire et à dessiner."
+ },
+ {
+  "id": "kids-word-014",
+  "kind": "word",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Eau qui tombe des nuages.",
+  "hints": [
+   "Prends un parapluie."
+  ],
+  "options": [
+   "PLUIE"
+  ],
+  "explanation": "Eau qui tombe des nuages."
+ },
+ {
+  "id": "kids-word-015",
+  "kind": "word",
+  "space": "kids",
+  "category": "animaux",
+  "level": 1,
+  "text": "Animal de la ferme qui donne du lait.",
+  "hints": [
+   "Elle dit « meuh »."
+  ],
+  "options": [
+   "VACHE"
+  ],
+  "explanation": "Animal de la ferme qui donne du lait."
+ },
+ {
+  "id": "kids-word-016",
+  "kind": "word",
+  "space": "kids",
+  "category": "objets",
+  "level": 1,
+  "text": "Engin qui transporte des voyageurs dans le ciel.",
+  "hints": [
+   "Il a des ailes."
+  ],
+  "options": [
+   "AVION"
+  ],
+  "explanation": "Engin qui transporte des voyageurs dans le ciel."
+ },
+ {
+  "id": "kids-word-017",
+  "kind": "word",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Bord de mer couvert de sable.",
+  "hints": [
+   "On y joue avec le sable."
+  ],
+  "options": [
+   "PLAGE"
+  ],
+  "explanation": "Bord de mer couvert de sable."
+ },
+ {
+  "id": "kids-word-018",
+  "kind": "word",
+  "space": "kids",
+  "category": "nature",
+  "level": 1,
+  "text": "Fruit tropical à la peau piquante et à la chair jaune.",
+  "hints": [
+   "Il porte une couronne de feuilles."
+  ],
+  "options": [
+   "ANANAS"
+  ],
+  "explanation": "Fruit tropical à la peau piquante et à la chair jaune."
+ },
+ {
+  "id": "junior-word-011",
+  "kind": "word",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Objet qui tourne autour d'une planète.",
+  "hints": [
+   "La Lune en est un."
+  ],
+  "options": [
+   "SATELLITE"
+  ],
+  "explanation": "Objet qui tourne autour d'une planète."
+ },
+ {
+  "id": "junior-word-012",
+  "kind": "word",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Ensemble des os du corps.",
+  "hints": [
+   "Environ 206 pièces."
+  ],
+  "options": [
+   "SQUELETTE"
+  ],
+  "explanation": "Ensemble des os du corps."
+ },
+ {
+  "id": "junior-word-013",
+  "kind": "word",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Région très sèche où il pleut rarement.",
+  "hints": [
+   "Le Sahara, par exemple."
+  ],
+  "options": [
+   "DESERT"
+  ],
+  "explanation": "Région très sèche où il pleut rarement."
+ },
+ {
+  "id": "junior-word-014",
+  "kind": "word",
+  "space": "junior",
+  "category": "histoire",
+  "level": 2,
+  "text": "Monument à base carrée et à faces triangulaires.",
+  "hints": [
+   "Celle de Kheops est célèbre."
+  ],
+  "options": [
+   "PYRAMIDE"
+  ],
+  "explanation": "Monument à base carrée et à faces triangulaires."
+ },
+ {
+  "id": "junior-word-015",
+  "kind": "word",
+  "space": "junior",
+  "category": "sciences",
+  "level": 2,
+  "text": "Gaz de l'air indispensable à notre respiration.",
+  "hints": [
+   "Son symbole est O."
+  ],
+  "options": [
+   "OXYGENE"
+  ],
+  "explanation": "Gaz de l'air indispensable à notre respiration."
+ },
+ {
+  "id": "junior-word-016",
+  "kind": "word",
+  "space": "junior",
+  "category": "geographie",
+  "level": 2,
+  "text": "Étendue d'eau peu profonde protégée par un récif.",
+  "hints": [
+   "Une eau calme et turquoise."
+  ],
+  "options": [
+   "LAGON"
+  ],
+  "explanation": "Étendue d'eau peu profonde protégée par un récif."
+ },
+ {
+  "id": "junior-word-017",
+  "kind": "word",
+  "space": "junior",
+  "category": "technologie",
+  "level": 2,
+  "text": "Appareil qui sert à taper du texte sur un ordinateur.",
+  "hints": [
+   "Il a beaucoup de touches."
+  ],
+  "options": [
+   "CLAVIER"
+  ],
+  "explanation": "Appareil qui sert à taper du texte sur un ordinateur."
+ },
+ {
+  "id": "junior-word-018",
+  "kind": "word",
+  "space": "junior",
+  "category": "sport",
+  "level": 2,
+  "text": "Personne qui fait respecter les règles d'un match.",
+  "hints": [
+   "Il a souvent un sifflet."
+  ],
+  "options": [
+   "ARBITRE"
+  ],
+  "explanation": "Personne qui fait respecter les règles d'un match."
+ },
+ {
+  "id": "expert-word-011",
+  "kind": "word",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Vote par lequel les citoyens se prononcent sur une question.",
+  "hints": [
+   "On y répond souvent par oui ou non."
+  ],
+  "options": [
+   "REFERENDUM"
+  ],
+  "explanation": "Vote par lequel les citoyens se prononcent sur une question."
+ },
+ {
+  "id": "expert-word-012",
+  "kind": "word",
+  "space": "expert",
+  "category": "histoire",
+  "level": 3,
+  "text": "Étude des civilisations anciennes à partir de leurs vestiges.",
+  "hints": [
+   "Elle passe par des fouilles."
+  ],
+  "options": [
+   "ARCHEOLOGIE"
+  ],
+  "explanation": "Étude des civilisations anciennes à partir de leurs vestiges."
+ },
+ {
+  "id": "expert-word-013",
+  "kind": "word",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Ensemble formé par un milieu et les êtres qui y vivent.",
+  "hints": [
+   "Une mare en est un."
+  ],
+  "options": [
+   "ECOSYSTEME"
+  ],
+  "explanation": "Ensemble formé par un milieu et les êtres qui y vivent."
+ },
+ {
+  "id": "expert-word-014",
+  "kind": "word",
+  "space": "expert",
+  "category": "economie",
+  "level": 3,
+  "text": "Vente de biens ou de services à l'étranger.",
+  "hints": [
+   "Le contraire d'importation."
+  ],
+  "options": [
+   "EXPORTATION"
+  ],
+  "explanation": "Vente de biens ou de services à l'étranger."
+ },
+ {
+  "id": "expert-word-015",
+  "kind": "word",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Figure de style qui rapproche deux idées sans outil de comparaison.",
+  "hints": [
+   "Une comparaison sans « comme »."
+  ],
+  "options": [
+   "METAPHORE"
+  ],
+  "explanation": "Figure de style qui rapproche deux idées sans outil de comparaison."
+ },
+ {
+  "id": "expert-word-016",
+  "kind": "word",
+  "space": "expert",
+  "category": "musique",
+  "level": 3,
+  "text": "Longue œuvre composée pour un orchestre.",
+  "hints": [
+   "Beethoven en a écrit neuf."
+  ],
+  "options": [
+   "SYMPHONIE"
+  ],
+  "explanation": "Longue œuvre composée pour un orchestre."
+ },
+ {
+  "id": "expert-word-017",
+  "kind": "word",
+  "space": "expert",
+  "category": "sciences",
+  "level": 3,
+  "text": "Se dit d'une espèce qui ne vit que dans une région donnée.",
+  "hints": [
+   "Comme la roussette de Livingstone aux Comores."
+  ],
+  "options": [
+   "ENDEMIQUE"
+  ],
+  "explanation": "Se dit d'une espèce qui ne vit que dans une région donnée."
+ },
+ {
+  "id": "expert-word-018",
+  "kind": "word",
+  "space": "expert",
+  "category": "politique",
+  "level": 3,
+  "text": "Régime dont le chef de l'État est un roi ou une reine.",
+  "hints": [
+   "Le pouvoir se transmet souvent en famille."
+  ],
+  "options": [
+   "MONARCHIE"
+  ],
+  "explanation": "Régime dont le chef de l'État est un roi ou une reine."
+ }
+]

@@ -1,39 +1,40 @@
 <?php
 
+use App\Http\Middleware\AdminMiddleware;
+use App\Http\Middleware\ApplySettings;
+use App\Http\Middleware\AuditMiddleware;
+use App\Http\Middleware\SpaceMiddleware;
+use Illuminate\Auth\AuthenticationException;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
+use Illuminate\Routing\Middleware\SubstituteBindings;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
+        commands: __DIR__.'/../routes/console.php',
         api: __DIR__.'/../routes/api.php',
         apiPrefix: 'api',
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        $middleware->statefulApi();
-
+        $middleware->trustProxies(at: '*'); // Render reçoit le HTTPS et transmet la vraie adresse du joueur
+        $middleware->redirectGuestsTo(fn () => null); // API seule : pas de page de connexion
+        $middleware->api(prepend: [ApplySettings::class]);
+        // Le rôle est vérifié avant de chercher la question ou le joueur visé.
+        $middleware->prependToPriorityList(
+            before: SubstituteBindings::class,
+            prepend: AdminMiddleware::class,
+        );
         $middleware->alias([
-            'admin' => \App\Http\Middleware\AdminMiddleware::class,
+            'admin' => AdminMiddleware::class,
+            'audit' => AuditMiddleware::class,
+            'space' => SpaceMiddleware::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
-        $exceptions->render(function (\Illuminate\Auth\AuthenticationException $e, $request) {
-            if ($request->is('api/*')) {
-                return response()->json([
-                    'message' => 'Non authentifié.',
-                ], 401);
-            }
-        });
-
-        $exceptions->render(function (\Illuminate\Validation\ValidationException $e, $request) {
-            if ($request->is('api/*')) {
-                return response()->json([
-                    'message' => $e->getMessage(),
-                    'errors' => $e->errors(),
-                ], 422);
-            }
-        });
-    })
-    ->create();
+        $exceptions->shouldRenderJsonWhen(fn ($request) => $request->is('api/*'));
+        $exceptions->render(fn (AuthenticationException $e, $request) => $request->is('api/*')
+            ? response()->json(['message' => 'Connecte-toi pour continuer.'], 401) : null);
+    })->create();

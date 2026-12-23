@@ -1,0 +1,22 @@
+# Modèle Render : New > Blueprint, puis choisir ce dépôt.
+services:
+  - type: web
+    name: maarifa-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /up
+    envVars:
+      - { key: APP_NAME, value: Maarifa Quiz API }
+      - { key: APP_ENV, value: production }
+      - { key: APP_DEBUG, value: "false" }
+      - { key: APP_TIMEZONE, value: Indian/Comoro }
+      - { key: LOG_CHANNEL, value: stderr }
+      - { key: LOG_LEVEL, value: warning }
+      - { key: DB_CONNECTION, value: pgsql }
+      - { key: CACHE_STORE, value: file }
+      - { key: SESSION_DRIVER, value: file }
+      - { key: QUEUE_CONNECTION, value: sync }
+      # Secrets : à saisir dans Render, jamais dans ce fichier.
+      - { key: APP_KEY, sync: false }
+      - { key: DB_URL, sync: false }

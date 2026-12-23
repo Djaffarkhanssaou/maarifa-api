@@ -5,99 +5,28 @@ namespace Database\Seeders;
 use App\Models\Question;
 use Illuminate\Database\Seeder;
 
+/**
+ * Importe database/data/questions.json (même fichier que dans l'application).
+ * Peut être relancé : seules les questions absentes sont ajoutées, celles modifiées dans l'administration sont gardées.
+ */
 class QuestionSeeder extends Seeder
 {
     public function run(): void
     {
-        $questions = [
-            ['category'=>'histoire','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'En quelle année les Comores ont-elles obtenu leur indépendance ?',
-             'options'=>['1974','1975','1976','1978'],'correct_index'=>1,
-             'explanation'=>'Les Comores ont proclamé leur indépendance le 6 juillet 1975 sous Ahmed Abdallah.'],
-            ['category'=>'histoire','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Qui a proclamé l\'indépendance des Comores en 1975 ?',
-             'options'=>['Ali Soilihi','Ahmed Abdallah','Said Mohamed Djohar','Azali Assoumani'],'correct_index'=>1,
-             'explanation'=>'Ahmed Abdallah a proclamé l\'indépendance le 6 juillet 1975 et en est devenu le premier président.'],
-            ['category'=>'histoire','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quelle île a voté contre l\'indépendance lors du référendum de 1974 ?',
-             'options'=>['Anjouan','Mohéli','Grande Comore','Mayotte'],'correct_index'=>3,
-             'explanation'=>'Mayotte a voté pour rester rattachée à la France, contrairement aux trois autres îles.'],
-            ['category'=>'histoire','difficulty'=>'expert','is_piege'=>true,
-             'text'=>'Quel sultanat est considéré comme le plus influent de la Grande Comore avant la colonisation ?',
-             'options'=>['Sultanat de Bambao','Sultanat d\'Itsandra','Sultanat de Mbadjini','Sultanat de Washili'],'correct_index'=>0,
-             'explanation'=>'Le sultanat de Bambao, dirigé notamment par le sultan Saïd Ali, fut l\'un des plus puissants au XIXe siècle.'],
-            ['category'=>'geographie','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Combien d\'îles principales composent l\'Union des Comores ?',
-             'options'=>['2','3','4','5'],'correct_index'=>1,
-             'explanation'=>'L\'Union des Comores est composée de 3 îles : Grande Comore, Anjouan et Mohéli.'],
-            ['category'=>'geographie','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Quelle est la capitale des Comores ?',
-             'options'=>['Mutsamudu','Fomboni','Moroni','Mitsamiouli'],'correct_index'=>2,
-             'explanation'=>'Moroni est la capitale politique et économique de l\'Union des Comores.'],
-            ['category'=>'geographie','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quel volcan actif situé sur la Grande Comore est l\'un des plus grands cratères du monde ?',
-             'options'=>['Mont Choungui','Mont Ntringui','Mont Karthala','Mont Moya'],'correct_index'=>2,
-             'explanation'=>'Le mont Karthala est un volcan actif dont le cratère est l\'un des plus grands du monde.'],
-            ['category'=>'geographie','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quel canal sépare les Comores du continent africain ?',
-             'options'=>['Canal du Mozambique','Canal de Mayotte','Détroit de Pemba','Canal d\'Anjouan'],'correct_index'=>0,
-             'explanation'=>'Le canal du Mozambique sépare l\'archipel du continent africain et s\'étend sur 1670 km.'],
-            ['category'=>'culture','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Quelle est la cérémonie traditionnelle majeure liée au mariage aux Comores ?',
-             'options'=>['Le Grand Mariage','Le Maulida','Le Mna','Le Twarab'],'correct_index'=>0,
-             'explanation'=>'Le Grand Mariage (Anda na Ndola) est une cérémonie majeure qui confère un statut social élevé.'],
-            ['category'=>'culture','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quel style musical traditionnel mêle influences arabes et africaines aux Comores ?',
-             'options'=>['Le Sega','Le Twarab','Le Zouk','Le Bikutsi'],'correct_index'=>1,
-             'explanation'=>'Le Twarab est un genre musical emblématique mêlant influences arabes, africaines et indiennes.'],
-            ['category'=>'institutions','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Quel est le régime politique de l\'Union des Comores ?',
-             'options'=>['Monarchie','République fédérale','République présidentielle','République parlementaire'],'correct_index'=>2,
-             'explanation'=>'L\'Union des Comores est une république présidentielle.'],
-            ['category'=>'economie','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Quelle est la principale ressource d\'exportation des Comores ?',
-             'options'=>['Le café','La vanille','Le cacao','Le riz'],'correct_index'=>1,
-             'explanation'=>'La vanille, avec le clou de girofle et l\'ylang-ylang, est parmi les principales cultures d\'exportation.'],
-            ['category'=>'economie','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quelle monnaie est utilisée aux Comores ?',
-             'options'=>['Le franc CFA','Le franc comorien','L\'euro','Le dollar'],'correct_index'=>1,
-             'explanation'=>'Le franc comorien (KMF) est la monnaie officielle de l\'Union des Comores, arrimée à l\'euro.'],
-            ['category'=>'personnages','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Qui est le premier président de l\'Union des Comores indépendante ?',
-             'options'=>['Ali Soilihi','Ahmed Abdallah','Said Mohamed Djohar','Azali Assoumani'],'correct_index'=>1,
-             'explanation'=>'Ahmed Abdallah fut le premier président des Comores indépendantes en 1975.'],
-            ['category'=>'personnages','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quel président comorien a instauré un régime socialiste de 1975 à 1978 ?',
-             'options'=>['Ahmed Abdallah','Ali Soilihi','Said Mohamed Djohar','Azali Assoumani'],'correct_index'=>1,
-             'explanation'=>'Ali Soilihi a dirigé les Comores de 1975 à 1978 avec des réformes socialistes.'],
-            ['category'=>'art','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Quel motif est traditionnellement sculpté sur les portes en bois comoriennes ?',
-             'options'=>['Motifs géométriques et calligraphie arabe','Animaux de la savane','Paysages marins','Portraits de sultans'],'correct_index'=>0,
-             'explanation'=>'Les portes sculptées comoriennes, héritées de l\'artisanat swahili et arabe, présentent des motifs géométriques et des inscriptions calligraphiques.'],
-            ['category'=>'art','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'Quel art textile traditionnel orne les cérémonies du Grand Mariage ?',
-             'options'=>['Le tissage du leso et du shiromani','La poterie','La vannerie','La maroquinerie'],'correct_index'=>0,
-             'explanation'=>'Le leso et le shiromani sont des tissus colorés portés lors des grandes cérémonies, en particulier le Grand Mariage.'],
-            ['category'=>'art','difficulty'=>'expert','is_piege'=>true,
-             'text'=>'Quel matériau est traditionnellement utilisé pour fabriquer les bijoux comoriens anciens ?',
-             'options'=>['L\'argent et l\'or filigrané','Le plastique recyclé','Le verre soufflé','Le cuir tressé'],'correct_index'=>0,
-             'explanation'=>'L\'orfèvrerie comorienne traditionnelle, influencée par les échanges avec le monde arabe, travaille l\'argent et l\'or en filigrane.'],
-            ['category'=>'langue','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Comment dit-on "bonjour" en shikomori ?',
-             'options'=>['Kweza','Barza','Jeje','Marahaba'],'correct_index'=>0,
-             'explanation'=>'"Kweza" (ou variantes selon les îles) est une salutation courante en shikomori.'],
-            ['category'=>'langue','difficulty'=>'debutant','is_piege'=>false,
-             'text'=>'Que signifie le mot comorien "Karibu" ?',
-             'options'=>['Bienvenue','Au revoir','Merci','Excusez-moi'],'correct_index'=>0,
-             'explanation'=>'"Karibu", emprunté au swahili très proche du shikomori, signifie "bienvenue".'],
-            ['category'=>'langue','difficulty'=>'confirme','is_piege'=>false,
-             'text'=>'De quelle famille de langues fait partie le shikomori ?',
-             'options'=>['Les langues bantoues','Les langues romanes','Les langues sémitiques','Les langues slaves'],'correct_index'=>0,
-             'explanation'=>'Le shikomori appartient à la famille des langues bantoues, proche du swahili, avec des influences arabes.'],
-        ];
+        $levels = [1 => 'debutant', 2 => 'confirme', 3 => 'expert'];
+        $items = json_decode(file_get_contents(database_path('data/questions.json')), true, flags: JSON_THROW_ON_ERROR);
 
-        foreach ($questions as $q) {
-            Question::create(array_merge($q, ['is_active' => true]));
+        $known = Question::whereNotNull('code')->pluck('id', 'code');
+        foreach ($items as $item) {
+            if (isset($known[$item['id']])) {
+                continue;
+            }
+            Question::create([
+                'code' => $item['id'],
+                'kind' => $item['kind'], 'space' => $item['space'], 'category' => $item['category'],
+                'difficulty' => $levels[$item['level']], 'text' => $item['text'], 'hints' => $item['hints'] ?? null,
+                'options' => $item['options'], 'correct_index' => 0, 'explanation' => $item['explanation'],
+            ]);
         }
     }
 }

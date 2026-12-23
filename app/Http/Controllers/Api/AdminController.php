@@ -3,182 +3,157 @@
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
+use App\Models\Challenge;
+use App\Models\Duel;
+use App\Models\Entry;
+use App\Models\GameResult;
 use App\Models\Question;
+use App\Models\QuestionReport;
 use App\Models\User;
-use App\Models\Category;
+use App\Services\NameFilter;
+use App\Services\QuestionPicker;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Str;
+use Illuminate\Validation\Rule;
 
+/** Tableau de bord et compétitions. Les questions et les joueurs ont leur propre contrôleur. */
 class AdminController extends Controller
 {
-    public function stats()
+    public function me(Request $request): JsonResponse
     {
+        return response()->json(['user' => $request->user()->toProfile(), 'permissions' => config('maarifa.roles')[$request->user()->role]]);
+    }
+
+    public function stats(Request $request): JsonResponse
+    {
+        $data = $request->validate(['days' => 'nullable|integer|in:7,14,30,90', 'space' => ['nullable', Rule::in(config('maarifa.spaces'))]]);
+        $days = (int) ($data['days'] ?? 14);
+        $space = $data['space'] ?? null;
+        $from = today()->subDays($days - 1);
+        $inSpace = fn ($q) => $q->when($space, fn ($q) => $q->where('space', $space));
+        $games = fn () => $inSpace(GameResult::where('created_at', '>=', $from));
+
+        $perDay = $games()->selectRaw('date(created_at) as day, count(*) as games, count(distinct user_id) as players')->groupBy('day')->get()->keyBy('day');
+        $signups = $inSpace(User::where('created_at', '>=', $from))->selectRaw('date(created_at) as day, count(*) as n')->groupBy('day')->pluck('n', 'day');
+        $returning = $games()->select('user_id')->groupBy('user_id')->havingRaw('count(distinct date(created_at)) > 1')->get()->count();
+
         return response()->json([
-            'total_questions'  => Question::count(),
-            'active_questions' => Question::where('is_active', true)->count(),
-            'total_users'      => User::count(),
-            'total_categories' => Category::count(),
+            'now' => $this->totals($inSpace, $from, now()->addMinute()) + ['returning' => $returning],
+            'before' => $this->totals($inSpace, $from->copy()->subDays($days), $from),
+            'players_total' => $inSpace(User::query())->count(),
+            'activity' => collect(range(0, $days - 1))->map(function (int $i) use ($from, $perDay, $signups) {
+                $day = $from->copy()->addDays($i)->toDateString();
+
+                return ['day' => $day, 'games' => (int) ($perDay[$day]->games ?? 0), 'players' => (int) ($perDay[$day]->players ?? 0), 'signups' => (int) ($signups[$day] ?? 0)];
+            }),
+            'top_games' => $games()->selectRaw('mode, count(*) as n')->groupBy('mode')->orderByDesc('n')->take(6)->get(),
+            'top_players' => $games()->selectRaw('user_id, sum(xp_gained) as xp, count(*) as n')->groupBy('user_id')->orderByDesc('xp')->take(5)->with('user')->get()
+                ->map(fn ($r) => ['username' => $r->user->username, 'space' => $r->user->space, 'xp' => (int) $r->xp, 'games' => $r->n]),
+            'recent' => $inSpace(GameResult::with('user'))->latest('id')->take(8)->get()
+                ->map(fn (GameResult $r) => ['id' => $r->id, 'username' => $r->user->username, 'mode' => $r->mode, 'score' => $r->score, 'total' => $r->total, 'at' => $r->created_at]),
+            'questions' => Question::where('is_active', true)->selectRaw('space, kind, count(*) as n')->groupBy('space', 'kind')->get(),
+            'players_by_space' => User::selectRaw('space, count(*) as n')->groupBy('space')->pluck('n', 'space'),
+            'todo' => [
+                'reports' => QuestionReport::where('resolved', false)->distinct()->count('question_id'),
+                'flagged_names' => User::where('role', 'user')->pluck('username')->filter(NameFilter::refuses(...))->count(),
+                'open_tournaments' => Challenge::where('type', 'tournament')->where('ends_at', '>', now())->count(),
+                'paused_games' => count(config('maarifa.disabled_games')),
+            ],
         ]);
     }
 
-    // ───────────────────────── CATÉGORIES ─────────────────────────
-    public function listCategories()
+    private function totals(\Closure $inSpace, $from, $to): array
     {
-        $categories = Category::withCount('questions')->orderBy('sort_order')->get();
-        return response()->json(['categories' => $categories]);
+        $r = $inSpace(GameResult::where('created_at', '>=', $from)->where('created_at', '<', $to))
+            ->selectRaw('count(*) as games, count(distinct user_id) as players, sum(score) as score, sum(total) as total')->toBase()->first();
+
+        return [
+            'games' => (int) $r->games, 'players' => (int) $r->players, 'success' => $r->total ? (int) round(100 * $r->score / $r->total) : null,
+            'signups' => $inSpace(User::where('created_at', '>=', $from)->where('created_at', '<', $to))->count(),
+        ];
     }
 
-    public function createCategory(Request $request)
+    public function challenges(Request $request): JsonResponse
     {
-        $data = $request->validate([
-            'key'         => 'required|string|max:40|unique:categories,key|regex:/^[a-z0-9_]+$/',
-            'name'        => 'required|string|max:80',
-            'icon'        => 'nullable|string|max:40',
-            'color'       => 'nullable|string|max:9',
-            'description' => 'nullable|string|max:255',
-        ]);
-        $data['icon'] = $data['icon'] ?? 'book';
-        $data['is_active'] = true;
-        $data['sort_order'] = (Category::max('sort_order') ?? 0) + 1;
-        $category = Category::create($data);
-        return response()->json(['category' => $category], 201);
-    }
+        $page = Challenge::withCount('entries')
+            ->where('type', $request->input('type') === 'daily' ? 'daily' : 'tournament')
+            ->when($request->input('space'), fn ($q, $space) => $q->where('space', $space))
+            ->latest('id')->paginate(20);
+        $creators = User::whereIn('id', collect($page->items())->pluck('creator_id')->filter())->pluck('username', 'id');
 
-    public function updateCategory(Request $request, $id)
-    {
-        $category = Category::findOrFail($id);
-        $data = $request->validate([
-            'name'        => 'sometimes|string|max:80',
-            'icon'        => 'sometimes|string|max:40',
-            'color'       => 'nullable|string|max:9',
-            'description' => 'nullable|string|max:255',
-            'is_active'   => 'sometimes|boolean',
-        ]);
-        $category->update($data);
-        return response()->json(['category' => $category]);
-    }
-
-    public function deleteCategory($id)
-    {
-        $category = Category::findOrFail($id);
-        if ($category->questions()->exists()) {
-            return response()->json(['message' => 'Impossible de supprimer : des questions utilisent encore cette catégorie.'], 422);
-        }
-        $category->delete();
-        return response()->json(['deleted' => true]);
-    }
-
-    public function listQuestions(Request $request)
-    {
-        $query = Question::query();
-        if ($request->search) {
-            $query->where('text', 'like', '%' . $request->search . '%');
-        }
-        $questions = $query->latest()->paginate(20);
         return response()->json([
-            'questions' => $questions->items(),
-            'total'     => $questions->total(),
-            'page'      => $questions->currentPage(),
+            'challenges' => collect($page->items())->map(fn (Challenge $c) => $this->summary($c) + ['creator' => $creators[$c->creator_id] ?? null]),
+            'total' => $page->total(), 'page' => $page->currentPage(), 'pages' => $page->lastPage(),
         ]);
     }
 
-    public function createQuestion(Request $request)
+    public function challenge(Challenge $challenge): JsonResponse
+    {
+        $entries = $challenge->entries()->with('user')->orderByDesc('done')->orderByDesc('points')->orderBy('time_ms')->take(100)->get();
+
+        return response()->json(['challenge' => $this->summary($challenge), 'entries' => $entries->map(fn (Entry $e) => $e->toPublic(0))]);
+    }
+
+    /** Tournoi officiel : l'administrateur le crée sans y participer et communique le code. */
+    public function createTournament(Request $request, QuestionPicker $picker): JsonResponse
     {
         $data = $request->validate([
-            'text'          => 'required|string',
-            'options'       => 'required|array|min:2|max:4',
-            'options.*'     => 'required|string',
-            'correct_index' => 'required|integer|min:0',
-            'explanation'   => 'nullable|string',
-            'category'      => 'required|string',
-            'difficulty'    => 'required|in:debutant,confirme,expert,maitre',
-            'is_piege'      => 'boolean',
+            'name' => 'required|string|min:3|max:40',
+            'space' => ['required', Rule::in(config('maarifa.spaces'))],
+            'days' => 'required|integer|min:1|max:30',
         ]);
-        $data['is_active'] = true;
-        $question = Question::create($data);
-        return response()->json(['question' => $question], 201);
-    }
-
-    public function updateQuestion(Request $request, $id)
-    {
-        $question = Question::findOrFail($id);
-        $data = $request->validate([
-            'text'          => 'sometimes|string',
-            'options'       => 'sometimes|array|min:2|max:4',
-            'options.*'     => 'required_with:options|string',
-            'correct_index' => 'sometimes|integer|min:0',
-            'explanation'   => 'nullable|string',
-            'category'      => 'sometimes|string',
-            'difficulty'    => 'sometimes|in:debutant,confirme,expert,maitre',
-            'is_piege'      => 'sometimes|boolean',
-            'is_active'     => 'sometimes|boolean',
+        $challenge = Challenge::create([
+            'code' => strtoupper(Str::random(8)), 'type' => 'tournament', 'name' => $data['name'], 'space' => $data['space'],
+            'creator_id' => $request->user()->id, 'ends_at' => now()->addDays((int) $data['days']),
+            'question_ids' => $picker->pick($data['space'], config('maarifa.tournament_questions')),
         ]);
-        $question->update($data);
-        return response()->json(['question' => $question]);
+
+        return response()->json(['challenge' => $this->summary($challenge)], 201);
     }
 
-    public function deleteQuestion($id)
+    public function renameTournament(Request $request, Challenge $challenge): JsonResponse
     {
-        Question::findOrFail($id)->delete();
-        return response()->json(['deleted' => true]);
+        $this->tournamentOnly($challenge);
+        $challenge->update($request->validate(['name' => 'required|string|min:3|max:40']));
+
+        return response()->json(['challenge' => $this->summary($challenge)]);
     }
 
-    public function listUsers(Request $request)
+    public function closeTournament(Challenge $challenge): JsonResponse
     {
-        $users = User::orderByDesc('xp')->paginate(20);
+        $this->tournamentOnly($challenge);
+        abort_if(! $challenge->isOpen(), 409, 'Ce tournoi est déjà terminé.');
+        $challenge->update(['ends_at' => now()]);
+
+        return response()->json(['challenge' => $this->summary($challenge)]);
+    }
+
+    public function duels(Request $request): JsonResponse
+    {
+        $page = Duel::with('entries.user')
+            ->when($request->input('space'), fn ($q, $space) => $q->where('space', $space))
+            ->latest('id')->paginate(20);
+
         return response()->json([
-            'users' => collect($users->items())->map(fn($u) => [
-                'id' => $u->id, 'username' => $u->username, 'email' => $u->email,
-                'role' => $u->role, 'level' => $u->level, 'xp' => $u->xp,
-                'avatar_index' => $u->avatar_url ?? '0', 'suspended' => $u->suspended ?? false,
+            'duels' => collect($page->items())->map(fn (Duel $d) => [
+                'id' => $d->id, 'code' => $d->code, 'variant' => $d->variant, 'space' => $d->space, 'status' => $d->status, 'created_at' => $d->created_at,
+                'players' => $d->entries->map(fn (Entry $e) => $e->toPublic(0) + ['winner' => $d->winner_id === $e->user_id]),
             ]),
-            'total' => $users->total(),
+            'total' => $page->total(), 'page' => $page->currentPage(), 'pages' => $page->lastPage(),
         ]);
     }
 
-    public function updateUserRole(Request $request, $id)
+    private function tournamentOnly(Challenge $challenge): void
     {
-        $request->validate(['role' => 'required|in:user,admin']);
-        User::findOrFail($id)->update(['role' => $request->role]);
-        return response()->json(['updated' => true]);
+        abort_if($challenge->type !== 'tournament', 422, 'Le défi du jour est automatique et ne se modifie pas.');
     }
 
-    public function suspendUser($id)
+    private function summary(Challenge $c): array
     {
-        User::findOrFail($id)->update(['suspended' => true]);
-        return response()->json(['suspended' => true]);
-    }
-
-    // ───────────────────────── NOTIFICATIONS BROADCAST ─────────────────────────
-    public function broadcastNotification(\Illuminate\Http\Request $request)
-    {
-        $data = $request->validate([
-            'title'   => 'required|string|max:80',
-            'body'    => 'required|string|max:200',
-            'type'    => 'sometimes|in:info,badge,duel,update,reward',
-            'user_id' => 'nullable|exists:users,id',
-        ]);
-
-        if ($data['user_id'] ?? null) {
-            \App\Models\Notification::create([
-                'user_id' => $data['user_id'],
-                'type'    => $data['type'] ?? 'info',
-                'title'   => $data['title'],
-                'body'    => $data['body'],
-            ]);
-            $count = 1;
-        } else {
-            $users = \App\Models\User::where('role','user')->get();
-            foreach ($users as $user) {
-                \App\Models\Notification::create([
-                    'user_id' => $user->id,
-                    'type'    => $data['type'] ?? 'info',
-                    'title'   => $data['title'],
-                    'body'    => $data['body'],
-                ]);
-            }
-            $count = $users->count();
-        }
-
-        return response()->json(['sent' => true, 'count' => $count]);
+        return [
+            'id' => $c->id, 'code' => $c->code, 'type' => $c->type, 'name' => $c->name, 'space' => $c->space, 'open' => $c->isOpen(),
+            'ends_at' => $c->ends_at, 'created_at' => $c->created_at, 'total' => count($c->question_ids), 'players' => $c->entries_count ?? $c->entries()->count(),
+        ];
     }
 }

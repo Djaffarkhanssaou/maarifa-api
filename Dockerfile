@@ -1,33 +1,22 @@
-# Image for deploying the Maarifa Quiz API (Render, or any Docker host)
+# API et site d'administration MAARIFA, pour Render.
 FROM php:8.3-cli
-
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends git unzip libpq-dev libzip-dev libicu-dev \
-    && docker-php-ext-install pdo_pgsql pgsql zip intl bcmath pcntl \
+    && apt-get install -y --no-install-recommends git unzip libpq-dev libzip-dev \
+    && docker-php-ext-install pdo_pgsql zip opcache \
     && rm -rf /var/lib/apt/lists/*
-
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+COPY docker/php.ini /usr/local/etc/php/conf.d/maarifa.ini
 
 WORKDIR /var/www/html
-
 COPY composer.json composer.lock ./
 RUN composer install --no-dev --no-scripts --no-autoloader --prefer-dist --no-interaction
-
 COPY . .
-RUN rm -f bootstrap/cache/*.php \
+RUN mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
+    && rm -f bootstrap/cache/*.php \
     && composer dump-autoload --optimize --no-dev \
-    && mkdir -p storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
     && chmod -R 775 storage bootstrap/cache
 
-ENV APP_ENV=production \
-    APP_DEBUG=false \
-    LOG_CHANNEL=stderr \
-    PHP_CLI_SERVER_WORKERS=4 \
-    PORT=10000
-
+ENV APP_ENV=production APP_DEBUG=false LOG_CHANNEL=stderr CACHE_STORE=file SESSION_DRIVER=file QUEUE_CONNECTION=sync \
+    PHP_CLI_SERVER_WORKERS=4 PORT=10000
 EXPOSE 10000
-
-# On start: cache the config, run pending migrations,
-# seed demo data on an empty database, then serve the API
-CMD sh -c 'php artisan config:cache && php artisan migrate --force && php artisan app:seed-if-empty \
-    && exec php artisan serve --host=0.0.0.0 --port=${PORT:-10000}'
+CMD ["sh", "docker/start.sh"]

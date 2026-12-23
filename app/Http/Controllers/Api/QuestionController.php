@@ -4,51 +4,24 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\Question;
-use Illuminate\Http\Request;
+use Illuminate\Http\JsonResponse;
 
 class QuestionController extends Controller
 {
-    public function index(Request $request)
+    /** Banque complète, pour mettre à jour le contenu hors ligne de l'application. */
+    public function bank(): JsonResponse
     {
-        $query = Question::where('is_active', true);
-        if ($request->category) $query->where('category', $request->category);
-        if ($request->difficulty) $query->where('difficulty', $request->difficulty);
-        $questions = $query->inRandomOrder()->take($request->limit ?? 10)->get();
-        return response()->json(['questions' => $questions->map(fn($q) => $this->format($q))]);
-    }
+        $levels = array_flip(['', 'debutant', 'confirme', 'expert']);
 
-    public function daily()
-    {
-        mt_srand((int) date('Ymd'));
-        $questions = Question::where('is_active', true)->inRandomOrder()->take(10)->get();
-        return response()->json(['questions' => $questions->map(fn($q) => $this->format($q))]);
-    }
+        return response()->json(['questions' => Question::where('is_active', true)->orderBy('id')->get()->map(function (Question $q) use ($levels) {
+            $wrong = $q->options;
+            unset($wrong[$q->correct_index]);
 
-    public function random(Request $request)
-    {
-        $questions = Question::where('is_active', true)->inRandomOrder()->take($request->limit ?? 5)->get();
-        return response()->json(['questions' => $questions->map(fn($q) => $this->format($q))]);
-    }
-
-    public function categories()
-    {
-        $counts = Question::where('is_active', true)->selectRaw('category, count(*) as count')->groupBy('category')->get();
-        return response()->json(['categories' => $counts]);
-    }
-
-    public function show($id)
-    {
-        $q = Question::findOrFail($id);
-        return response()->json(['question' => $this->format($q)]);
-    }
-
-    private function format(Question $q): array
-    {
-        return [
-            'id' => $q->id, 'text' => $q->text, 'options' => $q->options,
-            'correct_index' => $q->correct_index, 'explanation' => $q->explanation,
-            'category' => $q->category, 'difficulty' => $q->difficulty,
-            'is_piege' => $q->is_piege, 'image_url' => $q->image_url,
-        ];
+            return [
+                'id' => $q->publicCode(), 'kind' => $q->kind, 'space' => $q->space, 'category' => $q->category,
+                'level' => $levels[$q->difficulty] ?? 3, 'text' => $q->text, 'hints' => $q->hints ?? [],
+                'options' => [$q->correctAnswer(), ...array_values($wrong)], 'explanation' => $q->explanation,
+            ];
+        }), 'inactive' => Question::where('is_active', false)->get(['id', 'code'])->map->publicCode()]);
     }
 }

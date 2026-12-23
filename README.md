@@ -1,75 +1,104 @@
-# Maarifa Quiz API
+# MAARIFA : API Laravel
 
-REST API and real-time back end for **Maarifa Quiz**, a Flutter mobile quiz app about the history, culture, geography and institutions of the Comoros.
+Comptes, progression, classements, défi du jour, tournois et duels à distance pour l'application Flutter.
 
-Built with **Laravel 11** (PHP 8.2), **Laravel Sanctum** for token authentication and **Laravel Reverb** for real-time features (live duels and chat).
+## Démarrer
 
-## Features
-
-- **Authentication**: register, login, guest access and logout with Sanctum bearer tokens
-- **Quiz**: questions by category, daily questions, random questions, saving game results and daily progress
-- **Leaderboards**: global, friends, country and seasonal rankings
-- **Duels**: find or create a duel, submit answers and end a duel, with live updates over Reverb
-- **Social**: friends, user search, conversations and messages (real-time)
-- **Progression**: badges, rewards (daily reward, wheel), shop and inventory, academy courses and lessons, tournaments, notifications
-- **Admin**: statistics, question management (create, update, delete), user roles and suspension, behind an `admin` middleware
-
-## Architecture
-
-| Part | Where |
-|---|---|
-| REST routes (about 75, grouped by feature) | `routes/api.php` |
-| Real-time channels (`duel.{duelId}`, `conversation.{conversationId}`) | `routes/channels.php` |
-| Broadcast events (`DuelAnswerSubmitted`, `DuelFinished`, `MessageSent`) | `app/Events/` |
-| Controllers | `app/Http/Controllers/Api/` |
-| Database schema (7 migrations) | `database/migrations/` |
-| Demo data | `database/seeders/` |
-
-## Getting started
-
-Requirements: PHP 8.2+, Composer, MySQL 8 (or SQLite for local development).
+Prérequis : PHP 8.2 ou plus (extensions `pdo_sqlite`, `mbstring`, `openssl`, `fileinfo`, `zip`) et Composer.
 
 ```bash
 composer install
-cp .env.example .env
-php artisan key:generate
-```
-
-Set your database in `.env`. For a quick local setup with SQLite:
-
-```bash
+cp .env.example .env          # si .env n'existe pas
+php artisan key:generate      # si APP_KEY est vide
 touch database/database.sqlite
-# in .env: DB_CONNECTION=sqlite and DB_DATABASE=/absolute/path/to/database/database.sqlite
-```
-
-Create the tables and demo data, then start the API:
-
-```bash
-php artisan migrate --seed
+php artisan migrate
+php artisan db:seed           # affiche une seule fois le mot de passe du compte admin
 php artisan serve --host=0.0.0.0 --port=8000
 ```
 
-Start the WebSocket server for duels and chat in a second terminal:
+La base est SQLite par défaut. Pour MySQL, voir le bloc prévu dans `.env`.
+
+## Organisation
+
+| Dossier | Rôle |
+|---|---|
+| `config/maarifa.php` | Règles : XP, pièces, récompenses, badges, boutique |
+| `app/Services/ProgressionService.php` | Seul endroit où l'XP, les pièces et les badges changent |
+| `app/Services/AnswerService.php` | Corrige les réponses et mesure le temps côté serveur |
+| `app/Services/DuelService.php` | Cycle de vie d'un duel |
+| `app/Services/GameSettings.php` | Réglages modifiés dans l'administration ; ils remplacent ceux de `config/maarifa.php` |
+| `app/Services/QuestionCsv.php` | Import et export des questions pour Excel |
+| `app/Services/QuestionPicker.php` | Tirage progressif des questions |
+| `database/data/questions.json` | Banque de questions, identique à `assets/data/questions.json` de l'application |
+
+Après un ajout dans la banque : `php artisan db:seed --class=QuestionSeeder`. Seules les questions absentes sont ajoutées ; celles modifiées dans l'administration sont gardées.
+La bonne réponse est toujours la première option ; l'ordre est mélangé à l'affichage.
+
+## Routes
+
+Toutes les routes demandent `Authorization: Bearer {token}`, sauf l'inscription, la connexion, la banque de questions, `/api/content` et `/api/reports`.
+
+| Méthode | Route | Rôle |
+|---|---|---|
+| POST | `/api/auth/register`, `/api/auth/login`, `/api/auth/logout` | Session (e-mail facultatif) |
+| GET, PATCH, DELETE | `/api/me` | Profil |
+| GET | `/api/me/history` | Dernières parties |
+| POST | `/api/me/reward`, `/api/me/avatars` | Récompense du jour, achat d'avatar |
+| POST | `/api/results` | Résultat d'une partie solo |
+| GET | `/api/leaderboard?period=week&space=kids` | Classement |
+| GET | `/api/daily?space=kids` | Défi du jour |
+| GET, POST | `/api/tournaments`, `/api/tournaments/join` | Tournois |
+| GET, POST | `/api/challenges/{code}`, `…/start`, `…/answer` | Jouer un défi ou un tournoi |
+| POST | `/api/duels`, `/api/duels/find`, `/api/duels/join` | Entrer dans un duel |
+| GET, POST | `/api/duels/{code}`, `…/questions`, `…/answer`, `…/leave` | Jouer un duel |
+| GET | `/api/questions/bank` | Banque complète |
+| GET | `/api/content` | Réglages, annonces et leçons lus par l'application |
+| POST | `/api/reports` | Signaler une question |
+| — | `/api/admin/*` | Administration, selon le rôle |
+
+## Espaces
+
+L'espace d'un compte (`kids`, `junior` ou `expert`) est choisi à l'inscription et ne change plus. Une partie, un défi, un duel ou un tournoi d'un autre espace est refusé avec une erreur 403.
+
+## Administration (React)
+
+Le site est servi par Laravel à l'adresse `/admin/` (par exemple `http://127.0.0.1:8000/admin/`). Mot de passe perdu : `php artisan admin:password`.
+
+| Rôle | Accès |
+|---|---|
+| `admin` | Tout, y compris les réglages, les rôles et le journal |
+| `editor` (rédacteur) | Questions, leçons et signalements |
+| `moderator` (modérateur) | Joueurs, compétitions et annonces |
+
+- Les droits sont dans `roles` (`config/maarifa.php`). Chaque modification réussie est écrite dans le journal par `AuditMiddleware`.
+- Le taux de réussite d'une question vient des duels, défis et tournois, pas des parties solo.
+- `admin/src` : code source React ; `public/admin` : site compilé, à ne pas modifier à la main.
+- Une question livrée avec l'application se désactive mais ne se supprime pas. Le serveur refuse aussi de vider un jeu (`min_questions` dans `config/maarifa.php`).
 
 ```bash
-php artisan reverb:start --host=0.0.0.0 --port=8080
+cd admin
+npm install
+npm run dev     # développement, l'API doit tourner sur le port 8000
+npm test
+npm run build   # met à jour public/admin
 ```
 
-The seeders create an admin account and a few player accounts for local testing only (see `database/seeders/`).
+## Mise en ligne : Neon et Render
 
-## Authentication
+- **Neon** héberge la base PostgreSQL. L'adresse directe et l'adresse `-pooler` conviennent toutes les deux.
+- **Render** fabrique l'API depuis le `Dockerfile` ; `render.yaml` décrit le service. Deux secrets à saisir dans Render : `APP_KEY` (`php artisan key:generate --show`) et `DB_URL` (adresse Neon).
+- À chaque démarrage, `docker/start.sh` met la base à jour et ajoute les questions livrées manquantes.
 
-Every route except `/api/auth/register`, `/api/auth/login` and `/api/auth/guest` needs the header:
+Copier la base locale vers Neon : écrire `NEON_URL=postgresql://...` dans `.env`, puis `php artisan db:publish` (extension PHP `pdo_pgsql`). La commande refuse d'écraser une base qui contient déjà des comptes.
+À faire avant le premier démarrage sur Render, qui crée sinon son propre compte admin.
 
+## Tests
+
+```bash
+php vendor/bin/phpunit
 ```
-Authorization: Bearer {token}
-```
 
-## Mobile client
+## Limites connues
 
-The Flutter app reads the API address and the Reverb settings from `ApiConfig` in `lib/services/api_service.dart` (`baseUrl`, `pusherKey`, `pusherHost`, `pusherPort`).
-
-## Author
-
-Djaffar Khanssaou, Full Stack & DevOps developer, Dakar.
-GitHub: [Djaffarkhanssaou](https://github.com/Djaffarkhanssaou)
+- Les parties solo sont corrigées par le téléphone, car elles marchent hors ligne. Leur score est plafonné, mais il n'est pas infalsifiable. Les duels, défis et tournois sont corrigés par le serveur.
+- Les duels interrogent le serveur chaque seconde. C'est simple à héberger ; pour des milliers de duels simultanés, il faudra passer aux WebSockets.

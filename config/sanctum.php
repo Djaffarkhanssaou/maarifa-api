@@ -1,8 +1,7 @@
 <?php
 
 use Illuminate\Cookie\Middleware\EncryptCookies;
-use Illuminate\Foundation\Http\Middleware\VerifyCsrfToken;
-use Laravel\Sanctum\Sanctum;
+use Laravel\Sanctum\Http\Middleware\VerifyCsrfToken;
 
 return [
 
@@ -30,7 +29,7 @@ return [
 
     'middleware' => [
         'verify_csrf_token' => VerifyCsrfToken::class,
-        'encrypt_cookies' => Illuminate\Cookie\Middleware\EncryptCookies::class,
+        'encrypt_cookies' => EncryptCookies::class,
     ],
 
 ];

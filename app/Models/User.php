@@ -9,17 +9,51 @@ class User extends Authenticatable
 {
     use HasApiTokens;
 
-    protected $fillable = [
-        'name','username','email','password','role','avatar_url','frame','title','country',
-        'level','xp','xp_max','coins','victories','duels_played','duels_won',
-        'max_serie','current_serie','questions_answered','correct_answers',
-        'current_streak','max_streak','last_streak_date','badges','suspended',
-    ];
+    // Le rôle, les pièces et l'XP ne sont jamais assignables en masse.
+    protected $fillable = ['name', 'username', 'email', 'password', 'avatar_url', 'space', 'country'];
 
-    protected $hidden = ['password','remember_token'];
+    protected $hidden = ['password', 'remember_token'];
 
     protected function casts(): array
     {
-        return ['password' => 'hashed', 'badges' => 'array', 'suspended' => 'boolean'];
+        return [
+            'password' => 'hashed', 'badges' => 'array', 'inventory' => 'array',
+            'suspended' => 'boolean', 'last_streak_date' => 'date:Y-m-d',
+        ];
+    }
+
+    /** Il faut 300 × niveau XP pour passer au niveau suivant. */
+    public static function levelForXp(int $xp): int
+    {
+        return (int) floor((1 + sqrt(1 + 4 * $xp / 150)) / 2);
+    }
+
+    public function toProfile(): array
+    {
+        return [
+            'id' => $this->id, 'username' => $this->username, 'avatar' => $this->avatar_url ?? 'paw',
+            'space' => $this->space, 'role' => $this->role, 'xp' => $this->xp, 'level' => $this->level,
+            'coins' => $this->coins, 'victories' => $this->victories, 'duels' => $this->duels_played,
+            'max_serie' => $this->max_serie, 'questions_answered' => $this->questions_answered,
+            'correct_answers' => $this->correct_answers, 'streak' => $this->current_streak,
+            'max_streak' => $this->max_streak, 'millions' => $this->millions,
+            'badges' => $this->badges ?? [], 'inventory' => $this->inventory ?? [],
+        ];
+    }
+
+    public function isStaff(): bool
+    {
+        return array_key_exists($this->role, config('maarifa.roles'));
+    }
+
+    public function may(string $permission): bool
+    {
+        return (bool) array_intersect(['*', $permission], config("maarifa.roles.$this->role", []));
+    }
+
+    /** Refuse l'accès à un espace qui n'est pas celui du compte. */
+    public function ensureSpace(string $space): void
+    {
+        abort_if($space !== $this->space, 403, "Ton compte est réservé à l'espace ".ucfirst($this->space).'.');
     }
 }

@@ -1,101 +1,99 @@
 <?php
-namespace App\Http\Controllers\Api;
-use App\Http\Controllers\Controller;
-use App\Models\User;
-use App\Events\DuelAnswerSubmitted;
-use App\Events\DuelFinished;
-use Illuminate\Http\Request;
-use Illuminate\Support\Str;
 
+namespace App\Http\Controllers\Api;
+
+use App\Http\Controllers\Controller;
+use App\Models\Duel;
+use App\Models\Entry;
+use App\Services\AnswerService;
+use App\Services\DuelService;
+use App\Services\GameSettings;
+use App\Services\QuestionPicker;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
+
+/** Duels à distance : chaque téléphone interroge l'état du duel environ une fois par seconde. */
 class DuelController extends Controller
 {
-    public function find(Request $request)
+    public function __construct(private DuelService $duels, private QuestionPicker $picker) {}
+
+    public function create(Request $request): JsonResponse
     {
-        $opponent = User::where('id', '!=', $request->user()->id)->inRandomOrder()->first();
-        $code = strtoupper(Str::random(4));
-        return response()->json([
-            'duel_id'  => (string) Str::uuid(),
-            'code'     => $code,
-            'opponent' => $opponent ? [
-                'id'           => $opponent->id,
-                'username'     => $opponent->username,
-                'level'        => $opponent->level,
-                'xp'           => $opponent->xp,
-                'avatar_index' => $opponent->avatar_url ?? '0',
-            ] : null,
-        ]);
+        [$space, $variant] = $this->options($request);
+
+        return $this->present($request, $this->duels->create($request->user(), $space, $variant, false), 201);
     }
 
-    public function create(Request $request)
+    public function find(Request $request): JsonResponse
     {
-        $code = strtoupper(Str::random(6));
-        return response()->json(['duel_id' => (string) Str::uuid(), 'code' => $code]);
+        [$space, $variant] = $this->options($request);
+
+        return $this->present($request, $this->duels->find($request->user(), $space, $variant));
     }
 
-    public function join(Request $request)
+    public function join(Request $request): JsonResponse
     {
-        $request->validate(['code' => 'required|string']);
-        return response()->json(['duel_id' => (string) Str::uuid(), 'joined' => true]);
+        $code = strtoupper(trim($request->validate(['code' => 'required|string|max:10'])['code']));
+        $duel = Duel::where('code', $code)->first();
+        abort_if(! $duel, 404, 'Aucun duel ne correspond à ce code.');
+        $request->user()->ensureSpace($duel->space);
+
+        return $this->present($request, $this->duels->join($request->user(), $duel));
     }
 
-    public function submitAnswer(Request $request, $id)
+    public function show(Request $request, Duel $duel): JsonResponse
+    {
+        return $this->present($request, $this->duels->refresh($request->user(), $duel));
+    }
+
+    public function questions(Request $request, Duel $duel): JsonResponse
+    {
+        $entry = $this->duels->entryOf($request->user(), $duel);
+        abort_if($duel->status === 'waiting', 409, "Le duel n'a pas commencé.");
+
+        return response()->json(['questions' => $this->picker->publicList(array_slice($duel->question_ids, $entry->answered)), 'seconds' => config('maarifa.seconds_per_question')]);
+    }
+
+    public function answer(Request $request, Duel $duel): JsonResponse
+    {
+        $data = $request->validate(['question_id' => 'required|integer', 'answer' => 'nullable|string']);
+
+        return response()->json($this->duels->answer($request->user(), $duel, (int) $data['question_id'], $data['answer'] ?? null));
+    }
+
+    public function leave(Request $request, Duel $duel): JsonResponse
+    {
+        $this->duels->leave($request->user(), $duel);
+
+        return response()->json(['left' => true]);
+    }
+
+    private function options(Request $request): array
     {
         $data = $request->validate([
-            'question_index' => 'required|integer',
-            'answer_index'   => 'required|integer',
-            'time_ms'        => 'required|integer',
+            'space' => ['required', Rule::in(config('maarifa.spaces'))],
+            'variant' => ['required', Rule::in(['classic', 'brains'])],
         ]);
+        abort_if($data['variant'] === 'brains' && $data['space'] === 'kids', 422, 'Le Duel des cerveaux est réservé aux Juniors et aux Experts.');
 
-        $user = $request->user();
+        GameSettings::ensureEnabled($data['variant'] === 'brains' ? 'brain_duel' : 'duel');
 
-        // Diffuse la réponse à l'adversaire en temps réel via Reverb/Pusher.
-        broadcast(new DuelAnswerSubmitted(
-            duelId:        $id,
-            userId:        $user->id,
-            score:         $data['answer_index'] >= 0 ? 1 : 0,
-            questionIndex: $data['question_index'],
-        ));
-
-        return response()->json(['accepted' => true]);
+        return [$data['space'], $data['variant']];
     }
 
-    public function end(Request $request, $id)
+    private function present(Request $request, Duel $duel, int $status = 200): JsonResponse
     {
-        $request->validate([
-            'won'            => 'sometimes|boolean',
-            'my_score'       => 'sometimes|integer',
-            'opponent_score' => 'sometimes|integer',
-        ]);
+        $me = $request->user()->id;
 
-        $user = $request->user();
-        $user->duels_played += 1;
-        if ($request->boolean('won')) {
-            $user->duels_won += 1;
-            $user->victories += 1;
-            $user->xp    += 50;
-            $user->coins += 25;
-        }
-        $user->save();
-
-        // Notifie l'adversaire que le duel est terminé.
-        broadcast(new DuelFinished(
-            duelId:   $id,
-            winnerId: $request->boolean('won') ? $user->id : 0,
-            scores:   [
-                'player'   => $request->input('my_score', 0),
-                'opponent' => $request->input('opponent_score', 0),
-            ],
-        ));
-
-        return response()->json([
-            'ended'       => true,
-            'duels_played'=> $user->duels_played,
-            'duels_won'   => $user->duels_won,
-        ]);
-    }
-
-    public function history(Request $request)
-    {
-        return response()->json(['duels' => []]);
+        return response()->json(['duel' => [
+            'code' => $duel->code, 'variant' => $duel->variant, 'space' => $duel->space, 'status' => $duel->status,
+            'total' => count($duel->question_ids),
+            'starts_in_ms' => $duel->started_ms ? max(0, $duel->started_ms - AnswerService::nowMs()) : null,
+            'result' => $duel->status !== 'finished' ? null : match ($duel->winner_id) {
+                null => 'draw', $me => 'won', default => 'lost',
+            },
+            'players' => $duel->entries()->with('user')->orderBy('id')->get()->map(fn (Entry $e) => $e->toPublic($me)),
+        ]], $status);
     }
 }

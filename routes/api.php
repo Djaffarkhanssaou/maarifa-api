@@ -1,135 +1,108 @@
 <?php
-use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\Api\AuthController;
-use App\Http\Controllers\Api\QuestionController;
-use App\Http\Controllers\Api\GameController;
-use App\Http\Controllers\Api\LeaderboardController;
-use App\Http\Controllers\Api\DuelController;
-use App\Http\Controllers\Api\AcademyController;
-use App\Http\Controllers\Api\ShopController;
-use App\Http\Controllers\Api\UserController;
-use App\Http\Controllers\Api\RewardController;
+
+use App\Http\Controllers\Api\AdminContentController;
 use App\Http\Controllers\Api\AdminController;
-use App\Http\Controllers\Api\CategoryController;
-use App\Http\Controllers\Api\MessageController;
-use App\Http\Controllers\Api\BadgeController;
-use App\Http\Controllers\Api\NotificationController;
-use App\Http\Controllers\Api\TournamentController;
+use App\Http\Controllers\Api\AdminQuestionController;
+use App\Http\Controllers\Api\AdminSettingsController;
+use App\Http\Controllers\Api\AdminUserController;
+use App\Http\Controllers\Api\AuthController;
+use App\Http\Controllers\Api\ChallengeController;
+use App\Http\Controllers\Api\ContentController;
+use App\Http\Controllers\Api\DuelController;
+use App\Http\Controllers\Api\LeaderboardController;
+use App\Http\Controllers\Api\ProfileController;
+use App\Http\Controllers\Api\QuestionController;
+use Illuminate\Support\Facades\Route;
 
-Route::prefix('auth')->group(function () {
-    Route::post('register',[AuthController::class,'register']);
-    Route::post('login',   [AuthController::class,'login']);
-    Route::post('guest',   [AuthController::class,'guest']);
+Route::middleware('throttle:auth')->prefix('auth')->group(function () {
+    Route::post('register', [AuthController::class, 'register']);
+    Route::post('login', [AuthController::class, 'login']);
 });
 
-// Route d'authentification Pusher/Reverb pour les canaux privés.
-// Doit être accessible par les utilisateurs authentifiés Sanctum.
-Route::middleware('auth:sanctum')->post('/broadcasting/auth', function(\Illuminate\Http\Request $request) {
-    return \Illuminate\Support\Facades\Broadcast::auth($request);
-});
+Route::get('questions/bank', [QuestionController::class, 'bank'])->middleware('throttle:api');
+Route::get('content', [ContentController::class, 'index'])->middleware('throttle:api');
+Route::post('reports', [ContentController::class, 'report'])->middleware('throttle:reports');
 
-Route::middleware('auth:sanctum')->group(function () {
-    Route::prefix('auth')->group(function () {
-        Route::post('logout',[AuthController::class,'logout']);
-        Route::get('me',    [AuthController::class,'me']);
+Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
+    Route::post('auth/logout', [AuthController::class, 'logout']);
+    Route::get('me', [AuthController::class, 'me']);
+    Route::delete('me', [AuthController::class, 'destroy']);
+    Route::patch('me', [ProfileController::class, 'update']);
+    Route::get('me/history', [ProfileController::class, 'history']);
+    Route::post('me/reward', [ProfileController::class, 'claimReward']);
+    Route::post('me/avatars', [ProfileController::class, 'buyAvatar']);
+
+    // L'espace du compte est vérifié sur toutes les routes de jeu.
+    Route::middleware('space')->group(function () {
+        Route::post('results', [ProfileController::class, 'saveResult'])->middleware('throttle:results');
+        Route::get('leaderboard', [LeaderboardController::class, 'index']);
+
+        Route::get('daily', [ChallengeController::class, 'daily']);
+        Route::get('tournaments', [ChallengeController::class, 'tournaments']);
+        Route::post('tournaments', [ChallengeController::class, 'createTournament']);
+        Route::post('tournaments/join', [ChallengeController::class, 'joinTournament']);
+        Route::get('challenges/{challenge:code}', [ChallengeController::class, 'show']);
+        Route::post('challenges/{challenge:code}/start', [ChallengeController::class, 'start']);
+        Route::post('challenges/{challenge:code}/answer', [ChallengeController::class, 'answer']);
+
+        Route::post('duels', [DuelController::class, 'create']);
+        Route::post('duels/find', [DuelController::class, 'find']);
+        Route::post('duels/join', [DuelController::class, 'join']);
+        Route::get('duels/{duel:code}', [DuelController::class, 'show']);
+        Route::get('duels/{duel:code}/questions', [DuelController::class, 'questions']);
+        Route::post('duels/{duel:code}/answer', [DuelController::class, 'answer']);
+        Route::post('duels/{duel:code}/leave', [DuelController::class, 'leave']);
     });
-    Route::prefix('user')->group(function () {
-        Route::put('profile',     [UserController::class,'updateProfile']);
-        Route::get('stats',       [UserController::class,'stats']);
-        Route::get('badges',      [UserController::class,'badges']);
-        Route::get('history',     [UserController::class,'history']);
-        Route::get('achievements',[UserController::class,'achievements']);
-    });
-    Route::get('categories',[CategoryController::class,'index']);
-    Route::prefix('badges')->group(function () {
-        Route::get('/',     [BadgeController::class,'index']);
-        Route::get('mine',  [BadgeController::class,'userBadges']);
-        Route::post('check',[BadgeController::class,'checkAndAward']);
-    });
-    Route::prefix('notifications')->group(function () {
-        Route::get('/',            [NotificationController::class,'index']);
-        Route::post('{id}/read',   [NotificationController::class,'markRead']);
-        Route::post('read-all',    [NotificationController::class,'markAllRead']);
-        Route::get('unread-count', [NotificationController::class,'unreadCount']);
-    });
-    Route::prefix('questions')->group(function () {
-        Route::get('/',         [QuestionController::class,'index']);
-        Route::get('daily',     [QuestionController::class,'daily']);
-        Route::get('random',    [QuestionController::class,'random']);
-        Route::get('categories',[QuestionController::class,'categories']);
-        Route::get('{id}',      [QuestionController::class,'show']);
-    });
-    Route::prefix('game')->group(function () {
-        Route::post('save-result',   [GameController::class,'saveResult']);
-        Route::get('daily-progress', [GameController::class,'dailyProgress']);
-        Route::post('complete-daily',[GameController::class,'completeDailyChallenge']);
-    });
-    Route::prefix('leaderboard')->group(function () {
-        Route::get('global',  [LeaderboardController::class,'global']);
-        Route::get('friends', [LeaderboardController::class,'friends']);
-        Route::get('country', [LeaderboardController::class,'country']);
-        Route::get('seasonal',[LeaderboardController::class,'seasonal']);
-    });
-    Route::prefix('duels')->group(function () {
-        Route::post('find',       [DuelController::class,'find']);
-        Route::post('create',     [DuelController::class,'create']);
-        Route::post('join',       [DuelController::class,'join']);
-        Route::post('{id}/answer',[DuelController::class,'submitAnswer']);
-        Route::post('{id}/end',   [DuelController::class,'end']);
-        Route::get('history',     [DuelController::class,'history']);
-    });
-    Route::prefix('tournaments')->group(function () {
-        Route::get('/',                [TournamentController::class,'index']);
-        Route::post('{id}/join',       [TournamentController::class,'join']);
-        Route::get('{id}/leaderboard', [TournamentController::class,'leaderboard']);
-    });
-    Route::prefix('academy')->group(function () {
-        Route::get('courses',               [AcademyController::class,'courses']);
-        Route::get('courses/{id}/lessons',  [AcademyController::class,'lessons']);
-        Route::post('lessons/{id}/complete',[AcademyController::class,'complete']);
-        Route::get('progress',              [AcademyController::class,'progress']);
-    });
-    Route::prefix('shop')->group(function () {
-        Route::get('items',    [ShopController::class,'items']);
-        Route::post('buy',     [ShopController::class,'buy']);
-        Route::get('inventory',[ShopController::class,'inventory']);
-    });
-    Route::prefix('rewards')->group(function () {
-        Route::get('daily',       [RewardController::class,'daily']);
-        Route::post('daily/claim',[RewardController::class,'claimDaily']);
-        Route::post('wheel/spin', [RewardController::class,'spinWheel']);
-        Route::get('seasonal',    [RewardController::class,'seasonal']);
-    });
-    Route::prefix('friends')->group(function () {
-        Route::get('/',      [UserController::class,'friends']);
-        Route::post('add',   [UserController::class,'addFriend']);
-        Route::delete('{id}',[UserController::class,'removeFriend']);
-        Route::get('search', [UserController::class,'searchUsers']);
-        Route::get('online', [UserController::class,'onlineFriends']);
-    });
-    Route::prefix('messages')->group(function () {
-        Route::get('conversations',               [MessageController::class,'conversations']);
-        Route::post('start/{userId}',             [MessageController::class,'startWith']);
-        Route::get('{conversationId}',            [MessageController::class,'show']);
-        Route::post('{conversationId}/send',      [MessageController::class,'send']);
-        Route::post('{conversationId}/duel-invite',[MessageController::class,'sendDuelInvite']);
-    });
-    Route::prefix('admin')->middleware('admin')->group(function () {
-        Route::get('stats',             [AdminController::class,'stats']);
-        Route::get('questions',         [AdminController::class,'listQuestions']);
-        Route::post('questions',        [AdminController::class,'createQuestion']);
-        Route::put('questions/{id}',    [AdminController::class,'updateQuestion']);
-        Route::delete('questions/{id}', [AdminController::class,'deleteQuestion']);
-        Route::get('categories',        [AdminController::class,'listCategories']);
-        Route::post('categories',       [AdminController::class,'createCategory']);
-        Route::put('categories/{id}',   [AdminController::class,'updateCategory']);
-        Route::delete('categories/{id}',[AdminController::class,'deleteCategory']);
-        Route::get('users',             [AdminController::class,'listUsers']);
-        Route::put('users/{id}/role',   [AdminController::class,'updateUserRole']);
-        Route::post('users/{id}/suspend',[AdminController::class,'suspendUser']);
-        Route::post('notifications/broadcast',[AdminController::class,'broadcastNotification']);
-        Route::post('tournaments',      [TournamentController::class,'store']);
-        Route::put('tournaments/{id}',  [TournamentController::class,'update']);
-        Route::delete('tournaments/{id}',[TournamentController::class,'destroy']);
+
+    Route::prefix('admin')->middleware(['admin', 'audit'])->group(function () {
+        Route::get('me', [AdminController::class, 'me']);
+        Route::get('stats', [AdminController::class, 'stats']);
+
+        Route::middleware('admin:questions')->group(function () {
+            Route::get('questions', [AdminQuestionController::class, 'index']);
+            Route::get('questions/export', [AdminQuestionController::class, 'export']);
+            Route::post('questions/import', [AdminQuestionController::class, 'import'])->name('question.import');
+            Route::post('questions', [AdminQuestionController::class, 'store'])->name('question.create');
+            Route::put('questions/{question}', [AdminQuestionController::class, 'update'])->name('question.update');
+            Route::delete('questions/{question}', [AdminQuestionController::class, 'destroy'])->name('question.delete');
+        });
+        Route::middleware('admin:reports')->group(function () {
+            Route::get('reports', [AdminContentController::class, 'reports']);
+            Route::post('reports/{question}/resolve', [AdminContentController::class, 'resolveReports'])->name('report.resolve');
+        });
+        Route::middleware('admin:lessons')->group(function () {
+            Route::get('lessons', [AdminContentController::class, 'lessons']);
+            Route::post('lessons', [AdminContentController::class, 'createLesson'])->name('lesson.create');
+            Route::put('lessons/{lesson}', [AdminContentController::class, 'updateLesson'])->name('lesson.update');
+            Route::delete('lessons/{lesson}', [AdminContentController::class, 'deleteLesson'])->name('lesson.delete');
+        });
+        Route::middleware('admin:announcements')->group(function () {
+            Route::get('announcements', [AdminContentController::class, 'announcements']);
+            Route::post('announcements', [AdminContentController::class, 'createAnnouncement'])->name('announcement.create');
+            Route::put('announcements/{announcement}', [AdminContentController::class, 'updateAnnouncement'])->name('announcement.update');
+            Route::delete('announcements/{announcement}', [AdminContentController::class, 'deleteAnnouncement'])->name('announcement.delete');
+        });
+        Route::middleware('admin:users')->group(function () {
+            Route::get('users', [AdminUserController::class, 'index']);
+            Route::get('users/{user}', [AdminUserController::class, 'show']);
+            Route::post('users/{user}/suspend', [AdminUserController::class, 'suspend'])->name('user.suspend');
+            Route::put('users/{user}/username', [AdminUserController::class, 'rename'])->name('user.rename');
+            Route::post('users/{user}/password', [AdminUserController::class, 'resetPassword'])->name('user.password');
+        });
+        Route::middleware('admin:competitions')->group(function () {
+            Route::get('challenges', [AdminController::class, 'challenges']);
+            Route::post('challenges', [AdminController::class, 'createTournament'])->name('tournament.create');
+            Route::get('challenges/{challenge}', [AdminController::class, 'challenge']);
+            Route::patch('challenges/{challenge}', [AdminController::class, 'renameTournament'])->name('tournament.rename');
+            Route::post('challenges/{challenge}/close', [AdminController::class, 'closeTournament'])->name('tournament.close');
+            Route::get('duels', [AdminController::class, 'duels']);
+        });
+        // Réservé au rôle « admin », seul à posséder tous les droits.
+        Route::middleware('admin:system')->group(function () {
+            Route::put('users/{user}/role', [AdminUserController::class, 'role'])->name('user.role');
+            Route::get('settings', [AdminSettingsController::class, 'show']);
+            Route::put('settings', [AdminSettingsController::class, 'update'])->name('settings.update');
+            Route::get('logs', [AdminSettingsController::class, 'logs']);
+        });
     });
 });

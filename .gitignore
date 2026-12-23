@@ -5,11 +5,9 @@
 /.env.production
 /storage/*.key
 /storage/pail
-/storage/logs/*.log
 /public/storage
 /public/hot
 /bootstrap/cache/*.php
-/database/*.sqlite
 .phpunit.cache
 .phpunit.result.cache
 Homestead.json
@@ -18,3 +16,9 @@ auth.json
 .idea
 .vscode
 *.log
+
+/database/*.sqlite
+/admin/node_modules
+
+# Jeu compile pour le navigateur, regle sur une adresse locale
+/public/jeu

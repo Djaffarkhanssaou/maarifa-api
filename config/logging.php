@@ -26,6 +26,14 @@ return [
             'replace_placeholders' => true,
         ],
 
+        // Sur Render, les erreurs se lisent dans l'onglet Logs.
+        'stderr' => [
+            'driver' => 'monolog',
+            'handler' => StreamHandler::class,
+            'with' => ['stream' => 'php://stderr'],
+            'level' => env('LOG_LEVEL', 'warning'),
+        ],
+
         'null' => [
             'driver' => 'monolog',
             'handler' => NullHandler::class,
