@@ -7,6 +7,7 @@ return [
     'date' => 'Le champ « :attribute » doit être une date.',
     'date_format' => 'Le champ « :attribute » n\'a pas le bon format.',
     'distinct' => 'Le champ « :attribute » contient deux fois la même valeur.',
+    'different' => 'Le champ « :attribute » doit être différent du champ « :other ».',
     'email' => 'Cette adresse e-mail semble incorrecte.',
     'extensions' => 'Ce type de fichier n\'est pas accepté. Types possibles : :values.',
     'file' => 'Le champ « :attribute » doit être un fichier.',
@@ -46,11 +47,12 @@ return [
 
     'custom' => [
         'username' => ['unique' => 'Ce pseudo est déjà pris. Choisis-en un autre.'],
+        'password' => ['different' => 'Choisis un mot de passe différent de l\'actuel.'],
         'email' => ['unique' => 'Cette adresse e-mail a déjà un compte.'],
     ],
 
     'attributes' => [
-        'username' => 'pseudo', 'login' => 'pseudo ou e-mail', 'email' => 'e-mail', 'password' => 'mot de passe',
+        'username' => 'pseudo', 'login' => 'pseudo ou e-mail', 'email' => 'e-mail', 'password' => 'mot de passe', 'current' => 'mot de passe actuel',
         'space' => 'espace', 'avatar' => 'avatar', 'code' => 'code', 'name' => 'nom', 'title' => 'titre',
         'text' => 'texte', 'question' => 'question', 'options' => 'réponses', 'options.*' => 'réponse',
         'answer' => 'réponse', 'category' => 'catégorie', 'level' => 'niveau', 'explanation' => 'explication',

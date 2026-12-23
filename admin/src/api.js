@@ -30,7 +30,7 @@ export async function api(path, { method = 'GET', body, query, file } = {}) {
     session.token = null
     events.dispatchEvent(new Event('expired'))
   }
-  if (response.status === 429) throw new Error('Trop de demandes. Attends une minute et recommence.')
+  if (response.status === 429 && !data.message?.startsWith('Trop')) throw new Error('Trop de demandes. Attends une minute et recommence.')
   const firstError = Object.values(data.errors ?? {})[0]?.[0]
   throw new Error(firstError ?? data.message ?? `Erreur du serveur (${response.status}).`)
 }

@@ -16,7 +16,7 @@ use App\Http\Controllers\Api\QuestionController;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware('throttle:auth')->prefix('auth')->group(function () {
-    Route::post('register', [AuthController::class, 'register']);
+    Route::post('register', [AuthController::class, 'register'])->middleware('throttle:register');
     Route::post('login', [AuthController::class, 'login']);
 });
 
@@ -29,6 +29,7 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
     Route::post('auth/logout', [AuthController::class, 'logout']);
     Route::get('me', [AuthController::class, 'me']);
     Route::delete('me', [AuthController::class, 'destroy']);
+    Route::post('me/password', [AuthController::class, 'changePassword']);
     Route::patch('me', [ProfileController::class, 'update']);
     Route::get('me/history', [ProfileController::class, 'history']);
     Route::post('me/reward', [ProfileController::class, 'claimReward']);

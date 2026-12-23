@@ -18,7 +18,7 @@
 <p>Écris-nous avec le pseudo du compte et nous t'aiderons. Pour un enfant, c'est à un parent d'écrire.</p>
 @include('contact')
 <p><a href="/confidentialite">Politique de confidentialité</a></p>
-<script>
+<script nonce="{{ $nonce }}">
 const form = document.getElementById('form'), message = document.getElementById('message')
 form.addEventListener('submit', async (event) => {
   event.preventDefault()
@@ -32,7 +32,7 @@ form.addEventListener('submit', async (event) => {
       body: JSON.stringify({ login: form.login.value.trim(), password: form.password.value }),
     })
     const data = await reply.json()
-    message.textContent = reply.status === 429 ? 'Trop de tentatives. Réessaie dans une minute.' : data.message
+    message.textContent = reply.status === 429 && !data.message?.startsWith('Trop') ? 'Trop de tentatives. Réessaie dans une minute.' : data.message
     if (reply.ok) form.reset()
   } catch {
     message.textContent = 'Connexion impossible. Réessaie dans un instant.'

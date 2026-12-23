@@ -6,7 +6,7 @@ use App\Models\User;
 use Database\Seeders\QuestionSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Foundation\Testing\TestCase as BaseTestCase;
-use Laravel\Sanctum\Sanctum;
+use Laravel\Sanctum\PersonalAccessToken;
 
 abstract class TestCase extends BaseTestCase
 {
@@ -25,7 +25,8 @@ abstract class TestCase extends BaseTestCase
 
     protected function as(User $user): static
     {
-        Sanctum::actingAs($user);
+        $user->withAccessToken((new PersonalAccessToken)->forceFill(['name' => User::ADMIN_SESSION]));
+        $this->actingAs($user, 'sanctum');
 
         return $this;
     }

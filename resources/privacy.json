@@ -45,6 +45,7 @@
       "points": [
         "Elles sont chiffrées pendant le transport et conservées chez nos hébergeurs, Render pour le serveur et Neon pour la base de données. Leurs machines peuvent se trouver dans un autre pays.",
         "Comme pour tout service sur Internet, ces hébergeurs reçoivent l'adresse IP de l'appareil. Elle sert à faire fonctionner le service et à bloquer les abus.",
+        "La session du jeu est gardée sur le téléphone sous une forme chiffrée. Elle se ferme après six mois sans jouer.",
         "Seule l'équipe d'administration de MAARIFA peut consulter les comptes, pour aider les joueurs et vérifier les signalements."
       ]
     },

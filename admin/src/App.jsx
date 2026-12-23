@@ -1,4 +1,4 @@
-import { BookOpen, CircleHelp, Flag, Gem, History, LayoutDashboard, LogOut, Megaphone, Settings as Gear, Trophy, Users } from 'lucide-react'
+import { BookOpen, CircleHelp, Flag, Gem, History, KeyRound, LayoutDashboard, LogOut, Megaphone, Settings as Gear, Trophy, Users } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, events, session } from './api'
 import { roles } from './labels'
@@ -7,6 +7,7 @@ import Competitions from './pages/Competitions'
 import Dashboard from './pages/Dashboard'
 import Lessons from './pages/Lessons'
 import Login from './pages/Login'
+import Password from './pages/Password'
 import Players from './pages/Players'
 import Logs from './pages/Logs'
 import Questions from './pages/Questions'
@@ -36,6 +37,7 @@ export default function App() {
   const [ready, setReady] = useState(!session.token)
   const [message, setMessage] = useState('')
   const [page, setPage] = useState(readHash)
+  const [changing, setChanging] = useState(false)
 
   const enter = ({ user: me, permissions }) => setUser({ ...me, may: (right) => !right || permissions.includes('*') || permissions.includes(right) })
 
@@ -73,12 +75,14 @@ export default function App() {
             ))}
           </nav>
           <p className="who">{user.username}<small>{roles[user.role]}</small></p>
+          <button type="button" onClick={() => setChanging(true)}><KeyRound /><span>Mon mot de passe</span></button>
           <button type="button" onClick={logout}><LogOut /><span>Se déconnecter</span></button>
         </aside>
         <main>
           <h1>{title}</h1>
           <Page key={location.hash} me={user} params={page.params} />
         </main>
+        {changing && <Password onClose={() => setChanging(false)} />}
       </div>
     </ToastProvider>
   )

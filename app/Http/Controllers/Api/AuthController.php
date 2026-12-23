@@ -3,21 +3,27 @@
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
+use App\Models\AuditLog;
 use App\Models\User;
+use App\Services\Guard;
 use App\Services\NameFilter;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Hash;
 use Illuminate\Validation\Rule;
+use Laravel\Sanctum\PersonalAccessToken;
 
 class AuthController extends Controller
 {
+    private const APP_DAYS = 180;
+
+    private const ADMIN_HOURS = 12;
+
     public function register(Request $request): JsonResponse
     {
         $data = $request->validate([
             'username' => ['required', 'string', 'min:3', 'max:20', 'regex:/^[\pL\pN_.-]+$/u', 'unique:users,username', NameFilter::rule()],
             'email' => ['nullable', 'email', 'max:255', 'unique:users,email'],
-            'password' => ['required', 'string', 'min:6', 'max:72'],
+            'password' => Guard::passwordRules((string) $request->input('username')),
             'space' => ['required', Rule::in(config('maarifa.spaces'))],
         ]);
 
@@ -31,9 +37,9 @@ class AuthController extends Controller
 
     public function login(Request $request): JsonResponse
     {
-        $data = $request->validate(['login' => 'required|string', 'password' => 'required|string']);
+        $data = $request->validate(['login' => 'required|string|max:255', 'password' => 'required|string|max:255', 'admin' => 'boolean']);
 
-        $user = $this->find($data);
+        $user = $this->find($request, $data);
         if (! $user) {
             return response()->json(['message' => 'Pseudo ou mot de passe incorrect.'], 401);
         }
@@ -41,7 +47,25 @@ class AuthController extends Controller
             return response()->json(['message' => 'Ce compte est suspendu.'], 403);
         }
 
-        return $this->withToken($user);
+        return $this->withToken($user, admin: ($data['admin'] ?? false) && $user->isStaff());
+    }
+
+    /** Le nouveau mot de passe ferme aussi les sessions ouvertes sur les autres appareils. */
+    public function changePassword(Request $request): JsonResponse
+    {
+        $user = $request->user();
+        $data = $request->validate([
+            'current' => 'required|string|max:255',
+            'password' => [...Guard::passwordRules($user->username, $user->isStaff()), 'different:current'],
+        ]);
+        if (! Guard::check($request, $user, $data['current'], $user->username)) {
+            return response()->json(['message' => 'Le mot de passe actuel est incorrect.'], 422);
+        }
+        $user->update(['password' => $data['password']]);
+        $user->tokens()->when($user->currentAccessToken()->id ?? null, fn ($q, $id) => $q->whereKeyNot($id))->delete();
+        $this->audit($user, 'account.password');
+
+        return response()->json(['message' => 'Mot de passe changé. Les autres appareils sont déconnectés.']);
     }
 
     public function logout(Request $request): JsonResponse
@@ -53,14 +77,20 @@ class AuthController extends Controller
 
     public function me(Request $request): JsonResponse
     {
+        // La session d'un téléphone se prolonge tant que le jeu est utilisé.
+        $token = $request->user()->currentAccessToken();
+        if ($token instanceof PersonalAccessToken && $token->name === User::APP_SESSION) {
+            $token->forceFill(['expires_at' => now()->addDays(self::APP_DAYS)])->save();
+        }
+
         return response()->json(['user' => $request->user()->toProfile()]);
     }
 
     public function destroy(Request $request): JsonResponse
     {
-        $request->validate(['password' => 'required|string']);
+        $request->validate(['password' => 'required|string|max:255']);
         $user = $request->user();
-        if (! Hash::check($request->password, $user->password)) {
+        if (! Guard::check($request, $user, $request->password, $user->username)) {
             return response()->json(['message' => 'Mot de passe incorrect.'], 422);
         }
 
@@ -70,16 +100,16 @@ class AuthController extends Controller
     /** Suppression depuis la page web, sans l'application et même si le compte est suspendu. */
     public function destroyFromWeb(Request $request): JsonResponse
     {
-        $user = $this->find($request->validate(['login' => 'required|string', 'password' => 'required|string']));
+        $user = $this->find($request, $request->validate(['login' => 'required|string|max:255', 'password' => 'required|string|max:255']));
 
         return $user ? $this->erase($user) : response()->json(['message' => 'Pseudo ou mot de passe incorrect.'], 401);
     }
 
-    private function find(array $data): ?User
+    private function find(Request $request, array $data): ?User
     {
         $user = User::where(str_contains($data['login'], '@') ? 'email' : 'username', $data['login'])->first();
 
-        return $user && Hash::check($data['password'], $user->password) ? $user : null;
+        return Guard::check($request, $user, $data['password'], $data['login']) ? $user : null;
     }
 
     private function erase(User $user): JsonResponse
@@ -91,10 +121,26 @@ class AuthController extends Controller
         return response()->json(['message' => 'Compte supprimé.']);
     }
 
-    private function withToken(User $user, int $status = 200): JsonResponse
+    private function withToken(User $user, int $status = 200, bool $admin = false): JsonResponse
     {
+        $user->tokens()->where('expires_at', '<', now())->delete();
+        $token = $admin
+            ? $user->createToken(User::ADMIN_SESSION, expiresAt: now()->addHours(self::ADMIN_HOURS))
+            : $user->createToken(User::APP_SESSION, expiresAt: now()->addDays(self::APP_DAYS));
+        if ($admin) {
+            $this->audit($user, 'account.login');
+        }
+
         return response()->json([
-            'token' => $user->createToken('maarifa-app')->plainTextToken, 'user' => $user->toProfile(),
+            'token' => $token->plainTextToken, 'user' => $user->toProfile(),
         ], $status);
+    }
+
+    /** Les connexions et changements de mot de passe de l'équipe apparaissent dans le journal. */
+    private function audit(User $user, string $action): void
+    {
+        if ($user->isStaff()) {
+            AuditLog::create(['user_id' => $user->id, 'username' => $user->username, 'action' => $action, 'target' => $user->username]);
+        }
     }
 }

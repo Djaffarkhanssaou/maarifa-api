@@ -14,7 +14,10 @@ COPY . .
 RUN mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
     && rm -f bootstrap/cache/*.php \
     && composer dump-autoload --optimize --no-dev \
-    && chmod -R 775 storage bootstrap/cache
+    && chown -R www-data:www-data storage bootstrap/cache
+
+# Le serveur ne peut modifier que ses fichiers temporaires.
+USER www-data
 
 ENV APP_ENV=production APP_DEBUG=false LOG_CHANNEL=stderr CACHE_STORE=file SESSION_DRIVER=file QUEUE_CONNECTION=sync \
     PHP_CLI_SERVER_WORKERS=4 PORT=10000

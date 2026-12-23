@@ -3,13 +3,13 @@ import { Listing, Select, useApi, useFilters } from '../ui'
 
 const actions = {
   'question.create': 'Question ajoutée', 'question.update': 'Question modifiée', 'question.delete': 'Question supprimée', 'question.import': 'Questions importées',
-  'report.resolve': 'Signalement classé',
+  'report.resolve': 'Signalement classé', 'account.login': "Connexion à l'administration", 'account.password': 'Mot de passe personnel changé',
   'lesson.create': 'Leçon ajoutée', 'lesson.update': 'Leçon modifiée', 'lesson.delete': 'Leçon supprimée',
   'announcement.create': 'Annonce ajoutée', 'announcement.update': 'Annonce modifiée', 'announcement.delete': 'Annonce supprimée',
   'user.report': 'Signalement de joueur classé', 'user.suspend': 'Suspension changée', 'user.rename': 'Joueur renommé', 'user.password': 'Mot de passe remplacé', 'user.role': 'Rôle changé',
   'tournament.create': 'Tournoi créé', 'tournament.rename': 'Tournoi renommé', 'tournament.close': 'Tournoi terminé', 'settings.update': 'Réglages modifiés',
 }
-const types = { question: 'Questions', report: 'Signalements', lesson: 'Leçons', announcement: 'Annonces', user: 'Joueurs', tournament: 'Tournois', settings: 'Réglages' }
+const types = { account: 'Connexions', question: 'Questions', report: 'Signalements', lesson: 'Leçons', announcement: 'Annonces', user: 'Joueurs', tournament: 'Tournois', settings: 'Réglages' }
 const fields = {
   contact_email: 'E-mail de contact', text: 'Question', options: 'Réponses', correct_index: 'Bonne réponse', hints: 'Indices', explanation: 'Explication', category: 'Thème', difficulty: 'Niveau', kind: 'Type',
   space: 'Espace', is_active: 'Active', theme: 'Thème', title: 'Titre', body: 'Texte', points: 'À retenir', ends_on: 'Dernier jour', suspended: 'Suspendu', username: 'Pseudo', role: 'Rôle',

@@ -199,3 +199,21 @@ test('un joueur signalé est affiché avec le motif puis classé', async () => {
   await user.click(screen.getByRole('button', { name: 'Classer le signalement' }))
   await screen.findByText('Signalement classé.')
 })
+
+test('chacun change son propre mot de passe', async () => {
+  routes['POST /api/me/password'] = [200, { message: 'Mot de passe changé.' }]
+  const user = userEvent.setup()
+  await login(user)
+  expect(calls[0].body.admin).toBe(true)
+  await user.click(await screen.findByRole('button', { name: 'Mon mot de passe' }))
+  await user.type(screen.getByLabelText('Mot de passe actuel'), 'ancien-secret')
+  await user.type(screen.getByLabelText(/Nouveau mot de passe/), 'baobab-bleu-du-lac')
+  await user.type(screen.getByLabelText('Encore une fois'), 'autre-chose-du-lac')
+  await user.click(screen.getByRole('button', { name: 'Changer' }))
+  expect((await screen.findByRole('alert')).textContent).toMatch('différents')
+  await user.clear(screen.getByLabelText('Encore une fois'))
+  await user.type(screen.getByLabelText('Encore une fois'), 'baobab-bleu-du-lac')
+  await user.click(screen.getByRole('button', { name: 'Changer' }))
+  expect(await screen.findByText('Mot de passe changé.')).toBeTruthy()
+  expect(calls.at(-1).body).toEqual({ current: 'ancien-secret', password: 'baobab-bleu-du-lac' })
+})

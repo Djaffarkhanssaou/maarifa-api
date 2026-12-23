@@ -12,7 +12,7 @@ export default function Login({ message, onLogin }) {
     setBusy(true)
     setError('')
     try {
-      const { token } = await api('auth/login', { method: 'POST', body: form })
+      const { token } = await api('auth/login', { method: 'POST', body: { ...form, admin: true } })
       session.token = token
       onLogin(await api('admin/me'))
     } catch (e) {
