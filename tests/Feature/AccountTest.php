@@ -126,4 +126,20 @@ class AccountTest extends TestCase
         $this->patchJson('/api/me', ['space' => 'expert'])->assertOk();
         $this->assertSame('kids', $kid->refresh()->space);
     }
+
+    public function test_error_messages_are_written_in_french(): void
+    {
+        $account = ['username' => 'Zainab', 'password' => 'secret12', 'space' => 'kids'];
+        $this->postJson('/api/auth/register', $account)->assertSuccessful();
+        $this->postJson('/api/auth/register', $account)->assertStatus(422)
+            ->assertJsonPath('message', 'Ce pseudo est déjà pris. Choisis-en un autre.');
+
+        // Chaque règle utilisée dans l'API a sa traduction.
+        $code = implode('', array_map('file_get_contents', [...glob(app_path('Http/Controllers/Api/*.php')), ...glob(app_path('Services/*.php'))]));
+        foreach (['array', 'boolean', 'date', 'date_format', 'distinct', 'email', 'extensions', 'file', 'in', 'integer', 'list', 'lte', 'max', 'min', 'numeric', 'regex', 'required', 'size', 'string', 'unique', 'gt', 'gte', 'same', 'different', 'confirmed', 'exists', 'digits', 'between', 'url'] as $rule) {
+            if (preg_match("/['|]{$rule}['|:]/", $code)) {
+                $this->assertTrue(trans()->has("validation.$rule"), "Traduction manquante : $rule");
+            }
+        }
+    }
 }
