@@ -164,8 +164,8 @@ class AdminToolsTest extends TestCase
         $bad = $this->player('merdeux', 'kids');
         $this->as($bad)->postJson('/api/tournaments', ['name' => 'Coupe de merde', 'space' => 'kids', 'days' => 1])->assertUnprocessable();
         $this->as($this->staff('moderator'))->getJson('/api/admin/users?status=flagged')->assertJsonPath('total', 1)->assertJsonPath('users.0.flagged', true);
-        $this->putJson("/api/admin/users/$bad->id/username", ['username' => 'Monique'])->assertUnprocessable();
-        $this->putJson("/api/admin/users/$bad->id/username", ['username' => 'Karim'])->assertOk()->assertJsonPath('user.username', 'Karim');
+        $this->patchJson("/api/admin/users/$bad->id", ['username' => 'Monique'])->assertUnprocessable();
+        $this->patchJson("/api/admin/users/$bad->id", ['username' => 'Karim'])->assertOk()->assertJsonPath('user.username', 'Karim');
     }
 
     public function test_each_role_only_does_its_job(): void

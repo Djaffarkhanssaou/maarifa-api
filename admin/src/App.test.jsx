@@ -217,3 +217,52 @@ test('chacun change son propre mot de passe', async () => {
   expect(await screen.findByText('Mot de passe changé.')).toBeTruthy()
   expect(calls.at(-1).body).toEqual({ current: 'ancien-secret', password: 'baobab-bleu-du-lac' })
 })
+
+test("un administrateur ajoute un rédacteur et voit l'équipe", async () => {
+  const member = (id, username, role, more) => ({ id, username, role, email: null, suspended: false, connected: false, last_login: null, ...more })
+  routes['GET /api/admin/team'] = [200, { team: [member(1, 'chef', 'admin', { connected: true }), member(2, 'ali', 'moderator')], total: 2, page: 1, pages: 1 }]
+  routes['POST /api/admin/team'] = [201, { username: 'zara', role: 'editor', password: 'Provisoire1234' }]
+  const user = userEvent.setup()
+  await login(user)
+  await user.click(await screen.findByRole('link', { name: 'Équipe' }))
+  expect(within((await screen.findByText('ali')).closest('tr')).getByText('Jamais')).toBeTruthy()
+  expect(screen.getByText('Connecté')).toBeTruthy()
+  await user.click(screen.getByRole('button', { name: 'Ajouter une personne' }))
+  await user.type(screen.getByLabelText('Pseudo de connexion'), 'zara')
+  await user.click(screen.getByRole('button', { name: 'En proposer un' }))
+  expect(screen.getByLabelText(/Mot de passe \(12/).value).toMatch(/^\w{14}$/)
+  await user.clear(screen.getByLabelText(/Mot de passe \(12/))
+  await user.type(screen.getByLabelText(/Mot de passe \(12/), 'Provisoire1234')
+  await user.click(screen.getByRole('radio', { name: /Rédacteur/ }))
+  await user.click(screen.getByRole('button', { name: 'Créer le compte' }))
+  expect(await screen.findByText('Provisoire1234')).toBeTruthy()
+  expect(calls.find((c) => c.method === 'POST' && c.url === '/api/admin/team').body).toEqual({ username: 'zara', email: null, password: 'Provisoire1234', role: 'editor' })
+})
+
+test("un compte se corrige, reçoit un mot de passe et se supprime", async () => {
+  const player = { id: 4, username: 'madi', space: 'expert', role: 'user', email: 'm@exemple.org', level: 1, xp: 0, coins: 0, victories: 0, duels: 0, correct_answers: 0, questions_answered: 0, max_streak: 0, badges: [], online_play: true, suspended: false }
+  routes['GET /api/admin/users'] = [200, { users: [player], total: 1, page: 1, pages: 1 }]
+  routes['GET /api/admin/users/4'] = [200, { user: player, history: [] }]
+  routes['PATCH /api/admin/users/4'] = [200, { user: player }]
+  routes['POST /api/admin/users/4/password'] = [200, { password: 'baobab-bleu' }]
+  routes['DELETE /api/admin/users/4'] = [200, {}]
+  const user = userEvent.setup()
+  await login(user)
+  await user.click(await screen.findByRole('link', { name: 'Joueurs' }))
+  await user.click(await screen.findByRole('button', { name: 'Voir madi' }))
+  await user.click(await screen.findByRole('button', { name: 'Modifier' }))
+  const form = within(screen.getByRole('dialog', { name: 'Modifier madi' }))
+  await user.selectOptions(form.getByLabelText('Espace'), 'kids')
+  expect(form.queryByLabelText(/E-mail/)).toBeNull()
+  await user.click(form.getByRole('checkbox'))
+  await user.click(form.getByRole('button', { name: 'Enregistrer' }))
+  await waitFor(() => expect(calls.find((c) => c.method === 'PATCH').body).toMatchObject({ username: 'madi', space: 'kids', online_play: false }))
+  await user.click(await screen.findByRole('button', { name: 'Nouveau mot de passe' }))
+  await user.type(screen.getByLabelText(/Mot de passe \(8/), 'baobab-bleu')
+  await user.click(screen.getByRole('button', { name: 'Enregistrer' }))
+  expect(await screen.findByText('baobab-bleu')).toBeTruthy()
+  await user.click(screen.getByRole('button', { name: 'Supprimer' }))
+  await user.click(screen.getByRole('button', { name: 'Supprimer le compte' }))
+  await waitFor(() => expect(calls.some((c) => c.method === 'DELETE')).toBe(true))
+  await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
+})

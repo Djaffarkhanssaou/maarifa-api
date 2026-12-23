@@ -189,3 +189,17 @@ export function Search({ label, onSearch }) {
     </label>
   )
 }
+
+/** Mot de passe que l'administrateur choisit pour quelqu'un d'autre : visible, avec une proposition solide. */
+export function NewPassword({ value, onChange, min }) {
+  const suggest = () => {
+    const letters = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789'
+    onChange(Array.from(crypto.getRandomValues(new Uint32Array(14)), (n) => letters[n % letters.length]).join(''))
+  }
+  return (
+    <div className="inline">
+      <label className="field grow"><span>Mot de passe ({min} caractères ou plus)</span><input value={value} onChange={(e) => onChange(e.target.value)} required minLength={min} maxLength={72} autoComplete="off" autoCapitalize="none" spellCheck="false" /></label>
+      <button type="button" className="ghost" onClick={suggest}>En proposer un</button>
+    </div>
+  )
+}

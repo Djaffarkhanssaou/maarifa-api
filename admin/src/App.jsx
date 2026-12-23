@@ -1,4 +1,4 @@
-import { BookOpen, CircleHelp, Flag, Gem, History, KeyRound, LayoutDashboard, LogOut, Megaphone, Settings as Gear, Trophy, Users } from 'lucide-react'
+import { BookOpen, CircleHelp, Flag, Gem, History, KeyRound, LayoutDashboard, LogOut, Megaphone, Settings as Gear, ShieldCheck, Trophy, Users } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, events, session } from './api'
 import { roles } from './labels'
@@ -13,6 +13,7 @@ import Logs from './pages/Logs'
 import Questions from './pages/Questions'
 import Reports from './pages/Reports'
 import Settings from './pages/Settings'
+import Team from './pages/Team'
 import { ToastProvider } from './ui'
 
 // Titre, icône, page, droit nécessaire.
@@ -24,6 +25,7 @@ const pages = {
   joueurs: ['Joueurs', Users, Players, 'users'],
   competitions: ['Compétitions', Trophy, Competitions, 'competitions'],
   annonces: ['Annonces', Megaphone, Announcements, 'announcements'],
+  equipe: ['Équipe', ShieldCheck, Team, 'system'],
   reglages: ['Réglages', Gear, Settings, 'system'],
   journal: ['Journal', History, Logs, 'system'],
 }

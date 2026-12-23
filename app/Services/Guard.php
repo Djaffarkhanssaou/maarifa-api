@@ -7,6 +7,7 @@ use Closure;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\RateLimiter;
+use Illuminate\Support\Str;
 
 /** Protection des comptes : mots de passe et tentatives de connexion. */
 class Guard
@@ -37,6 +38,12 @@ class Guard
                 $fail('Ce mot de passe est trop facile à deviner. Choisis-en un autre.');
             }
         }];
+    }
+
+    /** Mot de passe provisoire, donné par un administrateur. */
+    public static function temporaryPassword(bool $staff = false): string
+    {
+        return Str::password($staff ? 14 : 10, symbols: false);
     }
 
     /** Vérifie un mot de passe. Après cinq erreurs, ce compte est bloqué quinze minutes pour cette adresse. */

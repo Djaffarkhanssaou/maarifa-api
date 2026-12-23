@@ -6,10 +6,10 @@ use App\Http\Controllers\Controller;
 use App\Models\GameResult;
 use App\Models\PlayerReport;
 use App\Models\User;
+use App\Services\Guard;
 use App\Services\NameFilter;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 
 class AdminUserController extends Controller
@@ -63,22 +63,41 @@ class AdminUserController extends Controller
     public function resetPassword(Request $request, User $user): JsonResponse
     {
         $this->refuseSelf($request, $user);
-        $password = Str::password(10, symbols: false);
+        $data = $request->validate(['password' => ['nullable', ...array_slice(Guard::passwordRules($user->username, $user->isStaff()), 1)]]);
+        $password = $data['password'] ?? Guard::temporaryPassword($user->isStaff());
         $user->update(['password' => $password]);
         $user->tokens()->delete();
 
         return response()->json(['password' => $password]);
     }
 
-    public function rename(Request $request, User $user): JsonResponse
+    /** Corrections demandées par un joueur ou un parent. */
+    public function update(Request $request, User $user): JsonResponse
     {
         $this->refuseSelf($request, $user);
-        $data = $request->validate(['username' => [
-            'required', 'string', 'min:3', 'max:20', 'regex:/^[\pL\pN_.-]+$/u', Rule::unique('users')->ignore($user), NameFilter::rule(),
-        ]], ['username.unique' => 'Ce pseudo est déjà pris.', 'username.regex' => 'Le pseudo contient un caractère interdit.']);
-        $user->update($data + ['name' => $data['username']]);
+        $data = $request->validate([
+            'username' => ['sometimes', 'required', 'string', 'min:3', 'max:20', 'regex:/^[\pL\pN_.-]+$/u', Rule::unique('users')->ignore($user),
+                ...($user->isStaff() ? [] : [NameFilter::rule()])],
+            'email' => ['sometimes', 'nullable', 'email', 'max:255', Rule::unique('users')->ignore($user)],
+            'space' => ['sometimes', 'required', Rule::in(config('maarifa.spaces'))],
+            'online_play' => 'sometimes|required|boolean',
+        ], ['username.unique' => 'Ce pseudo est déjà pris.', 'username.regex' => 'Le pseudo contient un caractère interdit.']);
+        if (($data['space'] ?? $user->space) !== 'expert') {
+            $data['email'] = null; // aucune adresse n'est conservée pour un enfant ou un adolescent
+        }
+        $user->update($data + (isset($data['username']) ? ['name' => $data['username']] : []));
 
         return response()->json(['user' => $this->present($user)]);
+    }
+
+    /** Suppression définitive, par exemple à la demande d'un parent. */
+    public function destroy(Request $request, User $user): JsonResponse
+    {
+        $this->refuseSelf($request, $user);
+        $user->tokens()->delete();
+        $user->delete();
+
+        return response()->json(['message' => 'Compte supprimé.']);
     }
 
     public function resolveReports(User $user): JsonResponse

@@ -4,6 +4,7 @@ use App\Http\Controllers\Api\AdminContentController;
 use App\Http\Controllers\Api\AdminController;
 use App\Http\Controllers\Api\AdminQuestionController;
 use App\Http\Controllers\Api\AdminSettingsController;
+use App\Http\Controllers\Api\AdminTeamController;
 use App\Http\Controllers\Api\AdminUserController;
 use App\Http\Controllers\Api\AuthController;
 use App\Http\Controllers\Api\ChallengeController;
@@ -94,7 +95,7 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
             Route::get('users/{user}', [AdminUserController::class, 'show']);
             Route::post('users/{user}/suspend', [AdminUserController::class, 'suspend'])->name('user.suspend');
             Route::post('users/{user}/reports/resolve', [AdminUserController::class, 'resolveReports'])->name('user.report');
-            Route::put('users/{user}/username', [AdminUserController::class, 'rename'])->name('user.rename');
+            Route::patch('users/{user}', [AdminUserController::class, 'update'])->name('user.update');
             Route::post('users/{user}/password', [AdminUserController::class, 'resetPassword'])->name('user.password');
         });
         Route::middleware('admin:competitions')->group(function () {
@@ -107,6 +108,9 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
         });
         // Réservé au rôle « admin », seul à posséder tous les droits.
         Route::middleware('admin:system')->group(function () {
+            Route::get('team', [AdminTeamController::class, 'index']);
+            Route::post('team', [AdminTeamController::class, 'store'])->name('user.create');
+            Route::delete('users/{user}', [AdminUserController::class, 'destroy'])->name('user.delete');
             Route::put('users/{user}/role', [AdminUserController::class, 'role'])->name('user.role');
             Route::get('settings', [AdminSettingsController::class, 'show']);
             Route::put('settings', [AdminSettingsController::class, 'update'])->name('settings.update');

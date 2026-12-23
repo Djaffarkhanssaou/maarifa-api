@@ -82,7 +82,7 @@ export default function Settings() {
       </section>
       <div className="savebar">
         <button disabled={busy}>{busy ? 'Enregistrement…' : 'Enregistrer les réglages'}</button>
-        <button type="button" className="ghost" onClick={() => setForm(toForm(data.defaults))}>Remettre les valeurs d'origine</button>
+        <button type="button" className="ghost" onClick={() => setForm({ ...toForm(data.defaults), contact_email: form.contact_email })}>Remettre les valeurs d'origine</button>
         {problem && <p role="alert" className="error">{problem}</p>}
       </div>
     </form>

@@ -33,6 +33,7 @@ export default function Login({ message, onLogin }) {
         <label className="field"><span>Pseudo ou e-mail</span><input name="login" autoComplete="username" required autoFocus /></label>
         <label className="field"><span>Mot de passe</span><input name="password" type="password" autoComplete="current-password" required /></label>
         {error && <p role="alert" className="error">{error}</p>}
+        <small>Mot de passe oublié ? Demande à un administrateur de t'en donner un nouveau.</small>
         <button disabled={busy}>{busy ? 'Connexion…' : 'Se connecter'}</button>
       </form>
     </div>

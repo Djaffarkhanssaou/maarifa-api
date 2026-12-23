@@ -2,6 +2,8 @@
 
 Comptes, progression, classements, défi du jour, tournois et duels à distance pour l'application Flutter.
 
+**Jouer sur Android :** [télécharger l'application](https://github.com/Djaffarkhanssaou/maarifa-api/tree/telechargement).
+
 ## Démarrer
 
 Prérequis : PHP 8.2 ou plus (extensions `pdo_sqlite`, `mbstring`, `openssl`, `fileinfo`, `zip`) et Composer.

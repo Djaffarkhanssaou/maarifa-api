@@ -6,12 +6,12 @@ const actions = {
   'report.resolve': 'Signalement classé', 'account.login': "Connexion à l'administration", 'account.password': 'Mot de passe personnel changé',
   'lesson.create': 'Leçon ajoutée', 'lesson.update': 'Leçon modifiée', 'lesson.delete': 'Leçon supprimée',
   'announcement.create': 'Annonce ajoutée', 'announcement.update': 'Annonce modifiée', 'announcement.delete': 'Annonce supprimée',
-  'user.report': 'Signalement de joueur classé', 'user.suspend': 'Suspension changée', 'user.rename': 'Joueur renommé', 'user.password': 'Mot de passe remplacé', 'user.role': 'Rôle changé',
+  'user.create': "Compte ajouté à l'équipe", 'user.report': 'Signalement de joueur classé', 'user.suspend': 'Suspension changée', 'user.rename': 'Joueur renommé', 'user.update': 'Compte corrigé', 'user.delete': 'Compte supprimé', 'user.password': 'Mot de passe remplacé', 'user.role': 'Rôle changé',
   'tournament.create': 'Tournoi créé', 'tournament.rename': 'Tournoi renommé', 'tournament.close': 'Tournoi terminé', 'settings.update': 'Réglages modifiés',
 }
 const types = { account: 'Connexions', question: 'Questions', report: 'Signalements', lesson: 'Leçons', announcement: 'Annonces', user: 'Joueurs', tournament: 'Tournois', settings: 'Réglages' }
 const fields = {
-  contact_email: 'E-mail de contact', text: 'Question', options: 'Réponses', correct_index: 'Bonne réponse', hints: 'Indices', explanation: 'Explication', category: 'Thème', difficulty: 'Niveau', kind: 'Type',
+  online_play: 'Jeu avec les autres',   contact_email: 'E-mail de contact', text: 'Question', options: 'Réponses', correct_index: 'Bonne réponse', hints: 'Indices', explanation: 'Explication', category: 'Thème', difficulty: 'Niveau', kind: 'Type',
   space: 'Espace', is_active: 'Active', theme: 'Thème', title: 'Titre', body: 'Texte', points: 'À retenir', ends_on: 'Dernier jour', suspended: 'Suspendu', username: 'Pseudo', role: 'Rôle',
   ends_at: 'Fin', name: 'Nom', disabled_games: 'Jeux en pause', seconds: 'Temps en solo', seconds_per_question: 'Temps en ligne', xp_per_correct: 'XP par réponse',
   xp_perfect_bonus: 'Bonus sans faute', coins_per_correct: 'Pièces par réponse', duel_win_xp: 'XP duel gagné', duel_win_coins: 'Pièces duel gagné', shop: 'Prix des avatars', banned_words: 'Mots interdits',
@@ -20,7 +20,7 @@ const names = { category: categories, difficulty: levels, kind: kinds, space: sp
 
 function show(field, value) {
   if (value == null || value === '') return 'vide'
-  if (field === 'is_active' || field === 'suspended') return Number(value) ? 'oui' : 'non'
+  if (field === 'is_active' || field === 'suspended' || field === 'online_play') return Number(value) ? 'oui' : 'non'
   if (field === 'correct_index') return `n° ${Number(value) + 1}`
   if (names[field]) return names[field][value] ?? value
   let data = value

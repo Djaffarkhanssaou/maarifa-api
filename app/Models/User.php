@@ -9,12 +9,12 @@ class User extends Authenticatable
 {
     use HasApiTokens;
 
-    // Le rôle, les pièces et l'XP ne sont jamais assignables en masse.
     /** La session du jeu ne donne pas accès à l'administration. */
     public const APP_SESSION = 'maarifa-app';
 
     public const ADMIN_SESSION = 'maarifa-admin';
 
+    // Le rôle, les pièces et l'XP ne sont jamais assignables en masse.
     protected $fillable = ['name', 'username', 'email', 'password', 'avatar_url', 'space', 'country', 'online_play'];
 
     protected $hidden = ['password', 'remember_token'];

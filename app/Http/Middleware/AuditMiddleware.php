@@ -21,7 +21,7 @@ class AuditMiddleware
 
         if ($response->isSuccessful() && ! $request->attributes->get('audit.skip')) {
             $changes = $request->attributes->get('audit.changes')
-                ?? collect($model?->getChanges())->except(['updated_at', 'password'])
+                ?? collect($model?->getChanges())->except(['updated_at', 'password', 'email', 'name'])
                     ->map(fn ($after, $field) => [$before[$field] ?? null, $after])->all();
             AuditLog::create([
                 'user_id' => $request->user()->id, 'username' => $request->user()->username,
