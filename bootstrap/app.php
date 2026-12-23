@@ -3,6 +3,7 @@
 use App\Http\Middleware\AdminMiddleware;
 use App\Http\Middleware\ApplySettings;
 use App\Http\Middleware\AuditMiddleware;
+use App\Http\Middleware\OnlinePlayMiddleware;
 use App\Http\Middleware\SpaceMiddleware;
 use Illuminate\Auth\AuthenticationException;
 use Illuminate\Foundation\Application;
@@ -30,6 +31,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->alias([
             'admin' => AdminMiddleware::class,
             'audit' => AuditMiddleware::class,
+            'online' => OnlinePlayMiddleware::class,
             'space' => SpaceMiddleware::class,
         ]);
     })

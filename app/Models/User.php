@@ -10,7 +10,7 @@ class User extends Authenticatable
     use HasApiTokens;
 
     // Le rôle, les pièces et l'XP ne sont jamais assignables en masse.
-    protected $fillable = ['name', 'username', 'email', 'password', 'avatar_url', 'space', 'country'];
+    protected $fillable = ['name', 'username', 'email', 'password', 'avatar_url', 'space', 'country', 'online_play'];
 
     protected $hidden = ['password', 'remember_token'];
 
@@ -18,7 +18,7 @@ class User extends Authenticatable
     {
         return [
             'password' => 'hashed', 'badges' => 'array', 'inventory' => 'array',
-            'suspended' => 'boolean', 'last_streak_date' => 'date:Y-m-d',
+            'suspended' => 'boolean', 'online_play' => 'boolean', 'last_streak_date' => 'date:Y-m-d',
         ];
     }
 
@@ -37,8 +37,14 @@ class User extends Authenticatable
             'max_serie' => $this->max_serie, 'questions_answered' => $this->questions_answered,
             'correct_answers' => $this->correct_answers, 'streak' => $this->current_streak,
             'max_streak' => $this->max_streak, 'millions' => $this->millions,
-            'badges' => $this->badges ?? [], 'inventory' => $this->inventory ?? [],
+            'badges' => $this->badges ?? [], 'inventory' => $this->inventory ?? [], 'online_play' => $this->online_play,
         ];
+    }
+
+    /** Joueurs que ce compte a signalés : il ne les voit plus. */
+    public function hiddenPlayers(): array
+    {
+        return PlayerReport::where('reporter_id', $this->id)->pluck('player_id')->all();
     }
 
     public function isStaff(): bool

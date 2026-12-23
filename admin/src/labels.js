@@ -14,7 +14,7 @@ export const categories = {
 }
 
 export const games = {
-  millionaire: 'Qui veut devenir millionnaire', daily: 'Défi du jour', mystery_word: 'Mot mystère', true_false: 'Vrai ou faux',
+  millionaire: 'En route vers le million', daily: 'Défi du jour', mystery_word: 'Mot mystère', true_false: 'Vrai ou faux',
   world_culture: 'Culture du monde', champion: 'Champion des connaissances', riddles: 'Énigmes', world_tour: 'Le tour du monde',
   who_am_i: 'Qui suis-je ?', memory: 'Mémoire magique', math: 'Le génie des maths', music: 'Devine la musique',
   wheel: 'La roue', family: 'Mode famille', duel: 'Duel MAARIFA', brain_duel: 'Duel des cerveaux', tournament: 'Tournoi',
@@ -33,6 +33,8 @@ export const roleHelp = {
 }
 
 export const reasons = { wrong_answer: 'Réponse fausse', typo: "Faute d'orthographe", unclear: 'Question pas claire', inappropriate: 'Contenu choquant' }
+
+export const playerReasons = { bad_name: 'Pseudo choquant', bad_tournament: 'Nom de tournoi choquant', cheating: 'Triche' }
 
 export const avatars = {
   flower: 'Fleur', sailboat: 'Voilier', mountain: 'Montagne', bolt: 'Éclair', rocket: 'Fusée', robot: 'Robot', diamond: 'Diamant', medal: 'Médaille',

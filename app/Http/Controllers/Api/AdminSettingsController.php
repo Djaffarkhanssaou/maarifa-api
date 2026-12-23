@@ -19,6 +19,7 @@ class AdminSettingsController extends Controller
     public function update(Request $request): JsonResponse
     {
         $rules = [
+            'contact_email' => 'sometimes|nullable|email|max:100',
             'disabled_games' => 'sometimes|array|list',
             'disabled_games.*' => ['distinct', Rule::in(config('maarifa.games'))],
             'seconds' => 'sometimes|array:kids,junior,expert|size:3',

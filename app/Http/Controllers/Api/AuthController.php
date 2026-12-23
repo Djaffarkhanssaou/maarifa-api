@@ -21,6 +21,9 @@ class AuthController extends Controller
             'space' => ['required', Rule::in(config('maarifa.spaces'))],
         ]);
 
+        if ($data['space'] !== 'expert') {
+            unset($data['email']); // aucune adresse n'est conservée pour un enfant ou un adolescent
+        }
         $user = User::create([...$data, 'name' => $data['username'], 'avatar_url' => 'paw'])->refresh();
 
         return $this->withToken($user, 201);
@@ -30,10 +33,8 @@ class AuthController extends Controller
     {
         $data = $request->validate(['login' => 'required|string', 'password' => 'required|string']);
 
-        $field = str_contains($data['login'], '@') ? 'email' : 'username';
-        $user = User::where($field, $data['login'])->first();
-
-        if (! $user || ! Hash::check($data['password'], $user->password)) {
+        $user = $this->find($data);
+        if (! $user) {
             return response()->json(['message' => 'Pseudo ou mot de passe incorrect.'], 401);
         }
         if ($user->suspended) {
@@ -62,6 +63,28 @@ class AuthController extends Controller
         if (! Hash::check($request->password, $user->password)) {
             return response()->json(['message' => 'Mot de passe incorrect.'], 422);
         }
+
+        return $this->erase($user);
+    }
+
+    /** Suppression depuis la page web, sans l'application et même si le compte est suspendu. */
+    public function destroyFromWeb(Request $request): JsonResponse
+    {
+        $user = $this->find($request->validate(['login' => 'required|string', 'password' => 'required|string']));
+
+        return $user ? $this->erase($user) : response()->json(['message' => 'Pseudo ou mot de passe incorrect.'], 401);
+    }
+
+    private function find(array $data): ?User
+    {
+        $user = User::where(str_contains($data['login'], '@') ? 'email' : 'username', $data['login'])->first();
+
+        return $user && Hash::check($data['password'], $user->password) ? $user : null;
+    }
+
+    private function erase(User $user): JsonResponse
+    {
+        abort_if($user->role === 'admin' && User::where('role', 'admin')->count() === 1, 409, "Ce compte est le seul administrateur : donne d'abord ce rôle à quelqu'un d'autre.");
         $user->tokens()->delete();
         $user->delete();
 

@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Models\Duel;
 use App\Models\Entry;
+use App\Models\PlayerReport;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
 
@@ -40,10 +41,16 @@ class DuelService
     {
         $waiting = Duel::where(['status' => 'waiting', 'is_public' => true, 'space' => $space, 'variant' => $variant])
             ->where('updated_at', '>', now()->subSeconds(15)) // l'hôte interroge l'API en continu : au-delà, il est parti
-            ->whereDoesntHave('entries', fn ($q) => $q->where('user_id', $user->id))
+            ->whereDoesntHave('entries', fn ($q) => $q->whereIn('user_id', [$user->id, ...$this->avoided($user)]))
             ->oldest()->first();
 
         return $waiting ? $this->join($user, $waiting) : $this->create($user, $space, $variant, true);
+    }
+
+    /** Deux joueurs dont l'un a signalé l'autre ne sont plus réunis au hasard. */
+    private function avoided(User $user): array
+    {
+        return [...$user->hiddenPlayers(), ...PlayerReport::where('player_id', $user->id)->pluck('reporter_id')];
     }
 
     public function join(User $user, Duel $duel): Duel

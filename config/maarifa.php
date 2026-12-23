@@ -26,6 +26,7 @@ return [
     ],
 
     // Les valeurs suivantes se modifient aussi dans l'administration (voir GameSettings).
+    'contact_email' => '', // affiché sur les pages publiques et dans le jeu
     'disabled_games' => [],
     'seconds' => ['kids' => 45, 'junior' => 30, 'expert' => 25], // temps par question en solo
     'banned_words' => [

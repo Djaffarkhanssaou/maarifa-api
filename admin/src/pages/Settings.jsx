@@ -43,6 +43,11 @@ export default function Settings() {
     <form onSubmit={save}>
       <p className="muted">Les joueurs reçoivent ces réglages à la prochaine ouverture du jeu avec Internet.</p>
       <section className="card">
+        <h2>Contact</h2>
+        <p className="muted">Affiché aux joueurs, sur la page de confidentialité et dans le jeu. Utilise la même adresse que sur Google Play.</p>
+        <label className="field"><span>E-mail de contact public</span><input type="email" maxLength={100} value={form.contact_email ?? ''} onChange={(e) => set({ contact_email: e.target.value })} /></label>
+      </section>
+      <section className="card">
         <h2>Jeux disponibles</h2>
         <p className="muted">Décoche un jeu pour le mettre en pause : il disparaît de l'accueil.</p>
         <div className="switches">

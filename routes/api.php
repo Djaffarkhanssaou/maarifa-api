@@ -10,6 +10,7 @@ use App\Http\Controllers\Api\ChallengeController;
 use App\Http\Controllers\Api\ContentController;
 use App\Http\Controllers\Api\DuelController;
 use App\Http\Controllers\Api\LeaderboardController;
+use App\Http\Controllers\Api\PlayerReportController;
 use App\Http\Controllers\Api\ProfileController;
 use App\Http\Controllers\Api\QuestionController;
 use Illuminate\Support\Facades\Route;
@@ -19,6 +20,7 @@ Route::middleware('throttle:auth')->prefix('auth')->group(function () {
     Route::post('login', [AuthController::class, 'login']);
 });
 
+Route::post('account/delete', [AuthController::class, 'destroyFromWeb'])->middleware('throttle:auth');
 Route::get('questions/bank', [QuestionController::class, 'bank'])->middleware('throttle:api');
 Route::get('content', [ContentController::class, 'index'])->middleware('throttle:api');
 Route::post('reports', [ContentController::class, 'report'])->middleware('throttle:reports');
@@ -32,26 +34,30 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
     Route::post('me/reward', [ProfileController::class, 'claimReward']);
     Route::post('me/avatars', [ProfileController::class, 'buyAvatar']);
 
+    Route::post('players/report', [PlayerReportController::class, 'store'])->middleware('throttle:reports');
+
     // L'espace du compte est vérifié sur toutes les routes de jeu.
     Route::middleware('space')->group(function () {
         Route::post('results', [ProfileController::class, 'saveResult'])->middleware('throttle:results');
-        Route::get('leaderboard', [LeaderboardController::class, 'index']);
-
         Route::get('daily', [ChallengeController::class, 'daily']);
-        Route::get('tournaments', [ChallengeController::class, 'tournaments']);
-        Route::post('tournaments', [ChallengeController::class, 'createTournament']);
-        Route::post('tournaments/join', [ChallengeController::class, 'joinTournament']);
         Route::get('challenges/{challenge:code}', [ChallengeController::class, 'show']);
         Route::post('challenges/{challenge:code}/start', [ChallengeController::class, 'start']);
         Route::post('challenges/{challenge:code}/answer', [ChallengeController::class, 'answer']);
 
-        Route::post('duels', [DuelController::class, 'create']);
-        Route::post('duels/find', [DuelController::class, 'find']);
-        Route::post('duels/join', [DuelController::class, 'join']);
-        Route::get('duels/{duel:code}', [DuelController::class, 'show']);
-        Route::get('duels/{duel:code}/questions', [DuelController::class, 'questions']);
-        Route::post('duels/{duel:code}/answer', [DuelController::class, 'answer']);
-        Route::post('duels/{duel:code}/leave', [DuelController::class, 'leave']);
+        // Réservé aux comptes dont le jeu avec les autres est autorisé.
+        Route::middleware('online')->group(function () {
+            Route::get('leaderboard', [LeaderboardController::class, 'index']);
+            Route::get('tournaments', [ChallengeController::class, 'tournaments']);
+            Route::post('tournaments', [ChallengeController::class, 'createTournament']);
+            Route::post('tournaments/join', [ChallengeController::class, 'joinTournament']);
+            Route::post('duels', [DuelController::class, 'create']);
+            Route::post('duels/find', [DuelController::class, 'find']);
+            Route::post('duels/join', [DuelController::class, 'join']);
+            Route::get('duels/{duel:code}', [DuelController::class, 'show']);
+            Route::get('duels/{duel:code}/questions', [DuelController::class, 'questions']);
+            Route::post('duels/{duel:code}/answer', [DuelController::class, 'answer']);
+            Route::post('duels/{duel:code}/leave', [DuelController::class, 'leave']);
+        });
     });
 
     Route::prefix('admin')->middleware(['admin', 'audit'])->group(function () {
@@ -86,6 +92,7 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
             Route::get('users', [AdminUserController::class, 'index']);
             Route::get('users/{user}', [AdminUserController::class, 'show']);
             Route::post('users/{user}/suspend', [AdminUserController::class, 'suspend'])->name('user.suspend');
+            Route::post('users/{user}/reports/resolve', [AdminUserController::class, 'resolveReports'])->name('user.report');
             Route::put('users/{user}/username', [AdminUserController::class, 'rename'])->name('user.rename');
             Route::post('users/{user}/password', [AdminUserController::class, 'resetPassword'])->name('user.password');
         });

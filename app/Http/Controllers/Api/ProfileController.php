@@ -22,6 +22,7 @@ class ProfileController extends Controller
         $avatars = [...config('maarifa.free_avatars'), ...($user->inventory ?? [])];
         $data = $request->validate([
             'avatar' => ['sometimes', Rule::in($avatars)],
+            'online_play' => 'sometimes|boolean',
         ]);
         if (isset($data['avatar'])) {
             $data['avatar_url'] = $data['avatar'];

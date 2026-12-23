@@ -7,6 +7,7 @@ use App\Models\Challenge;
 use App\Models\Duel;
 use App\Models\Entry;
 use App\Models\GameResult;
+use App\Models\PlayerReport;
 use App\Models\Question;
 use App\Models\QuestionReport;
 use App\Models\User;
@@ -56,6 +57,7 @@ class AdminController extends Controller
             'players_by_space' => User::selectRaw('space, count(*) as n')->groupBy('space')->pluck('n', 'space'),
             'todo' => [
                 'reports' => QuestionReport::where('resolved', false)->distinct()->count('question_id'),
+                'reported_players' => PlayerReport::where('resolved', false)->distinct()->count('player_id'),
                 'flagged_names' => User::where('role', 'user')->pluck('username')->filter(NameFilter::refuses(...))->count(),
                 'open_tournaments' => Challenge::where('type', 'tournament')->where('ends_at', '>', now())->count(),
                 'paused_games' => count(config('maarifa.disabled_games')),

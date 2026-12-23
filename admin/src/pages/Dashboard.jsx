@@ -30,6 +30,7 @@ export default function Dashboard({ me }) {
   ]
   const tasks = [
     [todo.reports, 'question(s) signalée(s) à vérifier', 'signalements', 'reports'],
+    [todo.reported_players, 'joueur(s) signalé(s) à vérifier', 'joueurs?statut=reported', 'users'],
     [todo.flagged_names, 'pseudo(s) à vérifier', 'joueurs?statut=flagged', 'users'],
     [todo.paused_games, 'jeu(x) en pause', 'reglages', 'system'],
     [todo.open_tournaments, 'tournoi(s) en cours', 'competitions', 'competitions'],

@@ -1,0 +1,66 @@
+{
+  "updated": "24 décembre 2026",
+  "intro": "MAARIFA est un jeu de connaissances pour toute la famille. Voici, simplement, quelles informations le jeu utilise et pourquoi.",
+  "sections": [
+    {
+      "title": "Jouer sans compte",
+      "points": [
+        "Le pseudo, la progression et les réglages restent sur le téléphone. Ils disparaissent quand on efface le profil ou l'application.",
+        "Le jeu se connecte au serveur seulement pour recevoir les nouvelles questions et les annonces, ou pour envoyer le signalement d'une question. Ce signalement ne porte aucun nom."
+      ]
+    },
+    {
+      "title": "Jouer avec un compte",
+      "points": [
+        "Nous enregistrons le pseudo, le mot de passe sous une forme illisible, l'espace choisi, l'avatar, les scores, la progression et les parties jouées en ligne.",
+        "L'adresse e-mail est facultative et demandée seulement dans l'espace Expert. Elle sert à se connecter.",
+        "Ces informations servent à garder la progression, à organiser les duels, les tournois et les classements, et à protéger le jeu contre la triche et les abus."
+      ]
+    },
+    {
+      "title": "Ce que voient les autres joueurs",
+      "points": [
+        "Les autres joueurs voient le pseudo, l'avatar, le niveau et les scores. Ils ne voient jamais l'adresse e-mail.",
+        "Il n'y a ni messagerie, ni photo, ni échange de messages. Un joueur peut signaler et masquer un autre joueur."
+      ]
+    },
+    {
+      "title": "Les enfants",
+      "points": [
+        "Dans les espaces Kids et Junior, la création d'un compte passe par une étape réservée à un parent. Aucune adresse e-mail n'est demandée.",
+        "Un parent peut couper à tout moment les duels, les tournois et les classements : Profil, puis « Jouer avec les autres ».",
+        "Un enfant ne doit pas utiliser son vrai nom comme pseudo. Un parent peut nous écrire pour consulter ou faire supprimer les informations de son enfant."
+      ]
+    },
+    {
+      "title": "Ce que nous ne faisons pas",
+      "points": [
+        "Aucune publicité, aucun achat, aucun outil de suivi.",
+        "Le jeu n'utilise ni la position, ni les contacts, ni l'appareil photo, ni le micro.",
+        "Nous ne vendons aucune information."
+      ]
+    },
+    {
+      "title": "Où sont les informations",
+      "points": [
+        "Elles sont chiffrées pendant le transport et conservées chez nos hébergeurs, Render pour le serveur et Neon pour la base de données. Leurs machines peuvent se trouver dans un autre pays.",
+        "Comme pour tout service sur Internet, ces hébergeurs reçoivent l'adresse IP de l'appareil. Elle sert à faire fonctionner le service et à bloquer les abus.",
+        "Seule l'équipe d'administration de MAARIFA peut consulter les comptes, pour aider les joueurs et vérifier les signalements."
+      ]
+    },
+    {
+      "title": "Combien de temps",
+      "points": [
+        "Le compte est gardé tant qu'il n'est pas supprimé.",
+        "La suppression efface aussitôt le compte, les scores, les récompenses et les participations aux jeux en ligne. Le nom d'un tournoi que tu as créé peut rester, sans lien avec toi. L'historique de l'administration peut garder ton ancien pseudo pour des raisons de sécurité. Les copies de secours de l'hébergeur s'effacent ensuite automatiquement."
+      ]
+    },
+    {
+      "title": "Tes droits",
+      "points": [
+        "Tu peux supprimer ton compte dans le jeu : Profil, puis « Supprimer mon compte ». Tu peux aussi le faire sur Internet, même sans l'application.",
+        "Tu peux nous demander de consulter, corriger ou effacer tes informations. Si cette page change, la date ci-dessus change aussi."
+      ]
+    }
+  ]
+}

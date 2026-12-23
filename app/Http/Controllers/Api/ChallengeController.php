@@ -129,14 +129,25 @@ class ChallengeController extends Controller
             $this->entryOrFail($challenge, $user);
         }
         $ranking = $challenge->entries()->with('user')->where('done', true)
+            ->whereHas('user', fn ($q) => $q->where('id', $user->id)->orWhere('online_play', true))
+            ->when(! $user->online_play, fn ($q) => $q->where('user_id', $user->id)) // jeu en ligne coupé : son seul score
+            ->whereNotIn('user_id', $user->hiddenPlayers())
             ->orderByDesc('points')->orderBy('time_ms')->take(50)->get();
         $mine = $challenge->entries()->with('user')->where('user_id', $user->id)->first();
 
         return response()->json([
-            'challenge' => $this->summary($challenge),
+            'challenge' => $this->summary($challenge) + ['creator' => $this->creator($challenge, $user)],
             'entry' => $mine?->toPublic($user->id),
             'leaderboard' => $ranking->map(fn (Entry $e) => $e->toPublic($user->id)),
         ]);
+    }
+
+    /** Pseudo à signaler si le nom du tournoi est choquant. Un tournoi officiel n'en a pas. */
+    private function creator(Challenge $challenge, User $viewer): ?string
+    {
+        $creator = User::find($challenge->creator_id);
+
+        return $creator && ! $creator->isStaff() && ! $creator->is($viewer) ? $creator->username : null;
     }
 
     private function summary(Challenge $c): array

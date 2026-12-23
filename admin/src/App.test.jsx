@@ -157,10 +157,11 @@ test('les réglages envoient les jeux en pause et les mots interdits', async () 
   await login(user)
   await user.click(await screen.findByRole('link', { name: 'Réglages' }))
   await user.click(await screen.findByLabelText('Mode famille'))
+  await user.type(screen.getByLabelText('E-mail de contact public'), 'aide@exemple.org')
   await user.type(screen.getByLabelText('Liste'), '\nBête, ')
   await user.click(screen.getByRole('button', { name: 'Enregistrer les réglages' }))
   await screen.findByText('Réglages enregistrés.')
-  expect(calls.find((c) => c.method === 'PUT').body).toMatchObject({ disabled_games: ['family'], banned_words: ['idiot', 'bête'] })
+  expect(calls.find((c) => c.method === 'PUT').body).toMatchObject({ contact_email: 'aide@exemple.org', disabled_games: ['family'], banned_words: ['idiot', 'bête'] })
 })
 
 test('corriger une question signalée classe le signalement', async () => {
@@ -182,4 +183,19 @@ test('le journal montre les valeurs avant et après', async () => {
   await login(user)
   await user.click(await screen.findByRole('link', { name: 'Journal' }))
   expect((await screen.findByText(/Rôle :/)).textContent).toBe('Rôle : Joueur → Rédacteur')
+})
+
+test('un joueur signalé est affiché avec le motif puis classé', async () => {
+  const user = userEvent.setup()
+  const player = { id: 4, username: 'madi', space: 'junior', level: 1, xp: 0, coins: 0, victories: 0, duels: 0, correct_answers: 0, questions_answered: 0, max_streak: 0, badges: [], role: 'user', suspended: false }
+  routes['GET /api/admin/users'] = [200, { users: [player], total: 1, page: 1, pages: 1 }]
+  routes['GET /api/admin/users/4'] = [200, { user: { ...player, reports: { bad_name: 2 } }, history: [] }]
+  routes['POST /api/admin/users/4/reports/resolve'] = [200, { resolved: 2 }]
+  location.hash = '#/joueurs?statut=reported'
+  await login(user)
+  await user.click(await screen.findByRole('button', { name: 'Voir madi' }))
+  expect(calls.find((c) => c.url.startsWith('/api/admin/users?')).url).toContain('status=reported')
+  await screen.findByText(/Pseudo choquant \(2\)/)
+  await user.click(screen.getByRole('button', { name: 'Classer le signalement' }))
+  await screen.findByText('Signalement classé.')
 })

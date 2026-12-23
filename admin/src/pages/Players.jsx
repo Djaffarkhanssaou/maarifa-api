@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { api } from '../api'
-import { date, games, number, roleHelp, roles, spaces } from '../labels'
+import { date, games, number, playerReasons, roleHelp, roles, spaces } from '../labels'
 import { Confirm, FormModal, Listing, Modal, Search, Select, Tag, useApi, useFilters, useToast } from '../ui'
 
 export default function Players({ me, params }) {
@@ -13,7 +13,7 @@ export default function Players({ me, params }) {
       <div className="filters">
         <Search label="Rechercher un pseudo ou un e-mail" onSearch={(search) => setFilters({ search })} />
         <Select label="Espace" all="Tous" options={spaces} value={filters.space} onChange={(e) => setFilters({ space: e.target.value })} />
-        <Select label="Statut" all="Tous" options={{ flagged: 'Pseudo à vérifier', suspended: 'Suspendus', staff: "Équipe d'administration" }} value={filters.status} onChange={(e) => setFilters({ status: e.target.value })} />
+        <Select label="Statut" all="Tous" options={{ reported: 'Signalés par des joueurs', flagged: 'Pseudo à vérifier', suspended: 'Suspendus', staff: "Équipe d'administration" }} value={filters.status} onChange={(e) => setFilters({ status: e.target.value })} />
       </div>
       <Listing state={state} items={state.data?.users ?? []} empty="Aucun joueur ne correspond." onPage={(page) => setFilters({ page })}>
         <thead><tr><th>Joueur</th><th>Espace</th><th className="num">Niveau</th><th className="num">XP</th><th className="num">Pièces</th><th>Inscription</th><th>Statut</th><th>Actions</th></tr></thead>
@@ -69,6 +69,11 @@ function Player({ id, me, onClose, onChanged }) {
           ['Meilleure série de jours', user.max_streak], ['Badges', user.badges.length]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
       </dl>
       {password && <p className="secret">Nouveau mot de passe : <code>{password}</code><small>Note-le maintenant : il ne sera plus affiché.</small></p>}
+      {Object.keys(user.reports ?? {}).length > 0 && (
+        <div className="secret">Signalé par des joueurs : {Object.entries(user.reports).map(([reason, n]) => `${playerReasons[reason]} (${n})`).join(', ')}
+          <div className="buttons"><button type="button" className="ghost" onClick={run('reports/resolve', { method: 'POST' }, 'Signalement classé.')}>Classer le signalement</button></div>
+        </div>
+      )}
       {user.flagged && <p className="secret">Ce pseudo contient un mot interdit. Donne-lui un autre nom avec « Renommer ».</p>}
       {me.id === user.id ? <p className="muted">C'est ton compte : tu ne peux ni le suspendre ni changer son rôle.</p> : (
         <div className="buttons">{actions.map(([label, text, action]) => <button key={label} type="button" className="ghost" onClick={() => setConfirm({ label, text, action })}>{label}</button>)}

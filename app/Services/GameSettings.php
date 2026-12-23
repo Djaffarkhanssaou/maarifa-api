@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\DB;
 class GameSettings
 {
     public const KEYS = [
-        'disabled_games', 'seconds', 'seconds_per_question', 'xp_per_correct', 'xp_perfect_bonus',
+        'contact_email', 'disabled_games', 'seconds', 'seconds_per_question', 'xp_per_correct', 'xp_perfect_bonus',
         'coins_per_correct', 'duel_win_xp', 'duel_win_coins', 'shop', 'banned_words',
     ];
 

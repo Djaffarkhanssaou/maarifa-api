@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\GameResult;
+use App\Models\PlayerReport;
 use App\Models\User;
 use App\Services\NameFilter;
 use Illuminate\Http\JsonResponse;
@@ -21,6 +22,7 @@ class AdminUserController extends Controller
             ->when($request->input('space'), fn ($q, $space) => $q->where('space', $space))
             ->when($request->input('status') === 'suspended', fn ($q) => $q->where('suspended', true))
             ->when($request->input('status') === 'staff', fn ($q) => $q->whereIn('role', array_keys(config('maarifa.roles'))))
+            ->when($request->input('status') === 'reported', fn ($q) => $q->whereIn('id', PlayerReport::where('resolved', false)->select('player_id')))
             ->when($request->input('status') === 'flagged', fn ($q) => $q->whereIn('id', User::where('role', 'user')->get(['id', 'username'])
                 ->filter(fn (User $u) => NameFilter::refuses($u->username))->take(500)->pluck('id')))
             ->latest('id')->paginate(20);
@@ -34,7 +36,7 @@ class AdminUserController extends Controller
     public function show(User $user): JsonResponse
     {
         return response()->json([
-            'user' => $this->present($user),
+            'user' => $this->present($user) + ['reports' => PlayerReport::where(['player_id' => $user->id, 'resolved' => false])->pluck('reason')->countBy()],
             'history' => GameResult::where('user_id', $user->id)->latest('id')->take(20)->get(['id', 'mode', 'score', 'total', 'xp_gained', 'created_at']),
         ]);
     }
@@ -77,6 +79,11 @@ class AdminUserController extends Controller
         $user->update($data + ['name' => $data['username']]);
 
         return response()->json(['user' => $this->present($user)]);
+    }
+
+    public function resolveReports(User $user): JsonResponse
+    {
+        return response()->json(['resolved' => PlayerReport::where(['player_id' => $user->id, 'resolved' => false])->update(['resolved' => true])]);
     }
 
     private function refuseSelf(Request $request, User $user): void
