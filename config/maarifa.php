@@ -7,12 +7,12 @@ return [
     'games' => [
         'millionaire', 'daily', 'mystery_word', 'true_false', 'world_culture', 'champion',
         'riddles', 'world_tour', 'who_am_i', 'memory', 'math', 'music', 'wheel', 'family',
-        'duel', 'brain_duel', 'tournament', 'learning',
+        'duel', 'brain_duel', 'tournament', 'learning', 'numbers', 'colors', 'shapes', 'counting', 'pictures', 'characters', 'computer', 'logic',
     ],
 
     'categories' => [
         'animaux', 'nature', 'formes', 'calcul', 'sciences', 'geographie', 'comores', 'sport', 'musique', 'histoire',
-        'technologie', 'afrique', 'economie', 'politique', 'logique', 'enigmes', 'objets', 'personnalites',
+        'technologie', 'afrique', 'economie', 'politique', 'logique', 'enigmes', 'objets', 'personnalites', 'informatique',
     ],
 
     // Questions actives à garder par espace (et par niveau pour « quiz »), sinon un jeu serait incomplet.

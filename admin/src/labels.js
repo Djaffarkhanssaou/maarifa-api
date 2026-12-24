@@ -10,7 +10,7 @@ export const categories = {
   animaux: 'Animaux', nature: 'Nature', formes: 'Couleurs et formes', calcul: 'Calcul', sciences: 'Sciences',
   geographie: 'Géographie', comores: 'Comores', sport: 'Sport', musique: 'Musique', histoire: 'Histoire',
   technologie: 'Technologie', afrique: 'Afrique', economie: 'Économie', politique: 'Politique', logique: 'Logique',
-  enigmes: 'Énigmes', objets: 'Objets', personnalites: 'Personnalités',
+  enigmes: 'Énigmes', objets: 'Objets', personnalites: 'Personnalités', informatique: 'Informatique',
 }
 
 export const games = {
@@ -18,7 +18,8 @@ export const games = {
   world_culture: 'Culture du monde', champion: 'Champion des connaissances', riddles: 'Énigmes', world_tour: 'Le tour du monde',
   who_am_i: 'Qui suis-je ?', memory: 'Mémoire magique', math: 'Le génie des maths', music: 'Devine la musique',
   wheel: 'La roue', family: 'Mode famille', duel: 'Duel MAARIFA', brain_duel: 'Duel des cerveaux', tournament: 'Tournoi',
-  learning: 'Mode apprentissage',
+  learning: 'Mode apprentissage', numbers: 'Les chiffres', colors: 'Les couleurs', shapes: 'Les formes', counting: 'Je compte',
+  pictures: 'Les images', characters: 'Le bon personnage', computer: "Les bases de l'informatique", logic: 'Défi réflexion',
 }
 
 export const lessonThemes = { ...categories, culture: 'Culture' }

@@ -130,5 +130,149 @@
    "Usage en parfumerie",
    "Rôle de la diaspora"
   ]
+ },
+ {
+  "id": "lesson-13",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Qu'est-ce qu'un ordinateur ?",
+  "body": "Un ordinateur reçoit des informations, les traite, puis montre un résultat. Tu lui en donnes avec les périphériques d'entrée : le clavier, la souris, le micro. Il te répond avec les périphériques de sortie : l'écran, les haut-parleurs, l'imprimante. L'écran tactile d'un téléphone fait les deux. Un téléphone est donc un petit ordinateur.",
+  "points": [
+   "Entrée, traitement, sortie",
+   "Clavier et souris : entrée",
+   "Écran et imprimante : sortie"
+  ]
+ },
+ {
+  "id": "lesson-14",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Ce qu'il y a à l'intérieur",
+  "body": "Le processeur exécute les instructions : c'est lui qui calcule. La mémoire vive, ou RAM, garde ce qui est en cours d'utilisation, mais elle s'efface quand on éteint. Le disque de stockage garde les fichiers et les programmes, même sans électricité. Voilà pourquoi il faut enregistrer son travail avant d'éteindre.",
+  "points": [
+   "Processeur : il calcule",
+   "RAM : rapide, mais s'efface",
+   "Disque : il garde les fichiers"
+  ]
+ },
+ {
+  "id": "lesson-15",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Système et applications",
+  "body": "Le système d'exploitation fait fonctionner la machine et lance les applications. Windows, macOS, Linux, Android et iOS sont des systèmes. Une application sert à une tâche précise : écrire un texte, regarder une vidéo, consulter un site. Les mises à jour corrigent des erreurs et des failles : il vaut mieux les installer.",
+  "points": [
+   "Le système gère la machine",
+   "Une application, une tâche",
+   "Les mises à jour protègent"
+  ]
+ },
+ {
+  "id": "lesson-16",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Fichiers et dossiers",
+  "body": "Un fichier contient des informations : un texte, une photo, un son. Son extension indique son type : .jpg pour une image, .mp3 pour un son, .pdf pour un document. Les dossiers servent à ranger les fichiers. Sous Windows, Ctrl + C copie, Ctrl + V colle et Ctrl + Z annule. Garde toujours une copie des fichiers importants à un autre endroit.",
+  "points": [
+   "L'extension indique le type",
+   "Ctrl + C, puis Ctrl + V",
+   "Une copie à un autre endroit"
+  ]
+ },
+ {
+  "id": "lesson-17",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Bits et octets",
+  "body": "Un ordinateur ne manipule que des 0 et des 1 : c'est le système binaire. Un 0 ou un 1 s'appelle un bit, et 8 bits forment un octet. Mille octets font un kilooctet, puis viennent le mégaoctet, le gigaoctet et le téraoctet. En binaire, chaque place vaut le double de la précédente : 101 vaut 4 + 0 + 1, donc 5.",
+  "points": [
+   "8 bits font un octet",
+   "Kilo, méga, giga, téra",
+   "101 en binaire vaut 5"
+  ]
+ },
+ {
+  "id": "lesson-18",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Internet et le Web",
+  "body": "Internet est le réseau qui relie les ordinateurs du monde entier. Le Web est l'ensemble des sites que l'on consulte grâce à lui, avec un navigateur. Chaque appareil relié possède une adresse IP. Quand tu écris le nom d'un site, un annuaire appelé DNS retrouve l'adresse correspondante. Avec https, l'échange entre toi et le site est chiffré.",
+  "points": [
+   "Internet : le réseau",
+   "Web : les sites",
+   "DNS : l'annuaire des adresses"
+  ]
+ },
+ {
+  "id": "lesson-19",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Se protéger",
+  "body": "Un bon mot de passe est long et différent pour chaque service. Active la double vérification quand elle existe. Méfie-toi des messages pressants qui demandent un mot de passe ou un code : c'est de l'hameçonnage. N'installe que des applications venant d'une source sûre. Avant de publier, demande-toi si tu accepterais que tout le monde le voie.",
+  "points": [
+   "Un mot de passe par service",
+   "Ne jamais donner un code reçu",
+   "Vérifier avant d'installer"
+  ]
+ },
+ {
+  "id": "lesson-20",
+  "space": "expert",
+  "theme": "informatique",
+  "title": "Penser comme un programme",
+  "body": "Un algorithme est une suite d'étapes pour résoudre un problème, comme une recette. Un programme est un algorithme écrit dans un langage que la machine comprend. Il utilise des variables, qui gardent des valeurs, des conditions (« si… alors… ») et des boucles, qui répètent des instructions. Programmer, c'est surtout découper un grand problème en petites étapes.",
+  "points": [
+   "Algorithme : des étapes",
+   "Condition : si… alors…",
+   "Boucle : répéter"
+  ]
+ },
+ {
+  "id": "lesson-21",
+  "space": "kids",
+  "theme": "calcul",
+  "title": "L'addition",
+  "body": "Additionner, c'est mettre ensemble. Tu as 2 mangues et on t'en donne 3 : compte-les toutes, 1, 2, 3, 4, 5. Donc 2 + 3 = 5. On peut changer l'ordre : 3 + 2 fait aussi 5.",
+  "points": [
+   "2 + 3 = 5",
+   "3 + 2 = 5",
+   "Ajouter 0 ne change rien"
+  ]
+ },
+ {
+  "id": "lesson-22",
+  "space": "kids",
+  "theme": "calcul",
+  "title": "La table de 1",
+  "body": "Multiplier par 1, c'est prendre une seule fois. Le nombre ne change pas : 1 × 4 = 4 et 1 × 9 = 9.",
+  "points": [
+   "1 × 1 = 1, 1 × 2 = 2, 1 × 3 = 3",
+   "1 × 4 = 4, 1 × 5 = 5, 1 × 6 = 6",
+   "1 × 7 = 7, 1 × 8 = 8, 1 × 9 = 9, 1 × 10 = 10"
+  ]
+ },
+ {
+  "id": "lesson-23",
+  "space": "kids",
+  "theme": "calcul",
+  "title": "La table de 2",
+  "body": "Multiplier par 2, c'est ajouter le nombre à lui-même : 2 × 4, c'est 4 + 4, donc 8. Tu peux aussi compter de deux en deux : 2, 4, 6, 8, 10.",
+  "points": [
+   "2 × 1 = 2, 2 × 2 = 4, 2 × 3 = 6",
+   "2 × 4 = 8, 2 × 5 = 10, 2 × 6 = 12",
+   "2 × 7 = 14, 2 × 8 = 16, 2 × 9 = 18, 2 × 10 = 20"
+  ]
+ },
+ {
+  "id": "lesson-24",
+  "space": "kids",
+  "theme": "calcul",
+  "title": "La table de 3",
+  "body": "Multiplier par 3, c'est ajouter trois fois le même nombre : 3 × 4, c'est 4 + 4 + 4, donc 12. Compte de trois en trois : 3, 6, 9, 12, 15.",
+  "points": [
+   "3 × 1 = 3, 3 × 2 = 6, 3 × 3 = 9",
+   "3 × 4 = 12, 3 × 5 = 15, 3 × 6 = 18",
+   "3 × 7 = 21, 3 × 8 = 24, 3 × 9 = 27, 3 × 10 = 30"
+  ]
  }
 ]

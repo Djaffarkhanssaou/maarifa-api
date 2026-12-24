@@ -77,11 +77,11 @@ class AdminToolsTest extends TestCase
         $lesson = ['theme' => 'sciences', 'title' => 'La Lune', 'body' => 'Elle tourne autour de la Terre.', 'points' => ['Un satellite'], 'space' => null, 'is_active' => true];
         $id = $this->postJson('/api/admin/lessons', $lesson)->assertCreated()->json('lesson.id');
         $this->postJson('/api/admin/lessons', ['points' => []] + $lesson)->assertUnprocessable();
-        $this->getJson('/api/content')->assertJsonCount(13, 'lessons')->assertJsonPath('lessons.12.id', "api-$id");
+        $this->getJson('/api/content')->assertJsonCount(25, 'lessons')->assertJsonPath('lessons.24.id', "api-$id");
         $first = $this->getJson('/api/admin/lessons?theme=comores')->assertOk()->json('lessons.0.id');
         $this->deleteJson("/api/admin/lessons/$first")->assertConflict();
         $this->putJson("/api/admin/lessons/$first", ['is_active' => false] + $lesson)->assertOk();
-        $this->getJson('/api/content')->assertJsonCount(12, 'lessons');
+        $this->getJson('/api/content')->assertJsonCount(24, 'lessons');
     }
 
     public function test_reports_are_grouped_then_resolved(): void
@@ -120,7 +120,7 @@ class AdminToolsTest extends TestCase
         Question::first()->update(['text' => '=SOMME(1;2) ; "guillemets" ?']);
         $csv = $this->get('/api/admin/questions/export')->assertOk()->streamedContent();
         $this->assertStringContainsString("'=SOMME", $csv);
-        $this->import($csv)->assertOk()->assertJsonPath('rows', 444)->assertJsonPath('error_count', 0)->assertJsonPath('created', 0)->assertJsonPath('updated', 0);
+        $this->import($csv)->assertOk()->assertJsonPath('rows', 484)->assertJsonPath('error_count', 0)->assertJsonPath('created', 0)->assertJsonPath('updated', 0);
     }
 
     public function test_import_checks_everything_before_saving(): void

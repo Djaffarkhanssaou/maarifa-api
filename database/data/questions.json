@@ -6654,5 +6654,605 @@
    "MONARCHIE"
   ],
   "explanation": "Régime dont le chef de l'État est un roi ou une reine."
+ },
+ {
+  "id": "expert-quiz-082",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Quelle pièce de l'ordinateur exécute les calculs ?",
+  "options": [
+   "Le processeur",
+   "L'écran",
+   "Le clavier",
+   "L'imprimante"
+  ],
+  "explanation": "On l'appelle le « cerveau » de l'ordinateur."
+ },
+ {
+  "id": "expert-quiz-083",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Lequel de ces appareils sert à entrer des informations dans l'ordinateur ?",
+  "options": [
+   "Le clavier",
+   "L'écran",
+   "Le haut-parleur",
+   "L'imprimante"
+  ],
+  "explanation": "Le clavier est un périphérique d'entrée ; les autres sont des périphériques de sortie."
+ },
+ {
+  "id": "expert-quiz-084",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Lequel de ces logiciels est un système d'exploitation ?",
+  "options": [
+   "Android",
+   "Word",
+   "Google Chrome",
+   "WhatsApp"
+  ],
+  "explanation": "Android fait fonctionner le téléphone ; les autres sont des applications."
+ },
+ {
+  "id": "expert-quiz-085",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "À quoi sert un navigateur ?",
+  "options": [
+   "À consulter des sites web",
+   "À refroidir l'ordinateur",
+   "À imprimer des photos",
+   "À augmenter la mémoire"
+  ],
+  "explanation": "Chrome, Firefox et Safari sont des navigateurs."
+ },
+ {
+  "id": "expert-quiz-086",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Que fait le raccourci Ctrl + C sous Windows ?",
+  "options": [
+   "Il copie",
+   "Il colle",
+   "Il annule",
+   "Il ferme la fenêtre"
+  ],
+  "explanation": "On colle ensuite avec Ctrl + V."
+ },
+ {
+  "id": "expert-quiz-087",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Dans un ordinateur, à quoi sert un dossier ?",
+  "options": [
+   "À ranger des fichiers",
+   "À accélérer Internet",
+   "À charger la batterie",
+   "À régler le son"
+  ],
+  "explanation": "Un dossier peut aussi contenir d'autres dossiers."
+ },
+ {
+  "id": "expert-quiz-088",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Quel est le meilleur mot de passe ?",
+  "options": [
+   "Une longue phrase que toi seul connais",
+   "Ton prénom",
+   "123456",
+   "Ta date de naissance"
+  ],
+  "explanation": "Plus un mot de passe est long et imprévisible, plus il est difficile à deviner."
+ },
+ {
+  "id": "expert-quiz-089",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 1,
+  "text": "Que signifie « télécharger » un fichier ?",
+  "options": [
+   "Le recevoir depuis Internet",
+   "L'effacer",
+   "Le renommer",
+   "L'imprimer"
+  ],
+  "explanation": "Le fichier est copié sur ton appareil."
+ },
+ {
+  "id": "expert-quiz-090",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Que devient le contenu de la mémoire vive (RAM) quand on éteint l'ordinateur ?",
+  "options": [
+   "Il s'efface",
+   "Il est imprimé",
+   "Il part sur Internet",
+   "Il double"
+  ],
+  "explanation": "C'est pourquoi il faut enregistrer son travail."
+ },
+ {
+  "id": "expert-quiz-091",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Où sont gardés les fichiers quand l'ordinateur est éteint ?",
+  "options": [
+   "Sur le disque de stockage",
+   "Dans la mémoire vive",
+   "Dans l'écran",
+   "Dans le processeur"
+  ],
+  "explanation": "Le disque dur ou le disque SSD garde les données sans électricité."
+ },
+ {
+  "id": "expert-quiz-092",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Combien de bits y a-t-il dans un octet ?",
+  "options": [
+   "8",
+   "2",
+   "10",
+   "100"
+  ],
+  "explanation": "Un octet permet de coder 256 valeurs différentes."
+ },
+ {
+  "id": "expert-quiz-093",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Laquelle de ces quantités est la plus grande ?",
+  "options": [
+   "1 téraoctet",
+   "1 gigaoctet",
+   "1 mégaoctet",
+   "1 kilooctet"
+  ],
+  "explanation": "Un téraoctet vaut mille gigaoctets."
+ },
+ {
+  "id": "expert-quiz-094",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Quels chiffres utilise le système binaire ?",
+  "options": [
+   "0 et 1",
+   "1 et 2",
+   "De 0 à 9",
+   "De 1 à 8"
+  ],
+  "explanation": "Les ordinateurs représentent toutes les données avec des 0 et des 1."
+ },
+ {
+  "id": "expert-quiz-095",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Un message inconnu te demande ton mot de passe. Que fais-tu ?",
+  "options": [
+   "Je ne réponds pas",
+   "Je l'envoie vite",
+   "J'en envoie la moitié",
+   "Je le publie"
+  ],
+  "explanation": "C'est de l'hameçonnage : un service sérieux ne demande jamais un mot de passe."
+ },
+ {
+  "id": "expert-quiz-096",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Que montre le « s » de https:// dans une adresse ?",
+  "options": [
+   "L'échange avec le site est chiffré",
+   "Le site est rapide",
+   "Le site est gratuit",
+   "Le site est en français"
+  ],
+  "explanation": "Attention : un site chiffré peut quand même être malhonnête."
+ },
+ {
+  "id": "expert-quiz-097",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 2,
+  "text": "Quelle extension correspond à une image ?",
+  "options": [
+   ".jpg",
+   ".mp3",
+   ".docx",
+   ".exe"
+  ],
+  "explanation": "Un .mp3 est un son, un .docx un texte et un .exe un programme Windows."
+ },
+ {
+  "id": "expert-quiz-098",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 3,
+  "text": "Combien vaut le nombre binaire 101 ?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "101"
+  ],
+  "explanation": "4 + 0 + 1 = 5."
+ },
+ {
+  "id": "expert-quiz-099",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 3,
+  "text": "À quoi sert une boucle dans un programme ?",
+  "options": [
+   "À répéter des instructions",
+   "À fermer le programme",
+   "À dessiner un cercle",
+   "À accélérer l'écran"
+  ],
+  "explanation": "Elle évite d'écrire plusieurs fois la même chose."
+ },
+ {
+  "id": "expert-quiz-100",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 3,
+  "text": "Que fait le service DNS ?",
+  "options": [
+   "Il relie un nom de site à son adresse IP",
+   "Il bloque les virus",
+   "Il compresse les images",
+   "Il recharge la batterie"
+  ],
+  "explanation": "Il joue le rôle d'un annuaire d'Internet."
+ },
+ {
+  "id": "expert-quiz-101",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 3,
+  "text": "Dans un programme, qu'est-ce qu'une variable ?",
+  "options": [
+   "Une case nommée qui garde une valeur",
+   "Une erreur de calcul",
+   "Un type d'écran",
+   "Un câble réseau"
+  ],
+  "explanation": "Sa valeur peut changer pendant que le programme tourne."
+ },
+ {
+  "id": "expert-quiz-102",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 3,
+  "text": "Qu'est-ce qu'un logiciel libre ?",
+  "options": [
+   "Un logiciel que chacun peut utiliser, étudier et modifier",
+   "Un logiciel sans aucun auteur",
+   "Un logiciel qui marche sans électricité",
+   "Un logiciel toujours en version d'essai"
+  ],
+  "explanation": "« Libre » parle de liberté : ce n'est pas la même chose que gratuit."
+ },
+ {
+  "id": "expert-quiz-103",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "informatique",
+  "level": 3,
+  "text": "x vaut 3. Le programme exécute « x = x + 2 » deux fois. Combien vaut x ?",
+  "options": [
+   "7",
+   "5",
+   "9",
+   "3"
+  ],
+  "explanation": "3 + 2 = 5, puis 5 + 2 = 7."
+ },
+ {
+  "id": "expert-quiz-104",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Un nénuphar double de surface chaque jour et couvre le lac en 48 jours. Quand en couvre-t-il la moitié ?",
+  "options": [
+   "Le 47e jour",
+   "Le 24e jour",
+   "Le 12e jour",
+   "Le 46e jour"
+  ],
+  "explanation": "Il double chaque jour : la veille, il couvrait la moitié."
+ },
+ {
+  "id": "expert-quiz-105",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Tous les zigs sont des zags. Tous les zags sont bleus. Que peut-on affirmer ?",
+  "options": [
+   "Tous les zigs sont bleus",
+   "Tout ce qui est bleu est un zig",
+   "Tous les zags sont des zigs",
+   "Aucun zig n'est bleu"
+  ],
+  "explanation": "Les zigs font partie des zags, qui sont tous bleus."
+ },
+ {
+  "id": "expert-quiz-106",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Dans une course, tu dépasses le deuxième. À quelle place es-tu ?",
+  "options": [
+   "Deuxième",
+   "Premier",
+   "Troisième",
+   "Dernier"
+  ],
+  "explanation": "Tu prends sa place : le premier est toujours devant."
+ },
+ {
+  "id": "expert-quiz-107",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 1,
+  "text": "Quel mot est l'intrus ?",
+  "options": [
+   "Carotte",
+   "Mangue",
+   "Banane",
+   "Papaye"
+  ],
+  "explanation": "La carotte est une racine ; les autres sont des fruits."
+ },
+ {
+  "id": "expert-quiz-108",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 1,
+  "text": "Hier, c'était deux jours avant vendredi. Quel jour sommes-nous ?",
+  "options": [
+   "Jeudi",
+   "Mercredi",
+   "Vendredi",
+   "Samedi"
+  ],
+  "explanation": "Deux jours avant vendredi, c'est mercredi : aujourd'hui est donc jeudi."
+ },
+ {
+  "id": "expert-quiz-109",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Une brique pèse 1 kg plus une demi-brique. Combien pèse une brique ?",
+  "options": [
+   "2 kg",
+   "1,5 kg",
+   "1 kg",
+   "3 kg"
+  ],
+  "explanation": "La demi-brique pèse 1 kg, donc la brique entière pèse 2 kg."
+ },
+ {
+  "id": "expert-quiz-110",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Dans un tiroir se mélangent des chaussettes noires et blanches. Combien faut-il en prendre, sans regarder, pour être sûr d'avoir une paire ?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "explanation": "Avec deux couleurs, la troisième est forcément de la couleur de l'une des deux premières."
+ },
+ {
+  "id": "expert-quiz-111",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Un escargot monte 3 m le jour et glisse de 2 m la nuit. Combien de jours lui faut-il pour sortir d'un puits de 10 m ?",
+  "options": [
+   "8 jours",
+   "10 jours",
+   "9 jours",
+   "7 jours"
+  ],
+  "explanation": "Après 7 jours et 7 nuits, il est à 7 m. Le 8e jour, il atteint 10 m."
+ },
+ {
+  "id": "expert-quiz-112",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Trois boîtes sont étiquetées « Pommes », « Oranges » et « Mélange ». Toutes les étiquettes sont fausses. Dans laquelle prendre un seul fruit pour tout savoir ?",
+  "options": [
+   "Dans « Mélange »",
+   "Dans « Pommes »",
+   "Dans « Oranges »",
+   "C'est impossible"
+  ],
+  "explanation": "Cette boîte ne contient qu'une sorte de fruit : le fruit tiré la révèle, et les deux autres se déduisent."
+ },
+ {
+  "id": "expert-quiz-113",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Léa dit : « Paul ment. » Paul dit : « Nous mentons tous les deux. » Qui dit la vérité ?",
+  "options": [
+   "Léa seulement",
+   "Paul seulement",
+   "Les deux",
+   "Personne"
+  ],
+  "explanation": "Si Paul disait vrai, il mentirait : c'est impossible. Paul ment donc, et Léa dit vrai."
+ },
+ {
+  "id": "expert-quiz-114",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Il faut 1 heure pour faire sécher 5 chemises au soleil. Combien de temps pour 20 chemises, avec assez de place ?",
+  "options": [
+   "1 heure",
+   "4 heures",
+   "2 heures",
+   "20 heures"
+  ],
+  "explanation": "Elles sèchent toutes en même temps."
+ },
+ {
+  "id": "expert-quiz-115",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "S'il pleut, la cour est mouillée. La cour n'est pas mouillée. Que peut-on conclure ?",
+  "options": [
+   "Il ne pleut pas",
+   "Il pleut",
+   "Il va pleuvoir",
+   "On ne peut rien conclure"
+  ],
+  "explanation": "S'il pleuvait, la cour serait mouillée."
+ },
+ {
+  "id": "expert-quiz-116",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "S'il pleut, la cour est mouillée. La cour est mouillée. Que peut-on conclure ?",
+  "options": [
+   "Rien de certain",
+   "Il pleut",
+   "Il a neigé",
+   "Il ne pleut pas"
+  ],
+  "explanation": "Quelqu'un a pu la laver : la pluie n'est pas la seule cause possible."
+ },
+ {
+  "id": "expert-quiz-117",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Un prix augmente de 10 %, puis baisse de 10 %. Que devient-il ?",
+  "options": [
+   "Il est un peu plus bas qu'au départ",
+   "Il est identique",
+   "Il est un peu plus haut",
+   "Il a baissé de 20 %"
+  ],
+  "explanation": "100 devient 110, puis 99 : la baisse porte sur un prix plus grand."
+ },
+ {
+  "id": "expert-quiz-118",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 3,
+  "text": "Cinq personnes se serrent toutes la main une fois. Combien de poignées de main y a-t-il ?",
+  "options": [
+   "10",
+   "20",
+   "25",
+   "5"
+  ],
+  "explanation": "Chacun en serre 4, soit 20, mais chaque poignée est comptée deux fois."
+ },
+ {
+  "id": "expert-quiz-119",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 1,
+  "text": "Quel nombre complète la suite 3, 6, 9, 12, … ?",
+  "options": [
+   "15",
+   "14",
+   "16",
+   "18"
+  ],
+  "explanation": "On ajoute 3 à chaque fois."
+ },
+ {
+  "id": "expert-quiz-120",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 1,
+  "text": "Main est à gant ce que pied est à…",
+  "options": [
+   "Chaussette",
+   "Doigt",
+   "Jambe",
+   "Chapeau"
+  ],
+  "explanation": "Le gant couvre la main, la chaussette couvre le pied."
+ },
+ {
+  "id": "expert-quiz-121",
+  "kind": "quiz",
+  "space": "expert",
+  "category": "logique",
+  "level": 2,
+  "text": "Une mère a 30 ans et sa fille 6 ans. Dans combien d'années la mère aura-t-elle le triple de l'âge de sa fille ?",
+  "options": [
+   "6 ans",
+   "4 ans",
+   "8 ans",
+   "12 ans"
+  ],
+  "explanation": "Dans 6 ans : 36 ans et 12 ans, soit 3 × 12."
  }
 ]

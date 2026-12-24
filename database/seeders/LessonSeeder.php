@@ -12,7 +12,7 @@ class LessonSeeder extends Seeder
     {
         foreach (json_decode(file_get_contents(database_path('data/lessons.json')), true, flags: JSON_THROW_ON_ERROR) as $item) {
             Lesson::firstOrCreate(['code' => $item['id']], [
-                'theme' => $item['theme'], 'title' => $item['title'], 'body' => $item['body'], 'points' => $item['points'],
+                'space' => $item['space'] ?? null, 'theme' => $item['theme'], 'title' => $item['title'], 'body' => $item['body'], 'points' => $item['points'],
             ]);
         }
     }
