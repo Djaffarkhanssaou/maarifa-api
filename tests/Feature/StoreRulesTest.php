@@ -3,7 +3,9 @@
 namespace Tests\Feature;
 
 use App\Models\PlayerReport;
+use App\Models\Question;
 use App\Models\User;
+use Database\Seeders\QuestionSeeder;
 use Tests\TestCase;
 
 /** Ce que Google Play exige : confidentialité, suppression, protection des enfants, signalement. */
@@ -110,5 +112,28 @@ class StoreRulesTest extends TestCase
     private function admin(): User
     {
         return tap($this->player('chef'), fn (User $u) => $u->forceFill(['role' => 'admin'])->save());
+    }
+
+    /** La note « tout public » dépend de l'absence de violence, même citée, dans les questions livrées. */
+    public function test_shipped_questions_stay_family_friendly(): void
+    {
+        $bank = file_get_contents(database_path('data/questions.json'));
+        $this->assertDoesNotMatchRegularExpression('/\b(guerres?|batailles?|gladiateurs?|esclav\w+|exécution|armées?)\b/iu', $bank);
+    }
+
+    public function test_old_questions_are_replaced_but_admin_changes_are_kept(): void
+    {
+        $this->seed(QuestionSeeder::class);
+        $expected = Question::firstWhere('code', 'junior-quiz-026')->only(['text', 'options', 'explanation', 'correct_index']);
+        $old = ['text' => 'En quelle année a commencé la Première Guerre mondiale ?', 'options' => ['1905', '1914', '1918', '1939'], 'correct_index' => 1];
+        Question::where('code', 'junior-quiz-026')->first()->forceFill([...$old, 'explanation' => "Elle s'est terminée en 1918.", 'times_answered' => 9])->save();
+        Question::where('code', 'junior-quiz-059')->first()->update(['text' => 'Ma question ?']);
+
+        (require database_path('migrations/2026_12_24_000002_make_questions_family_friendly.php'))->up();
+
+        $question = Question::firstWhere('code', 'junior-quiz-026');
+        $this->assertSame($expected, $question->only(array_keys($expected)));
+        $this->assertSame(0, (int) $question->times_answered);
+        $this->assertSame('Ma question ?', Question::firstWhere('code', 'junior-quiz-059')->text);
     }
 }

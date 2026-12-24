@@ -995,14 +995,14 @@
   "space": "junior",
   "category": "histoire",
   "level": 3,
-  "text": "En quelle année a commencé la Première Guerre mondiale ?",
+  "text": "En quelle année un être humain est-il allé dans l'espace pour la première fois ?",
   "options": [
-   "1914",
-   "1905",
-   "1918",
-   "1939"
+   "1961",
+   "1957",
+   "1969",
+   "1975"
   ],
-  "explanation": "Elle s'est terminée en 1918."
+  "explanation": "Youri Gagarine a fait le tour de la Terre en avril 1961."
  },
  {
   "id": "junior-quiz-027",
@@ -1340,14 +1340,14 @@
   "space": "expert",
   "category": "histoire",
   "level": 2,
-  "text": "Quel événement déclenche la Révolution française le 14 juillet 1789 ?",
+  "text": "Qui a été le premier président des États-Unis ?",
   "options": [
-   "La prise de la Bastille",
-   "L'exécution de Louis XVI",
-   "Le sacre de Napoléon",
-   "La fuite à Varennes"
+   "George Washington",
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "John Adams"
   ],
-  "explanation": "La Bastille était une forteresse et une prison royale."
+  "explanation": "Il a été président de 1789 à 1797."
  },
  {
   "id": "expert-quiz-014",
@@ -1520,14 +1520,14 @@
   "space": "expert",
   "category": "histoire",
   "level": 3,
-  "text": "Quel traité a mis fin à la guerre de Trente Ans en 1648 ?",
+  "text": "Quelle ville d'Égypte abritait la plus célèbre bibliothèque de l'Antiquité ?",
   "options": [
-   "Les traités de Westphalie",
-   "Le traité de Versailles",
-   "Le traité d'Utrecht",
-   "Le traité de Tordesillas"
+   "Alexandrie",
+   "Louxor",
+   "Memphis",
+   "Assouan"
   ],
-  "explanation": "Ils ont aussi marqué le droit international moderne."
+  "explanation": "Elle a été créée sous les Ptolémées."
  },
  {
   "id": "expert-quiz-026",
@@ -1685,14 +1685,14 @@
   "space": "expert",
   "category": "afrique",
   "level": 3,
-  "text": "Quelle bataille de 1896 a vu l'Éthiopie vaincre l'armée italienne ?",
+  "text": "Dans quel pays se trouvent les églises taillées dans la roche de Lalibela ?",
   "options": [
-   "Adoua",
-   "Isandhlwana",
-   "Omdurman",
-   "El-Alamein"
+   "L'Éthiopie",
+   "L'Égypte",
+   "Le Soudan",
+   "L'Érythrée"
   ],
-  "explanation": "La victoire de Ménélik II a préservé l'indépendance éthiopienne."
+  "explanation": "Elles sont inscrites au patrimoine mondial de l'UNESCO depuis 1978."
  },
  {
   "id": "kids-riddle-001",
@@ -1835,7 +1835,7 @@
   "space": "junior",
   "category": "enigmes",
   "level": 2,
-  "text": "Je grandis sans être vivant et j'ai besoin d'air, mais l'eau me tue. Qui suis-je ?",
+  "text": "Je grandis sans être vivant et j'ai besoin d'air, mais l'eau me fait disparaître. Qui suis-je ?",
   "options": [
    "Le feu",
    "Un nuage",
@@ -2489,12 +2489,12 @@
   "space": "expert",
   "category": "histoire",
   "level": 3,
-  "text": "La Seconde Guerre mondiale a commencé en 1941 en Europe.",
+  "text": "Le canal de Suez, ouvert en 1869, relie la mer Rouge à l'océan Atlantique.",
   "options": [
    "Faux",
    "Vrai"
   ],
-  "explanation": "Elle a commencé en septembre 1939, avec l'invasion de la Pologne."
+  "explanation": "Il relie la mer Rouge à la mer Méditerranée."
  },
  {
   "id": "expert-truefalse-011",
@@ -4303,14 +4303,14 @@
   "space": "junior",
   "category": "histoire",
   "level": 2,
-  "text": "En quelle année la Seconde Guerre mondiale s'est-elle terminée ?",
+  "text": "Quelle route commerciale reliait autrefois la Chine à la Méditerranée ?",
   "options": [
-   "1945",
-   "1918",
-   "1939",
-   "1950"
+   "La route de la soie",
+   "La route de l'ambre",
+   "La route du sel",
+   "La route du thé"
   ],
-  "explanation": "Elle s'achève en mai en Europe et en septembre en Asie."
+  "explanation": "Les marchands y échangeaient de la soie, des épices et des idées."
  },
  {
   "id": "junior-quiz-060",
@@ -4340,7 +4340,7 @@
    "Les Vikings",
    "Les Mayas"
   ],
-  "explanation": "On y organisait des combats de gladiateurs."
+  "explanation": "Il pouvait accueillir environ 50 000 spectateurs."
  },
  {
   "id": "junior-quiz-062",
@@ -4528,14 +4528,14 @@
   "space": "junior",
   "category": "histoire",
   "level": 3,
-  "text": "En quelle année l'esclavage a-t-il été définitivement aboli dans les colonies françaises ?",
+  "text": "En quelle année Athènes a-t-elle accueilli les premiers Jeux olympiques modernes ?",
   "options": [
-   "1848",
-   "1789",
-   "1815",
-   "1905"
+   "1896",
+   "1889",
+   "1900",
+   "1912"
   ],
-  "explanation": "Le décret est porté par Victor Schœlcher."
+  "explanation": "Ils ont été relancés grâce à Pierre de Coubertin."
  },
  {
   "id": "junior-quiz-075",
@@ -5015,7 +5015,7 @@
    "Robert Koch",
    "Marie Curie"
   ],
-  "explanation": "Il remarque une moisissure qui tue des bactéries."
+  "explanation": "Il remarque qu'une moisissure empêche des bactéries de se développer."
  },
  {
   "id": "expert-quiz-062",
@@ -5158,14 +5158,14 @@
   "space": "expert",
   "category": "histoire",
   "level": 3,
-  "text": "En quelle année Haïti proclame-t-elle son indépendance ?",
+  "text": "En quelle année les femmes votent-elles pour la première fois en France ?",
   "options": [
-   "1804",
-   "1776",
-   "1791",
-   "1848"
+   "1945",
+   "1936",
+   "1958",
+   "1968"
   ],
-  "explanation": "Elle suit une révolte d'esclaves victorieuse."
+  "explanation": "Elles ont obtenu ce droit en 1944."
  },
  {
   "id": "expert-quiz-072",
@@ -5944,12 +5944,12 @@
   "space": "expert",
   "category": "histoire",
   "level": 2,
-  "text": "La Révolution russe a eu lieu en 1917.",
+  "text": "Alexander Graham Bell a obtenu un brevet pour le téléphone en 1876.",
   "options": [
    "Vrai",
    "Faux"
   ],
-  "explanation": "Elle met fin au pouvoir du tsar Nicolas II."
+  "explanation": "Il a ensuite participé à la création de la société Bell."
  },
  {
   "id": "expert-truefalse-017",
@@ -6022,12 +6022,12 @@
   "space": "expert",
   "category": "histoire",
   "level": 3,
-  "text": "La guerre de Cent Ans a duré exactement cent ans.",
+  "text": "La tour de Pise a été construite en dix ans.",
   "options": [
    "Faux",
    "Vrai"
   ],
-  "explanation": "Elle s'étend de 1337 à 1453."
+  "explanation": "Sa construction a duré près de deux siècles, de 1173 à 1372."
  },
  {
   "id": "expert-truefalse-023",
@@ -6203,9 +6203,9 @@
   "level": 2,
   "text": "Qui suis-je ?",
   "hints": [
-   "J'ai mené mon combat sans violence.",
+   "J'ai défendu la paix toute ma vie.",
    "J'ai organisé la marche du sel en 1930.",
-   "J'ai lutté pour l'indépendance de l'Inde."
+   "J'ai voulu l'indépendance de l'Inde."
   ],
   "options": [
    "Gandhi",
