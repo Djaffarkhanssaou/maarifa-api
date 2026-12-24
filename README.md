@@ -2,7 +2,7 @@
 
 MAARIFA est un jeu de quiz pour toute la famille, sur Android 7 ou plus récent.
 
-## [Télécharger le jeu (version 2.5.0, 35 Mo)](https://github.com/Djaffarkhanssaou/maarifa-api/raw/telechargement/MAARIFA-2.5.0.apk)
+## [Télécharger le jeu (version 2.6.0, 40 Mo)](https://github.com/Djaffarkhanssaou/maarifa-api/raw/telechargement/MAARIFA-2.6.0.apk)
 
 1. Ouvre cette page sur ton téléphone Android et touche le lien ci-dessus.
 2. Ouvre le fichier téléchargé.
@@ -10,4 +10,4 @@ MAARIFA est un jeu de quiz pour toute la famille, sur Android 7 ou plus récent.
 
 Cette version s'installe par-dessus l'ancienne. La première connexion au serveur peut prendre une minute.
 
-Si elle ne marche pas sur ton téléphone : [version 2.4.0](https://github.com/Djaffarkhanssaou/maarifa-api/raw/telechargement/MAARIFA-2.4.0.apk).
+Si elle ne marche pas sur ton téléphone : [version 2.5.0](https://github.com/Djaffarkhanssaou/maarifa-api/raw/telechargement/MAARIFA-2.5.0.apk).
