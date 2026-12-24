@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\AuditLog;
+use App\Models\ExamPaper;
 use App\Models\User;
 use App\Services\Guard;
 use App\Services\NameFilter;
@@ -83,7 +84,10 @@ class AuthController extends Controller
             $token->forceFill(['expires_at' => now()->addDays(self::APP_DAYS)])->save();
         }
 
-        return response()->json(['user' => $request->user()->toProfile()]);
+        // Copie notée que le joueur n'a pas encore ouverte.
+        $graded = ExamPaper::with('exam')->where('user_id', $request->user()->id)->where('status', 'graded')->where('seen', false)->latest('graded_at')->first();
+
+        return response()->json(['user' => $request->user()->toProfile(), 'graded' => $graded?->summary()]);
     }
 
     public function destroy(Request $request): JsonResponse

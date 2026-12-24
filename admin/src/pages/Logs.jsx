@@ -8,13 +8,14 @@ const actions = {
   'announcement.create': 'Annonce ajoutée', 'announcement.update': 'Annonce modifiée', 'announcement.delete': 'Annonce supprimée',
   'user.create': "Compte ajouté à l'équipe", 'user.report': 'Signalement de joueur classé', 'user.suspend': 'Suspension changée', 'user.rename': 'Joueur renommé', 'user.update': 'Compte corrigé', 'user.delete': 'Compte supprimé', 'user.password': 'Mot de passe remplacé', 'user.role': 'Rôle changé',
   'tournament.create': 'Tournoi créé', 'tournament.rename': 'Tournoi renommé', 'tournament.close': 'Tournoi terminé', 'settings.update': 'Réglages modifiés',
+  'paper.grade': 'Copie notée', 'exam.create': 'Examen créé', 'exam.rename': 'Examen renommé',
 }
-const types = { account: 'Connexions', question: 'Questions', report: 'Signalements', lesson: 'Leçons', announcement: 'Annonces', user: 'Joueurs', tournament: 'Tournois', settings: 'Réglages' }
+const types = { account: 'Connexions', question: 'Questions', report: 'Signalements', lesson: 'Leçons', announcement: 'Annonces', user: 'Joueurs', tournament: 'Tournois', paper: 'Copies', exam: 'Examens', settings: 'Réglages' }
 const fields = {
   online_play: 'Jeu avec les autres',   contact_email: 'E-mail de contact', text: 'Question', options: 'Réponses', correct_index: 'Bonne réponse', hints: 'Indices', explanation: 'Explication', category: 'Thème', difficulty: 'Niveau', kind: 'Type',
   space: 'Espace', is_active: 'Active', theme: 'Thème', title: 'Titre', body: 'Texte', points: 'À retenir', ends_on: 'Dernier jour', suspended: 'Suspendu', username: 'Pseudo', role: 'Rôle',
   ends_at: 'Fin', name: 'Nom', disabled_games: 'Jeux en pause', seconds: 'Temps en solo', seconds_per_question: 'Temps en ligne', xp_per_correct: 'XP par réponse',
-  xp_perfect_bonus: 'Bonus sans faute', coins_per_correct: 'Pièces par réponse', duel_win_xp: 'XP duel gagné', duel_win_coins: 'Pièces duel gagné', shop: 'Prix des avatars', banned_words: 'Mots interdits',
+  xp_perfect_bonus: 'Bonus sans faute', coins_per_correct: 'Pièces par réponse', duel_win_xp: 'XP duel gagné', duel_win_coins: 'Pièces duel gagné', shop: 'Prix des avatars', banned_words: 'Mots interdits', score: 'Note sur 20',
 }
 const names = { category: categories, difficulty: levels, kind: kinds, space: spaces, role: roles }
 

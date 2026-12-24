@@ -1,0 +1,163 @@
+[
+ {
+  "id": "html-1",
+  "part": "html",
+  "points": 4,
+  "text": "Écris le squelette complet d'une page HTML en français, avec le titre d'onglet « Mon village » et un grand titre dans la page. Explique le rôle de <head> et de <body>.",
+  "guide": "doctype (0,5), html lang=\"fr\" (0,5), head avec charset et title (1), body avec h1 (1). Explication : head = réglages invisibles, body = contenu visible (1)."
+ },
+ {
+  "id": "html-2",
+  "part": "html",
+  "points": 4,
+  "text": "Écris le code HTML d'un menu avec trois liens (Accueil, Produits, Contact), puis explique la différence entre un lien vers une autre page et un lien vers un autre site.",
+  "guide": "nav (0,5), trois <a> bien fermés (1), href corrects (1). Autre page : chemin comme produits.html ; autre site : adresse complète en https:// (1,5)."
+ },
+ {
+  "id": "html-3",
+  "part": "html",
+  "points": 4,
+  "text": "Écris un formulaire de contact avec un nom, un e-mail obligatoire, un message et un bouton. Explique à quoi sert <label>.",
+  "guide": "form et button (1), input text et textarea (1), input email avec required (1). label nomme le champ, relié par for = id, aide au clic et aux lecteurs d'écran (1)."
+ },
+ {
+  "id": "html-4",
+  "part": "html",
+  "points": 4,
+  "text": "Écris un tableau HTML de deux produits avec leur prix et une ligne de titres. Dans quel cas ne faut-il pas utiliser un tableau ?",
+  "guide": "table et tr (1), th pour les titres (1), td pour les données (1). Jamais pour la mise en page : c'est le rôle de Flexbox ou Grid (1)."
+ },
+ {
+  "id": "html-5",
+  "part": "html",
+  "points": 4,
+  "text": "Écris le code pour afficher une photo de plage qui soit accessible à une personne aveugle, suivie d'une liste de trois activités. Explique tes choix.",
+  "guide": "img avec src (1), alt qui décrit vraiment l'image (1), ul ou ol avec trois li (1). Explication : alt est lu à voix haute et remplace une image absente (1)."
+ },
+ {
+  "id": "css-1",
+  "part": "css",
+  "points": 4,
+  "text": "Explique le modèle de boîte (contenu, padding, border, margin), puis écris le CSS d'une carte blanche aux coins arrondis avec de l'espace à l'intérieur et à l'extérieur.",
+  "guide": "Ordre et rôle des quatre zones (2). Règle correcte avec background, border-radius, padding et margin (2)."
+ },
+ {
+  "id": "css-2",
+  "part": "css",
+  "points": 4,
+  "text": "Écris le CSS d'un menu dont les liens sont côte à côte, espacés et centrés en hauteur. Dis où tu mets display: flex et pourquoi.",
+  "guide": "display: flex (1), justify-content ou gap (1), align-items: center (1). flex se met sur le parent, car il organise ses enfants (1)."
+ },
+ {
+  "id": "css-3",
+  "part": "css",
+  "points": 4,
+  "text": "Écris le CSS d'une galerie en une colonne sur téléphone et trois colonnes à partir de 700 pixels. Explique ce qu'est un site responsive.",
+  "guide": "Une colonne par défaut (1), @media (min-width: 700px) (1), grid ou flex à trois colonnes (1). Responsive : la page s'adapte à la taille de l'écran (1)."
+ },
+ {
+  "id": "css-4",
+  "part": "css",
+  "points": 4,
+  "text": "Quelle est la différence entre une classe et un id ? Donne un exemple en HTML et en CSS pour chacun, puis dis lequel gagne si les deux changent la même couleur.",
+  "guide": "Classe réutilisable, id unique (1). Exemples HTML corrects (1), sélecteurs . et # (1). L'id gagne, car il est plus précis (1)."
+ },
+ {
+  "id": "css-5",
+  "part": "css",
+  "points": 4,
+  "text": "Écris le CSS d'un bouton coloré, lisible et arrondi, qui change doucement au passage de la souris. Explique le rôle de :hover et de transition.",
+  "guide": "Couleurs contrastées et padding (1), border-radius (0,5), :hover avec un changement (1), transition (0,5). Explications correctes (1)."
+ },
+ {
+  "id": "js-1",
+  "part": "js",
+  "points": 4,
+  "text": "Écris une fonction moyenne(a, b, c) qui renvoie la moyenne de trois notes, puis montre comment l'utiliser. Explique le rôle de return.",
+  "guide": "Déclaration et paramètres (1), calcul avec parenthèses (a + b + c) / 3 (1), appel de la fonction (1). return renvoie le résultat à l'endroit de l'appel (1)."
+ },
+ {
+  "id": "js-2",
+  "part": "js",
+  "points": 4,
+  "text": "Écris le code d'un compteur : un bouton et un nombre qui augmente de 1 à chaque clic. Donne le HTML et le JavaScript.",
+  "guide": "HTML avec bouton et zone du nombre (1), querySelector (1), addEventListener click (1), variable let augmentée puis textContent (1)."
+ },
+ {
+  "id": "js-3",
+  "part": "js",
+  "points": 4,
+  "text": "Écris un programme qui affiche « Très bien » à partir de 16, « Réussi » à partir de 10 et « À revoir » sinon. Pourquoi l'ordre des conditions est-il important ?",
+  "guide": "if / else if / else corrects (2), comparaisons >= et textes (1). La première condition vraie gagne, il faut commencer par 16 (1)."
+ },
+ {
+  "id": "js-4",
+  "part": "js",
+  "points": 4,
+  "text": "Crée un tableau de quatre fruits, affiche-les tous avec une boucle, puis ajoute un cinquième fruit. Explique pourquoi le premier porte le numéro 0.",
+  "guide": "Tableau correct (1), boucle for ou for…of (1), push (1). Les positions se comptent à partir de 0, donc fruits[0] est le premier (1)."
+ },
+ {
+  "id": "js-5",
+  "part": "js",
+  "points": 4,
+  "text": "Écris le JavaScript qui vérifie qu'un champ « nom » n'est pas vide à l'envoi d'un formulaire et affiche un message d'erreur dans la page. Explique preventDefault.",
+  "guide": "Écoute de submit (1), lecture de value, si possible avec trim (1), condition et message avec textContent (1). preventDefault évite le rechargement de la page (1)."
+ },
+ {
+  "id": "erreur-1",
+  "part": "erreur",
+  "points": 3,
+  "text": "Trouve les trois erreurs, corrige-les et explique-les :\n\n<ul>\n  <li>Riz<li>\n  <li>Coco</li>\n</ol>\n<img scr=\"riz.jpg\" alt=\"Du riz\">",
+  "guide": "<li> du riz mal fermé (1), </ol> au lieu de </ul> (1), scr au lieu de src (1)."
+ },
+ {
+  "id": "erreur-2",
+  "part": "erreur",
+  "points": 3,
+  "text": "Trouve les trois erreurs, corrige-les et explique-les :\n\n<div class=\"carte\">Riz</div>\n\n.carte {\n  colour: white;\n  padding: 16px\n  margin: 10px;",
+  "guide": "colour au lieu de color (1), point-virgule absent après 16px (1), accolade fermante absente (1)."
+ },
+ {
+  "id": "erreur-3",
+  "part": "erreur",
+  "points": 3,
+  "text": "Trouve les trois erreurs, corrige-les et explique-les :\n\nconst score = 0;\nscore = score + 1;\nif (score = 1) {\n  console.log(\"Un point);\n}",
+  "guide": "score change : let au lieu de const (1). Comparaison avec === et non = (1). Guillemet fermant absent (1)."
+ },
+ {
+  "id": "erreur-4",
+  "part": "erreur",
+  "points": 3,
+  "text": "Trouve les trois erreurs, corrige-les et explique-les :\n\n<button id=\"ok\">Valider</button>\n\nconst b = document.querySelector(\"ok\");\nb.addEventListener(\"clic\", () => {\n  b.textcontent = \"Merci\";\n});",
+  "guide": "Il faut \"#ok\" pour un id (1), l'événement s'appelle click (1), textContent prend un C majuscule (1)."
+ },
+ {
+  "id": "projet-1",
+  "part": "projet",
+  "points": 5,
+  "text": "Projet : la page d'un petit restaurant. Écris le HTML (nom, menu de trois plats avec prix, contact), le CSS principal, et un bouton JavaScript qui montre ou cache les horaires. Explique tes choix de design.",
+  "guide": "HTML bien structuré (1,5), CSS cohérent et lisible (1,5), bouton qui fonctionne, par exemple avec classList.toggle (1), explication claire (1)."
+ },
+ {
+  "id": "projet-2",
+  "part": "projet",
+  "points": 5,
+  "text": "Projet : ta page personnelle. Écris le HTML (présentation, liste de tes passions, formulaire de contact), le CSS pour un beau résultat sur téléphone, et un message JavaScript de remerciement à l'envoi. Explique tes choix. N'écris pas tes vraies coordonnées.",
+  "guide": "HTML bien structuré (1,5), CSS adapté au téléphone (1,5), submit avec preventDefault et message (1), explication claire (1)."
+ },
+ {
+  "id": "projet-3",
+  "part": "projet",
+  "points": 5,
+  "text": "Projet : une petite boutique. Affiche trois produits en grille avec nom, prix et bouton « Ajouter », et un total qui augmente à chaque ajout. Écris le HTML, le CSS et le JavaScript, puis explique comment le total est calculé.",
+  "guide": "HTML des produits (1), grille CSS (1), clics et total numérique corrects (2), explication, notamment nombre et non texte (1)."
+ },
+ {
+  "id": "projet-4",
+  "part": "projet",
+  "points": 5,
+  "text": "Projet : un mini quiz d'une question et trois réponses. Un clic indique si la réponse est bonne et la colore. Écris le HTML, le CSS et le JavaScript, puis explique comment tu ajouterais d'autres questions.",
+  "guide": "HTML (1), CSS avec deux classes bonne et mauvaise (1), JavaScript qui vérifie la réponse (2), idée d'un tableau d'objets parcouru par une boucle (1)."
+ }
+]

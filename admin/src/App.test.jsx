@@ -266,3 +266,49 @@ test("un compte se corrige, reçoit un mot de passe et se supprime", async () =>
   await waitFor(() => expect(calls.some((c) => c.method === 'DELETE')).toBe(true))
   await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
 })
+
+test("l'administrateur corrige une copie et enregistre la note", async () => {
+  const paper = { id: 4, title: 'Examen final', group: false, status: 'submitted', score: null, username: 'amina', submitted_at: '2026-12-24T10:00:00Z' }
+  const questions = [
+    { id: 'html-1', part: 'html', points: 4, text: 'Écris un menu.', answer: '<nav>\n  <a>Accueil</a>\n</nav>', mark: null, guide: 'nav et liens' },
+    { id: 'projet-1', part: 'projet', points: 5, text: 'Une boutique.', answer: '', mark: null, guide: 'grille' },
+  ]
+  routes['GET /api/admin/papers'] = [200, { papers: [paper], total: 1, page: 1, pages: 1 }]
+  routes['GET /api/admin/papers/4'] = [200, { paper: { ...paper, comment: null, questions } }]
+  routes['POST /api/admin/papers/4/grade'] = [200, { paper }]
+  const user = userEvent.setup()
+  await login(user)
+  await user.click(await screen.findByRole('link', { name: "Copies d'examen" }))
+  await user.click(await screen.findByRole('button', { name: 'Corriger la copie de amina' }))
+  const box = within(await screen.findByRole('dialog', { name: 'Copie de amina' }))
+  expect(box.getByText(/<a>Accueil/)).toBeTruthy()
+  expect(box.getByLabelText('Note sur 5').value).toBe('0')
+  await user.type(box.getByLabelText('Note sur 4'), '3.5')
+  await user.type(box.getByLabelText('Commentaire pour le joueur'), 'Bien')
+  expect(box.getByText('3,5 / 20')).toBeTruthy()
+  await user.click(box.getByRole('button', { name: 'Enregistrer la note' }))
+  expect(await screen.findByText(/Note enregistrée/)).toBeTruthy()
+  expect(calls.find((c) => c.method === 'POST' && c.url.endsWith('/grade')).body).toEqual({ marks: { 'html-1': 3.5, 'projet-1': 0 }, comment: 'Bien' })
+})
+
+test("l'administrateur crée un examen en duel", async () => {
+  routes['GET /api/admin/papers'] = [200, { papers: [], total: 0, page: 1, pages: 1 }]
+  routes['GET /api/admin/exams'] = [200, { exams: [{ id: 7, name: 'Vilain nom', code: 'ABCD1234', players: 2, open: true, ends_at: '2026-12-26T10:00:00Z', creator: 'ali' }], total: 1, page: 1, pages: 1 }]
+  routes['PATCH /api/admin/exams/7'] = [200, { exam: {} }]
+  routes['POST /api/admin/exams'] = [201, { exam: { code: 'WEB12345' } }]
+  const user = userEvent.setup()
+  await login(user)
+  await user.click(await screen.findByRole('link', { name: "Copies d'examen" }))
+  await user.click(screen.getByRole('button', { name: 'Examens en duel' }))
+  await user.click(screen.getByRole('button', { name: 'Nouvel examen' }))
+  await user.type(screen.getByLabelText('Nom'), 'Coupe du web')
+  await user.click(screen.getByRole('button', { name: 'Créer' }))
+  expect(await screen.findByText(/WEB12345/)).toBeTruthy()
+  expect(calls.find((c) => c.method === 'POST' && c.url.endsWith('/exams')).body).toEqual({ name: 'Coupe du web', hours: 72 })
+  await user.click(screen.getByRole('button', { name: 'Renommer Vilain nom' }))
+  await user.clear(screen.getByLabelText('Nom'))
+  await user.type(screen.getByLabelText('Nom'), 'Joli nom')
+  await user.click(screen.getByRole('button', { name: 'Enregistrer' }))
+  expect(await screen.findByText('Examen renommé.')).toBeTruthy()
+  expect(calls.find((c) => c.method === 'PATCH').body).toEqual({ name: 'Joli nom' })
+})

@@ -19,7 +19,7 @@ export const games = {
   who_am_i: 'Qui suis-je ?', memory: 'Mémoire magique', math: 'Le génie des maths', music: 'Devine la musique',
   wheel: 'La roue', family: 'Mode famille', duel: 'Duel MAARIFA', brain_duel: 'Duel des cerveaux', tournament: 'Tournoi',
   learning: 'Mode apprentissage', numbers: 'Les chiffres', colors: 'Les couleurs', shapes: 'Les formes', counting: 'Je compte',
-  pictures: 'Les images', characters: 'Le bon personnage', computer: "Les bases de l'informatique", logic: 'Défi réflexion',
+  pictures: 'Les images', characters: 'Le bon personnage', computer: "Les bases de l'informatique", logic: 'Défi réflexion', web_course: 'Créer un site web', science: 'Science',
 }
 
 export const lessonThemes = { ...categories, culture: 'Culture' }
@@ -35,7 +35,7 @@ export const roleHelp = {
 
 export const reasons = { wrong_answer: 'Réponse fausse', typo: "Faute d'orthographe", unclear: 'Question pas claire', inappropriate: 'Contenu choquant' }
 
-export const playerReasons = { bad_name: 'Pseudo choquant', bad_tournament: 'Nom de tournoi choquant', cheating: 'Triche' }
+export const playerReasons = { bad_name: 'Pseudo choquant', bad_tournament: 'Nom de tournoi ou d\'examen choquant', cheating: 'Triche' }
 
 export const avatars = {
   flower: 'Fleur', sailboat: 'Voilier', mountain: 'Montagne', bolt: 'Éclair', rocket: 'Fusée', robot: 'Robot', diamond: 'Diamant', medal: 'Médaille',
@@ -47,6 +47,10 @@ export function success({ times_answered: n, times_correct: ok }) {
   const rate = Math.round((100 * ok) / n)
   return { rate, note: n < 10 ? null : rate < 25 ? 'Très dure' : rate > 95 ? 'Très facile' : null }
 }
+
+export const examParts = { html: 'HTML', css: 'CSS', js: 'JavaScript', erreur: 'Trouver les erreurs', projet: 'Projet' }
+
+export const examHours = { 1: '1 heure', 24: '1 jour', 72: '3 jours', 168: '7 jours' }
 
 export const duelStatus = { waiting: 'En attente', playing: 'En cours', finished: 'Terminé' }
 

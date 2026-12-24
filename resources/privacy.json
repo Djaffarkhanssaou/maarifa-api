@@ -14,13 +14,14 @@
       "points": [
         "Nous enregistrons le pseudo, le mot de passe sous une forme illisible, l'espace choisi, l'avatar, les scores, la progression et les parties jouées en ligne.",
         "L'adresse e-mail est facultative et demandée seulement dans l'espace Expert. Elle sert à se connecter.",
+        "Dans l'espace Expert, les réponses écrites à l'examen de création de sites web, la note et le commentaire de correction sont aussi enregistrés. N'y écris aucune information personnelle.",
         "Ces informations servent à garder la progression, à organiser les duels, les tournois et les classements, et à protéger le jeu contre la triche et les abus."
       ]
     },
     {
       "title": "Ce que voient les autres joueurs",
       "points": [
-        "Les autres joueurs voient le pseudo, l'avatar, le niveau et les scores. Ils ne voient jamais l'adresse e-mail.",
+        "Les autres joueurs voient le pseudo, l'avatar, le niveau et les scores. Dans un examen en duel, ils voient aussi la note. Ils ne voient jamais l'adresse e-mail ni les réponses écrites.",
         "Il n'y a ni messagerie, ni photo, ni échange de messages. Un joueur peut signaler et masquer un autre joueur."
       ]
     },
@@ -47,14 +48,14 @@
         "Elles sont chiffrées pendant le transport et conservées chez nos hébergeurs, Render pour le serveur et Neon pour la base de données. Leurs machines peuvent se trouver dans un autre pays.",
         "Comme pour tout service sur Internet, ces hébergeurs reçoivent l'adresse IP de l'appareil. Elle sert à faire fonctionner le service et à bloquer les abus.",
         "La session du jeu est gardée sur le téléphone sous une forme chiffrée. Elle se ferme après six mois sans jouer.",
-        "Seule l'équipe d'administration de MAARIFA peut consulter les comptes, pour aider les joueurs et vérifier les signalements."
+        "Seule l'équipe d'administration de MAARIFA peut consulter les comptes, pour aider les joueurs, vérifier les signalements et corriger les examens."
       ]
     },
     {
       "title": "Combien de temps",
       "points": [
         "Le compte est gardé tant qu'il n'est pas supprimé.",
-        "La suppression efface aussitôt le compte, les scores, les récompenses et les participations aux jeux en ligne. Le nom d'un tournoi que tu as créé peut rester, sans lien avec toi. L'historique de l'administration peut garder ton ancien pseudo pour des raisons de sécurité. Les copies de secours de l'hébergeur s'effacent ensuite automatiquement."
+        "La suppression efface aussitôt le compte, les scores, les récompenses, les copies d'examen et les participations aux jeux en ligne. Le nom d'un tournoi que tu as créé peut rester, sans lien avec toi. L'historique de l'administration peut garder ton ancien pseudo pour des raisons de sécurité. Les copies de secours de l'hébergeur s'effacent ensuite automatiquement."
       ]
     },
     {

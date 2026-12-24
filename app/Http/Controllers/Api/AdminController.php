@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Challenge;
 use App\Models\Duel;
 use App\Models\Entry;
+use App\Models\ExamPaper;
 use App\Models\GameResult;
 use App\Models\PlayerReport;
 use App\Models\Question;
@@ -59,6 +60,7 @@ class AdminController extends Controller
                 'reports' => QuestionReport::where('resolved', false)->distinct()->count('question_id'),
                 'reported_players' => PlayerReport::where('resolved', false)->distinct()->count('player_id'),
                 'flagged_names' => User::where('role', 'user')->pluck('username')->filter(NameFilter::refuses(...))->count(),
+                'papers' => ExamPaper::where('status', 'submitted')->count(),
                 'open_tournaments' => Challenge::where('type', 'tournament')->where('ends_at', '>', now())->count(),
                 'paused_games' => count(config('maarifa.disabled_games')),
             ],

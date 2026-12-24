@@ -7,7 +7,7 @@ return [
     'games' => [
         'millionaire', 'daily', 'mystery_word', 'true_false', 'world_culture', 'champion',
         'riddles', 'world_tour', 'who_am_i', 'memory', 'math', 'music', 'wheel', 'family',
-        'duel', 'brain_duel', 'tournament', 'learning', 'numbers', 'colors', 'shapes', 'counting', 'pictures', 'characters', 'computer', 'logic',
+        'duel', 'brain_duel', 'tournament', 'learning', 'numbers', 'colors', 'shapes', 'counting', 'pictures', 'characters', 'computer', 'logic', 'web_course', 'science',
     ],
 
     'categories' => [

@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Api\AdminContentController;
 use App\Http\Controllers\Api\AdminController;
+use App\Http\Controllers\Api\AdminExamController;
 use App\Http\Controllers\Api\AdminQuestionController;
 use App\Http\Controllers\Api\AdminSettingsController;
 use App\Http\Controllers\Api\AdminTeamController;
@@ -10,6 +11,7 @@ use App\Http\Controllers\Api\AuthController;
 use App\Http\Controllers\Api\ChallengeController;
 use App\Http\Controllers\Api\ContentController;
 use App\Http\Controllers\Api\DuelController;
+use App\Http\Controllers\Api\ExamController;
 use App\Http\Controllers\Api\LeaderboardController;
 use App\Http\Controllers\Api\PlayerReportController;
 use App\Http\Controllers\Api\ProfileController;
@@ -60,6 +62,19 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
             Route::post('duels/{duel:code}/answer', [DuelController::class, 'answer']);
             Route::post('duels/{duel:code}/leave', [DuelController::class, 'leave']);
         });
+
+        // Examen écrit de création de sites web : espace Expert seulement.
+        Route::prefix('exam')->middleware('space:expert')->group(function () {
+            Route::get('/', [ExamController::class, 'index']);
+            Route::post('start', [ExamController::class, 'start'])->middleware('throttle:results');
+            Route::get('papers/{paper}', [ExamController::class, 'show']);
+            Route::post('papers/{paper}/submit', [ExamController::class, 'submit'])->middleware('throttle:results');
+            Route::middleware('online')->group(function () {
+                Route::post('groups', [ExamController::class, 'createGroup'])->middleware('throttle:results');
+                Route::post('groups/join', [ExamController::class, 'joinGroup'])->middleware('throttle:results');
+                Route::get('groups/{exam:code}', [ExamController::class, 'showGroup']);
+            });
+        });
     });
 
     Route::prefix('admin')->middleware(['admin', 'audit'])->group(function () {
@@ -105,6 +120,15 @@ Route::middleware(['auth:sanctum', 'throttle:api'])->group(function () {
             Route::patch('challenges/{challenge}', [AdminController::class, 'renameTournament'])->name('tournament.rename');
             Route::post('challenges/{challenge}/close', [AdminController::class, 'closeTournament'])->name('tournament.close');
             Route::get('duels', [AdminController::class, 'duels']);
+        });
+        // Aucun autre rôle n'a ce droit : seul l'administrateur note les copies.
+        Route::middleware('admin:exams')->group(function () {
+            Route::get('papers', [AdminExamController::class, 'papers']);
+            Route::get('papers/{paper}', [AdminExamController::class, 'paper']);
+            Route::post('papers/{paper}/grade', [AdminExamController::class, 'grade'])->name('paper.grade');
+            Route::get('exams', [AdminExamController::class, 'exams']);
+            Route::post('exams', [AdminExamController::class, 'createExam'])->name('exam.create');
+            Route::patch('exams/{exam}', [AdminExamController::class, 'renameExam'])->name('exam.rename');
         });
         // Réservé au rôle « admin », seul à posséder tous les droits.
         Route::middleware('admin:system')->group(function () {

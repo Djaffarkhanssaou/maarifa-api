@@ -1,4 +1,4 @@
-import { BookOpen, CircleHelp, Flag, Gem, History, KeyRound, LayoutDashboard, LogOut, Megaphone, Settings as Gear, ShieldCheck, Trophy, Users } from 'lucide-react'
+import { BookOpen, CircleHelp, ClipboardCheck, Flag, Gem, History, KeyRound, LayoutDashboard, LogOut, Megaphone, Settings as Gear, ShieldCheck, Trophy, Users } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, events, session } from './api'
 import { roles } from './labels'
@@ -7,6 +7,7 @@ import Competitions from './pages/Competitions'
 import Dashboard from './pages/Dashboard'
 import Lessons from './pages/Lessons'
 import Login from './pages/Login'
+import Papers from './pages/Papers'
 import Password from './pages/Password'
 import Players from './pages/Players'
 import Logs from './pages/Logs'
@@ -22,6 +23,7 @@ const pages = {
   questions: ['Questions', CircleHelp, Questions, 'questions'],
   signalements: ['Signalements', Flag, Reports, 'reports'],
   lecons: ['Leçons', BookOpen, Lessons, 'lessons'],
+  copies: ['Copies d\'examen', ClipboardCheck, Papers, 'exams'],
   joueurs: ['Joueurs', Users, Players, 'users'],
   competitions: ['Compétitions', Trophy, Competitions, 'competitions'],
   annonces: ['Annonces', Megaphone, Announcements, 'announcements'],

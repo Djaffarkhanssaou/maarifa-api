@@ -9,8 +9,11 @@ use Illuminate\Http\Request;
 /** Un compte reste dans l'espace choisi à l'inscription : Kids, Junior ou Expert. */
 class SpaceMiddleware
 {
-    public function handle(Request $request, Closure $next)
+    public function handle(Request $request, Closure $next, ?string $only = null)
     {
+        if ($only) {
+            $request->user()->ensureSpace($only);
+        }
         if ($request->has('space')) {
             $request->user()->ensureSpace((string) $request->input('space'));
         }
